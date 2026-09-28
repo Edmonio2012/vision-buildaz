@@ -1,3 +1,6 @@
+# Keep the backend outside this website repository.
+/backend/
+
 # Node dependencies.
 node_modules/
 

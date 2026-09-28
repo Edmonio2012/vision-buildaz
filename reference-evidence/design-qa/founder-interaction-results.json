@@ -1,0 +1,131 @@
+{
+  "capturedAt": "2026-09-27T14:47:38.912Z",
+  "baseUrl": "http://127.0.0.1:4173",
+  "passed": true,
+  "results": [
+    {
+      "name": "Founder links have exact external attributes",
+      "status": "passed",
+      "details": [
+        {
+          "text": "Download WD Brown's Speaker Sheet",
+          "href": "https://www.visionbuildaz.com/_files/ugd/7fb596_b7ba1f1b57fd49b3a732819124d5f4b7.pdf",
+          "target": "_blank",
+          "rel": "noopener noreferrer"
+        },
+        {
+          "text": "Visit WD Brown's LinkTree",
+          "href": "https://linktr.ee/visionbuildaz",
+          "target": "_blank",
+          "rel": "noopener noreferrer"
+        }
+      ]
+    },
+    {
+      "name": "Founder CTA hover states are independent",
+      "status": "passed",
+      "details": {
+        "firstHovered": [
+          {
+            "href": "https://www.visionbuildaz.com/_files/ugd/7fb596_b7ba1f1b57fd49b3a732819124d5f4b7.pdf",
+            "color": "rgb(255, 255, 255)",
+            "backgroundColor": "rgb(104, 154, 222)",
+            "center": {
+              "x": 489.5,
+              "y": 450
+            }
+          },
+          {
+            "href": "https://linktr.ee/visionbuildaz",
+            "color": "rgb(65, 65, 65)",
+            "backgroundColor": "rgb(230, 194, 20)",
+            "center": {
+              "x": 943.5,
+              "y": 450
+            }
+          }
+        ],
+        "secondHovered": [
+          {
+            "href": "https://www.visionbuildaz.com/_files/ugd/7fb596_b7ba1f1b57fd49b3a732819124d5f4b7.pdf",
+            "color": "rgb(65, 65, 65)",
+            "backgroundColor": "rgb(230, 194, 20)",
+            "center": {
+              "x": 489.5,
+              "y": 450
+            }
+          },
+          {
+            "href": "https://linktr.ee/visionbuildaz",
+            "color": "rgb(255, 255, 255)",
+            "backgroundColor": "rgb(104, 154, 222)",
+            "center": {
+              "x": 943.5,
+              "y": 450
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "Founder form validates only the three original required fields",
+      "status": "passed",
+      "details": {
+        "messages": [
+          "Please enter your email.",
+          "Please enter a subject.",
+          "Please enter a message."
+        ],
+        "inquiryValue": "",
+        "termsChecked": false,
+        "stored": null
+      }
+    },
+    {
+      "name": "Founder form stores unmodified subject and message without optional fields",
+      "status": "passed",
+      "details": {
+        "optionalBefore": {
+          "inquiryValue": "",
+          "termsChecked": false
+        },
+        "stored": {
+          "successVisible": true,
+          "count": 1,
+          "record": {
+            "id": "lead-mujxnewz-g9f5yb",
+            "name": "Founder QA subject — unchanged",
+            "email": "founder-qa@example.com",
+            "phone": "",
+            "message": "Founder QA message, punctuation & spacing unchanged.",
+            "subject": "Founder QA subject — unchanged",
+            "submittedAt": "2026-09-27T14:47:37.283Z",
+            "read": false
+          }
+        }
+      }
+    },
+    {
+      "name": "Founder trailing-slash route suppresses announcement",
+      "status": "passed",
+      "details": {
+        "pathname": "/wdbrown/",
+        "announcement": false,
+        "closeButton": false,
+        "bodyLocked": false
+      }
+    },
+    {
+      "name": "Founder has no horizontal overflow at 800px",
+      "status": "passed",
+      "details": {
+        "innerWidth": 800,
+        "documentClientWidth": 785,
+        "documentScrollWidth": 785,
+        "bodyWidth": 785,
+        "bodyScrollWidth": 785
+      }
+    }
+  ],
+  "runtimeEvents": []
+}

@@ -1,0 +1,17 @@
+[
+  {
+    "type": "network-failure",
+    "text": "net::ERR_ABORTED",
+    "url": ""
+  },
+  {
+    "type": "network-failure",
+    "text": "net::ERR_ABORTED",
+    "url": ""
+  },
+  {
+    "type": "network-failure",
+    "text": "net::ERR_ABORTED",
+    "url": ""
+  }
+]

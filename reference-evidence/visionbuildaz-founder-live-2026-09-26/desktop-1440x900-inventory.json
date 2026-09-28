@@ -1,0 +1,5538 @@
+{
+  "capturedAt": "2026-09-26T12:21:25.977Z",
+  "url": "https://www.visionbuildaz.com/wdbrown",
+  "title": "Our Founder | VISIONBUILDAZ",
+  "description": "WD Brown is the voice behind a simple but powerful question:\n  “You Ready? Let’s Grow!” ™\n \nIn his experience, most people don’t always need more money first, they need clarity, focus, and wholeness.\n​\n​​​\nAs the founder of Vision Buildaz – “You Ready? Let’s Grow!” ™, WD teaches what he calls a Focus Filter: a practical way to cut through distractions, align your life, and build with intention instead of pressure.\n",
+  "viewport": {
+    "width": 1440,
+    "height": 900,
+    "devicePixelRatio": 1
+  },
+  "document": {
+    "scrollWidth": 1440,
+    "scrollHeight": 5019,
+    "bodyWidth": 1440,
+    "bodyHeight": 900
+  },
+  "landmarks": [
+    {
+      "tag": "header",
+      "id": "SITE_HEADER",
+      "classes": [
+        "HQtdHX",
+        "SITE_HEADER",
+        "wixui-header"
+      ],
+      "role": null,
+      "ariaLabel": null,
+      "text": "Home Let's Grow About Our Founder Speaker Contact YOU READY? LET’S GROW!®",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 1440,
+        "height": 454
+      },
+      "style": {
+        "display": "block",
+        "position": "relative",
+        "color": "rgb(0, 0, 0)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "backgroundImage": "none",
+        "borderColor": "rgb(0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "fontFamily": "Arial, Helvetica, sans-serif",
+        "fontSize": "10px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "normal",
+        "textAlign": "start",
+        "textTransform": "none",
+        "padding": "0px",
+        "margin": "0px",
+        "gap": "normal"
+      }
+    },
+    {
+      "tag": "section",
+      "id": "comp-jhhby4jx",
+      "classes": [
+        "comp-jhhby4jx",
+        "CeUMmm",
+        "wixui-column-strip"
+      ],
+      "role": null,
+      "ariaLabel": null,
+      "text": "Home Let's Grow About Our Founder Speaker Contact",
+      "rect": {
+        "x": 0,
+        "y": 2,
+        "width": 1440,
+        "height": 318
+      },
+      "style": {
+        "display": "flex",
+        "position": "relative",
+        "color": "rgb(0, 0, 0)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "backgroundImage": "none",
+        "borderColor": "rgb(0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "fontFamily": "Arial, Helvetica, sans-serif",
+        "fontSize": "10px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "normal",
+        "textAlign": "start",
+        "textTransform": "none",
+        "padding": "0px",
+        "margin": "2px 0px 0px",
+        "gap": "normal"
+      }
+    },
+    {
+      "tag": "nav",
+      "id": "comp-kzb4v3cmnavContainer",
+      "classes": [
+        "nzOiVF"
+      ],
+      "role": null,
+      "ariaLabel": "Site",
+      "text": "Home Let's Grow About Our Founder Speaker Contact",
+      "rect": {
+        "x": 236,
+        "y": 236,
+        "width": 975,
+        "height": 50
+      },
+      "style": {
+        "display": "flex",
+        "position": "absolute",
+        "color": "rgb(0, 0, 0)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "backgroundImage": "none",
+        "borderColor": "rgb(0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "fontFamily": "Arial, Helvetica, sans-serif",
+        "fontSize": "10px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "normal",
+        "textAlign": "start",
+        "textTransform": "none",
+        "padding": "0px",
+        "margin": "0px",
+        "gap": "normal"
+      }
+    },
+    {
+      "tag": "section",
+      "id": "comp-maevq984",
+      "classes": [
+        "comp-maevq984",
+        "CeUMmm",
+        "wixui-column-strip"
+      ],
+      "role": null,
+      "ariaLabel": null,
+      "text": "YOU READY? LET’S GROW!®",
+      "rect": {
+        "x": 0,
+        "y": 320,
+        "width": 1440,
+        "height": 134
+      },
+      "style": {
+        "display": "flex",
+        "position": "relative",
+        "color": "rgb(0, 0, 0)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "backgroundImage": "none",
+        "borderColor": "rgb(0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "fontFamily": "Arial, Helvetica, sans-serif",
+        "fontSize": "10px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "normal",
+        "textAlign": "start",
+        "textTransform": "none",
+        "padding": "0px",
+        "margin": "0px",
+        "gap": "normal"
+      }
+    },
+    {
+      "tag": "main",
+      "id": "PAGES_CONTAINER",
+      "classes": [
+        "PAGES_CONTAINER"
+      ],
+      "role": null,
+      "ariaLabel": null,
+      "text": "Author Mentor Speaker Coach WD Brown is the voice behind a simple but powerful question: “You Ready? Let’s Grow!”® In his experience, most people don’t always need more money first, they need clarity, focus, and wholeness. ​ Raised in the inner city of New York, WD’s journey has been anything but linear. He has faced failure, started over, and learned firsthand what it takes to rebuild not just financially, but mentally, emotionally, and spiritually. He dropped out of high school, passed his GED on his third attempt, and had to develop discipline and perspective long before he ever saw results",
+      "rect": {
+        "x": 0,
+        "y": 454,
+        "width": 1440,
+        "height": 4430
+      },
+      "style": {
+        "display": "block",
+        "position": "relative",
+        "color": "rgb(0, 0, 0)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "backgroundImage": "none",
+        "borderColor": "rgb(0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "fontFamily": "Arial, Helvetica, sans-serif",
+        "fontSize": "10px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "normal",
+        "textAlign": "start",
+        "textTransform": "none",
+        "padding": "0px",
+        "margin": "0px",
+        "gap": "normal"
+      }
+    },
+    {
+      "tag": "section",
+      "id": "comp-mahbr6yd",
+      "classes": [
+        "Le88gL",
+        "comp-mahbr6yd",
+        "wixui-section"
+      ],
+      "role": null,
+      "ariaLabel": null,
+      "text": "Author Mentor Speaker Coach WD Brown is the voice behind a simple but powerful question: “You Ready? Let’s Grow!”® In his experience, most people don’t always need more money first, they need clarity, focus, and wholeness. ​ Raised in the inner city of New York, WD’s journey has been anything but linear. He has faced failure, started over, and learned firsthand what it takes to rebuild not just financially, but mentally, emotionally, and spiritually. He dropped out of high school, passed his GED on his third attempt, and had to develop discipline and perspective long before he ever saw results",
+      "rect": {
+        "x": 0,
+        "y": 454,
+        "width": 1440,
+        "height": 3134
+      },
+      "style": {
+        "display": "block",
+        "position": "relative",
+        "color": "rgb(0, 0, 0)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "backgroundImage": "none",
+        "borderColor": "rgb(0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "fontFamily": "Arial, Helvetica, sans-serif",
+        "fontSize": "10px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "normal",
+        "textAlign": "start",
+        "textTransform": "none",
+        "padding": "0px",
+        "margin": "0px",
+        "gap": "normal"
+      }
+    },
+    {
+      "tag": "section",
+      "id": "comp-mahbr6yg",
+      "classes": [
+        "comp-mahbr6yg",
+        "CeUMmm",
+        "wixui-column-strip"
+      ],
+      "role": null,
+      "ariaLabel": null,
+      "text": "Author Mentor Speaker Coach",
+      "rect": {
+        "x": 0,
+        "y": 454,
+        "width": 1440,
+        "height": 639
+      },
+      "style": {
+        "display": "flex",
+        "position": "relative",
+        "color": "rgb(0, 0, 0)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "backgroundImage": "none",
+        "borderColor": "rgb(0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "fontFamily": "Arial, Helvetica, sans-serif",
+        "fontSize": "10px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "normal",
+        "textAlign": "start",
+        "textTransform": "none",
+        "padding": "0px",
+        "margin": "0px 0px 20px",
+        "gap": "normal"
+      }
+    },
+    {
+      "tag": "section",
+      "id": "comp-mt0wot4f",
+      "classes": [
+        "Le88gL",
+        "comp-mt0wot4f",
+        "wixui-section"
+      ],
+      "role": null,
+      "ariaLabel": null,
+      "text": "Download WD Brown's Speaker Sheet Visit WD Brown's LinkTree",
+      "rect": {
+        "x": 0,
+        "y": 3588,
+        "width": 1440,
+        "height": 164
+      },
+      "style": {
+        "display": "block",
+        "position": "relative",
+        "color": "rgb(0, 0, 0)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "backgroundImage": "none",
+        "borderColor": "rgb(0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "fontFamily": "Arial, Helvetica, sans-serif",
+        "fontSize": "10px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "normal",
+        "textAlign": "start",
+        "textTransform": "none",
+        "padding": "0px",
+        "margin": "0px",
+        "gap": "normal"
+      }
+    },
+    {
+      "tag": "section",
+      "id": "comp-mt0wp1c3",
+      "classes": [
+        "comp-mt0wp1c3",
+        "CeUMmm",
+        "wixui-column-strip"
+      ],
+      "role": null,
+      "ariaLabel": null,
+      "text": "Download WD Brown's Speaker Sheet Visit WD Brown's LinkTree",
+      "rect": {
+        "x": 0,
+        "y": 3598,
+        "width": 1440,
+        "height": 154
+      },
+      "style": {
+        "display": "flex",
+        "position": "relative",
+        "color": "rgb(0, 0, 0)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "backgroundImage": "none",
+        "borderColor": "rgb(0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "fontFamily": "Arial, Helvetica, sans-serif",
+        "fontSize": "10px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "normal",
+        "textAlign": "start",
+        "textTransform": "none",
+        "padding": "0px",
+        "margin": "10px 0px 0px",
+        "gap": "normal"
+      }
+    },
+    {
+      "tag": "section",
+      "id": "comp-mokjhy55",
+      "classes": [
+        "Le88gL",
+        "comp-mokjhy55",
+        "wixui-section"
+      ],
+      "role": null,
+      "ariaLabel": null,
+      "text": "​ Are you ready to take the next step toward achieving your goals? Interested in having WD Brown speak at your event? Contact the Vision Buildaz team today. We’re here to help. “You Ready? Let’s Grow!”® Please Complete Form Details EMAIL SUBJECT Choose an option Choose an option Speaking Inquiry Coaching Session(s) Book Tours General Inquiry ADD MESSAGE I accept terms & conditions SUBMIT CONTACT US",
+      "rect": {
+        "x": 0,
+        "y": 3752,
+        "width": 1440,
+        "height": 1132
+      },
+      "style": {
+        "display": "block",
+        "position": "relative",
+        "color": "rgb(0, 0, 0)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "backgroundImage": "none",
+        "borderColor": "rgb(0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "fontFamily": "Arial, Helvetica, sans-serif",
+        "fontSize": "10px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "normal",
+        "textAlign": "start",
+        "textTransform": "none",
+        "padding": "0px",
+        "margin": "0px",
+        "gap": "normal"
+      }
+    },
+    {
+      "tag": "footer",
+      "id": "SITE_FOOTER",
+      "classes": [
+        "MLzr0a",
+        "SITE_FOOTER",
+        "wixui-footer"
+      ],
+      "role": null,
+      "ariaLabel": null,
+      "text": "Copyright Vision Buildaz, LLC 2026 | Miami, Florida",
+      "rect": {
+        "x": 0,
+        "y": 4884,
+        "width": 1440,
+        "height": 135
+      },
+      "style": {
+        "display": "block",
+        "position": "relative",
+        "color": "rgb(0, 0, 0)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "backgroundImage": "none",
+        "borderColor": "rgb(0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "fontFamily": "Arial, Helvetica, sans-serif",
+        "fontSize": "10px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "normal",
+        "textAlign": "start",
+        "textTransform": "none",
+        "padding": "0px",
+        "margin": "0px",
+        "gap": "normal"
+      }
+    }
+  ],
+  "headings": [
+    {
+      "tag": "h1",
+      "id": null,
+      "classes": [
+        "font_0",
+        "wixui-rich-text__text"
+      ],
+      "role": null,
+      "ariaLabel": null,
+      "text": "YOU READY? LET’S GROW!®",
+      "rect": {
+        "x": 230,
+        "y": 353,
+        "width": 979,
+        "height": 66
+      },
+      "style": {
+        "display": "block",
+        "position": "static",
+        "color": "rgb(65, 65, 65)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "backgroundImage": "none",
+        "borderColor": "rgb(65, 65, 65)",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "fontFamily": "proxima-n-w01-reg, sans-serif",
+        "fontSize": "38px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "normal",
+        "textAlign": "center",
+        "textTransform": "none",
+        "padding": "0px",
+        "margin": "0px",
+        "gap": "normal"
+      }
+    },
+    {
+      "tag": "h3",
+      "id": null,
+      "classes": [
+        "font_3",
+        "wixui-rich-text__text"
+      ],
+      "role": null,
+      "ariaLabel": null,
+      "text": "Author Mentor Speaker Coach",
+      "rect": {
+        "x": 389,
+        "y": 510,
+        "width": 450,
+        "height": 521
+      },
+      "style": {
+        "display": "block",
+        "position": "static",
+        "color": "rgb(65, 65, 65)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "backgroundImage": "none",
+        "borderColor": "rgb(65, 65, 65)",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "fontFamily": "proxima-n-w01-reg, sans-serif",
+        "fontSize": "71px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "99.4px",
+        "textAlign": "start",
+        "textTransform": "none",
+        "padding": "0px",
+        "margin": "0px",
+        "gap": "normal"
+      }
+    },
+    {
+      "tag": "h5",
+      "id": null,
+      "classes": [
+        "font_5",
+        "wixui-rich-text__text"
+      ],
+      "role": null,
+      "ariaLabel": null,
+      "text": "WD Brown is the voice behind a simple but powerful question: “You Ready? Let’s Grow!”® In his experience, most people don’t always need more money first, they need clarity, focus, and wholeness. ​ Raised in the inner city of New York, WD’s journey has been anything but linear. He has faced failure, started over, and learned firsthand what it takes to rebuild not just financially, but mentally, emotionally, and spiritually. He dropped out of high school, passed his GED on his third attempt, and had to develop discipline and perspective long before he ever saw results. ​ That journey shaped his ",
+      "rect": {
+        "x": 267,
+        "y": 1205,
+        "width": 899,
+        "height": 2380
+      },
+      "style": {
+        "display": "block",
+        "position": "static",
+        "color": "rgb(65, 65, 65)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "backgroundImage": "none",
+        "borderColor": "rgb(65, 65, 65)",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "fontFamily": "proxima-n-w01-reg, sans-serif",
+        "fontSize": "25px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "35px",
+        "textAlign": "start",
+        "textTransform": "none",
+        "padding": "0px",
+        "margin": "0px",
+        "gap": "normal"
+      }
+    },
+    {
+      "tag": "h2",
+      "id": null,
+      "classes": [
+        "font_8",
+        "wixui-rich-text__text"
+      ],
+      "role": null,
+      "ariaLabel": null,
+      "text": "Please Complete Form Details",
+      "rect": {
+        "x": 506,
+        "y": 4043,
+        "width": 401,
+        "height": 30
+      },
+      "style": {
+        "display": "block",
+        "position": "static",
+        "color": "rgb(65, 65, 65)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "backgroundImage": "none",
+        "borderColor": "rgb(65, 65, 65)",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "fontFamily": "proxima-n-w01-reg, sans-serif",
+        "fontSize": "20px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "28px",
+        "textAlign": "center",
+        "textTransform": "none",
+        "padding": "0px",
+        "margin": "0px",
+        "gap": "normal"
+      }
+    },
+    {
+      "tag": "h2",
+      "id": null,
+      "classes": [
+        "font_2",
+        "wixui-rich-text__text"
+      ],
+      "role": null,
+      "ariaLabel": null,
+      "text": "CONTACT US",
+      "rect": {
+        "x": 252,
+        "y": 3777,
+        "width": 980,
+        "height": 87
+      },
+      "style": {
+        "display": "block",
+        "position": "static",
+        "color": "rgb(65, 65, 65)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "backgroundImage": "none",
+        "borderColor": "rgb(65, 65, 65)",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "fontFamily": "proxima-n-w01-reg, sans-serif",
+        "fontSize": "50px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "normal",
+        "textAlign": "center",
+        "textTransform": "none",
+        "padding": "0px",
+        "margin": "0px",
+        "gap": "normal"
+      }
+    },
+    {
+      "tag": "h2",
+      "id": null,
+      "classes": [
+        "font_2",
+        "wixui-rich-text__text"
+      ],
+      "role": null,
+      "ariaLabel": null,
+      "text": "Copyright Vision Buildaz, LLC 2026 | Miami, Florida",
+      "rect": {
+        "x": 230,
+        "y": 4903,
+        "width": 980,
+        "height": 33
+      },
+      "style": {
+        "display": "block",
+        "position": "static",
+        "color": "rgb(65, 65, 65)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "backgroundImage": "none",
+        "borderColor": "rgb(65, 65, 65)",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "fontFamily": "proxima-n-w01-reg, sans-serif",
+        "fontSize": "19px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "normal",
+        "textAlign": "center",
+        "textTransform": "none",
+        "padding": "0px",
+        "margin": "0px",
+        "gap": "normal"
+      }
+    }
+  ],
+  "visibleTextNodes": [
+    {
+      "tag": "div",
+      "id": null,
+      "classes": [],
+      "role": null,
+      "ariaLabel": null,
+      "text": "Home Let's Grow About Our Founder Speaker Contact YOU READY? LET’S GROW!®",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 1440,
+        "height": 454
+      },
+      "style": {
+        "display": "grid",
+        "position": "static",
+        "color": "rgb(0, 0, 0)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "backgroundImage": "none",
+        "borderColor": "rgb(0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "fontFamily": "Arial, Helvetica, sans-serif",
+        "fontSize": "10px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "normal",
+        "textAlign": "start",
+        "textTransform": "none",
+        "padding": "0px",
+        "margin": "0px",
+        "gap": "normal"
+      }
+    },
+    {
+      "tag": "ul",
+      "id": "comp-kzb4v3cmitemsContainer",
+      "classes": [
+        "U7fR3t"
+      ],
+      "role": null,
+      "ariaLabel": null,
+      "text": "Home Let's Grow About Our Founder Speaker Contact",
+      "rect": {
+        "x": 236,
+        "y": 236,
+        "width": 975,
+        "height": 50
+      },
+      "style": {
+        "display": "block",
+        "position": "absolute",
+        "color": "rgb(0, 0, 0)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "backgroundImage": "none",
+        "borderColor": "rgb(0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "fontFamily": "Arial, Helvetica, sans-serif",
+        "fontSize": "10px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "normal",
+        "textAlign": "center",
+        "textTransform": "none",
+        "padding": "0px",
+        "margin": "0px",
+        "gap": "normal"
+      }
+    },
+    {
+      "tag": "p",
+      "id": "comp-kzb4v3cm0label",
+      "classes": [
+        "wGxoBM"
+      ],
+      "role": null,
+      "ariaLabel": null,
+      "text": "Home",
+      "rect": {
+        "x": 425,
+        "y": 236,
+        "width": 70,
+        "height": 50
+      },
+      "style": {
+        "display": "inline-block",
+        "position": "static",
+        "color": "rgb(0, 0, 0)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "backgroundImage": "none",
+        "borderColor": "rgb(0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "fontFamily": "proxima-n-w01-reg, sans-serif",
+        "fontSize": "19px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "50px",
+        "textAlign": "center",
+        "textTransform": "none",
+        "padding": "0px 10px",
+        "margin": "0px",
+        "gap": "normal"
+      }
+    },
+    {
+      "tag": "p",
+      "id": "comp-kzb4v3cm1label",
+      "classes": [
+        "wGxoBM"
+      ],
+      "role": null,
+      "ariaLabel": null,
+      "text": "Let's Grow",
+      "rect": {
+        "x": 505,
+        "y": 236,
+        "width": 108,
+        "height": 50
+      },
+      "style": {
+        "display": "inline-block",
+        "position": "static",
+        "color": "rgb(0, 0, 0)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "backgroundImage": "none",
+        "borderColor": "rgb(0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "fontFamily": "proxima-n-w01-reg, sans-serif",
+        "fontSize": "19px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "50px",
+        "textAlign": "center",
+        "textTransform": "none",
+        "padding": "0px 10px",
+        "margin": "0px",
+        "gap": "normal"
+      }
+    },
+    {
+      "tag": "p",
+      "id": "comp-kzb4v3cm2label",
+      "classes": [
+        "wGxoBM"
+      ],
+      "role": null,
+      "ariaLabel": null,
+      "text": "About",
+      "rect": {
+        "x": 623,
+        "y": 236,
+        "width": 70,
+        "height": 50
+      },
+      "style": {
+        "display": "inline-block",
+        "position": "static",
+        "color": "rgb(0, 0, 0)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "backgroundImage": "none",
+        "borderColor": "rgb(0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "fontFamily": "proxima-n-w01-reg, sans-serif",
+        "fontSize": "19px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "50px",
+        "textAlign": "center",
+        "textTransform": "none",
+        "padding": "0px 10px",
+        "margin": "0px",
+        "gap": "normal"
+      }
+    },
+    {
+      "tag": "p",
+      "id": "comp-kzb4v3cm3label",
+      "classes": [
+        "wGxoBM"
+      ],
+      "role": null,
+      "ariaLabel": null,
+      "text": "Our Founder",
+      "rect": {
+        "x": 703,
+        "y": 236,
+        "width": 126,
+        "height": 50
+      },
+      "style": {
+        "display": "inline-block",
+        "position": "static",
+        "color": "rgb(151, 136, 25)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "backgroundImage": "none",
+        "borderColor": "rgb(151, 136, 25)",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "fontFamily": "proxima-n-w01-reg, sans-serif",
+        "fontSize": "19px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "50px",
+        "textAlign": "center",
+        "textTransform": "none",
+        "padding": "0px 10px",
+        "margin": "0px",
+        "gap": "normal"
+      }
+    },
+    {
+      "tag": "p",
+      "id": "comp-kzb4v3cm4label",
+      "classes": [
+        "wGxoBM"
+      ],
+      "role": null,
+      "ariaLabel": null,
+      "text": "Speaker",
+      "rect": {
+        "x": 839,
+        "y": 236,
+        "width": 89,
+        "height": 50
+      },
+      "style": {
+        "display": "inline-block",
+        "position": "static",
+        "color": "rgb(0, 0, 0)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "backgroundImage": "none",
+        "borderColor": "rgb(0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "fontFamily": "proxima-n-w01-reg, sans-serif",
+        "fontSize": "19px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "50px",
+        "textAlign": "center",
+        "textTransform": "none",
+        "padding": "0px 10px",
+        "margin": "0px",
+        "gap": "normal"
+      }
+    },
+    {
+      "tag": "p",
+      "id": "comp-kzb4v3cm5label",
+      "classes": [
+        "wGxoBM"
+      ],
+      "role": null,
+      "ariaLabel": null,
+      "text": "Contact",
+      "rect": {
+        "x": 938,
+        "y": 236,
+        "width": 85,
+        "height": 50
+      },
+      "style": {
+        "display": "inline-block",
+        "position": "static",
+        "color": "rgb(0, 0, 0)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "backgroundImage": "none",
+        "borderColor": "rgb(0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "fontFamily": "proxima-n-w01-reg, sans-serif",
+        "fontSize": "19px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "50px",
+        "textAlign": "center",
+        "textTransform": "none",
+        "padding": "0px 10px",
+        "margin": "0px",
+        "gap": "normal"
+      }
+    },
+    {
+      "tag": "h1",
+      "id": null,
+      "classes": [
+        "font_0",
+        "wixui-rich-text__text"
+      ],
+      "role": null,
+      "ariaLabel": null,
+      "text": "YOU READY? LET’S GROW!®",
+      "rect": {
+        "x": 230,
+        "y": 353,
+        "width": 979,
+        "height": 66
+      },
+      "style": {
+        "display": "block",
+        "position": "static",
+        "color": "rgb(65, 65, 65)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "backgroundImage": "none",
+        "borderColor": "rgb(65, 65, 65)",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "fontFamily": "proxima-n-w01-reg, sans-serif",
+        "fontSize": "38px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "normal",
+        "textAlign": "center",
+        "textTransform": "none",
+        "padding": "0px",
+        "margin": "0px",
+        "gap": "normal"
+      }
+    },
+    {
+      "tag": "span",
+      "id": null,
+      "classes": [
+        "wixui-rich-text__text"
+      ],
+      "role": null,
+      "ariaLabel": null,
+      "text": "YOU READY? LET’S GROW!",
+      "rect": {
+        "x": 455,
+        "y": 353,
+        "width": 516,
+        "height": 66
+      },
+      "style": {
+        "display": "inline",
+        "position": "static",
+        "color": "rgb(255, 255, 255)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "backgroundImage": "none",
+        "borderColor": "rgb(255, 255, 255)",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "fontFamily": "trirong, serif",
+        "fontSize": "38px",
+        "fontWeight": "700",
+        "letterSpacing": "normal",
+        "lineHeight": "normal",
+        "textAlign": "center",
+        "textTransform": "none",
+        "padding": "0px",
+        "margin": "0px",
+        "gap": "normal"
+      }
+    },
+    {
+      "tag": "span",
+      "id": null,
+      "classes": [
+        "wixui-rich-text__text"
+      ],
+      "role": null,
+      "ariaLabel": null,
+      "text": "®",
+      "rect": {
+        "x": 971,
+        "y": 377,
+        "width": 12,
+        "height": 27
+      },
+      "style": {
+        "display": "inline",
+        "position": "static",
+        "color": "rgb(255, 255, 255)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "backgroundImage": "none",
+        "borderColor": "rgb(255, 255, 255)",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "fontFamily": "proxima-n-w01-reg, sans-serif",
+        "fontSize": "25px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "normal",
+        "textAlign": "center",
+        "textTransform": "none",
+        "padding": "0px",
+        "margin": "0px",
+        "gap": "normal"
+      }
+    },
+    {
+      "tag": "span",
+      "id": null,
+      "classes": [
+        "wixui-rich-text__text"
+      ],
+      "role": null,
+      "ariaLabel": null,
+      "text": "Author Mentor Speaker Coach",
+      "rect": {
+        "x": 389,
+        "y": 530,
+        "width": 177,
+        "height": 387
+      },
+      "style": {
+        "display": "inline",
+        "position": "static",
+        "color": "rgb(65, 65, 65)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "backgroundImage": "none",
+        "borderColor": "rgb(65, 65, 65)",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "fontFamily": "avenida-w01, fantasy",
+        "fontSize": "71px",
+        "fontWeight": "700",
+        "letterSpacing": "normal",
+        "lineHeight": "99.4px",
+        "textAlign": "start",
+        "textTransform": "none",
+        "padding": "0px",
+        "margin": "0px",
+        "gap": "normal"
+      }
+    },
+    {
+      "tag": "span",
+      "id": null,
+      "classes": [
+        "color_36",
+        "wixui-rich-text__text"
+      ],
+      "role": null,
+      "ariaLabel": null,
+      "text": "Author",
+      "rect": {
+        "x": 389,
+        "y": 530,
+        "width": 165,
+        "height": 71
+      },
+      "style": {
+        "display": "inline",
+        "position": "static",
+        "color": "rgb(255, 255, 255)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "backgroundImage": "none",
+        "borderColor": "rgb(255, 255, 255)",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "fontFamily": "avenida-w01, fantasy",
+        "fontSize": "71px",
+        "fontWeight": "700",
+        "letterSpacing": "normal",
+        "lineHeight": "99.4px",
+        "textAlign": "start",
+        "textTransform": "none",
+        "padding": "0px",
+        "margin": "0px",
+        "gap": "normal"
+      }
+    },
+    {
+      "tag": "span",
+      "id": null,
+      "classes": [
+        "color_36",
+        "wixui-rich-text__text"
+      ],
+      "role": null,
+      "ariaLabel": null,
+      "text": "Mentor Speaker",
+      "rect": {
+        "x": 389,
+        "y": 635,
+        "width": 177,
+        "height": 176
+      },
+      "style": {
+        "display": "inline",
+        "position": "static",
+        "color": "rgb(255, 255, 255)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "backgroundImage": "none",
+        "borderColor": "rgb(255, 255, 255)",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "fontFamily": "avenida-w01, fantasy",
+        "fontSize": "71px",
+        "fontWeight": "700",
+        "letterSpacing": "normal",
+        "lineHeight": "99.4px",
+        "textAlign": "start",
+        "textTransform": "none",
+        "padding": "0px",
+        "margin": "0px",
+        "gap": "normal"
+      }
+    },
+    {
+      "tag": "span",
+      "id": null,
+      "classes": [
+        "wixui-rich-text__text"
+      ],
+      "role": null,
+      "ariaLabel": null,
+      "text": "Coach",
+      "rect": {
+        "x": 389,
+        "y": 846,
+        "width": 138,
+        "height": 71
+      },
+      "style": {
+        "display": "inline",
+        "position": "static",
+        "color": "rgb(255, 255, 255)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "backgroundImage": "none",
+        "borderColor": "rgb(255, 255, 255)",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "fontFamily": "avenida-w01, fantasy",
+        "fontSize": "71px",
+        "fontWeight": "700",
+        "letterSpacing": "normal",
+        "lineHeight": "99.4px",
+        "textAlign": "start",
+        "textTransform": "none",
+        "padding": "0px",
+        "margin": "0px",
+        "gap": "normal"
+      }
+    },
+    {
+      "tag": "span",
+      "id": null,
+      "classes": [
+        "wixui-rich-text__text"
+      ],
+      "role": null,
+      "ariaLabel": null,
+      "text": "®",
+      "rect": {
+        "x": 546,
+        "y": 1279,
+        "width": 12,
+        "height": 27
+      },
+      "style": {
+        "display": "inline",
+        "position": "static",
+        "color": "rgb(65, 65, 65)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "backgroundImage": "none",
+        "borderColor": "rgb(65, 65, 65)",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "fontFamily": "proxima-n-w01-reg, sans-serif",
+        "fontSize": "25px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "35px",
+        "textAlign": "start",
+        "textTransform": "none",
+        "padding": "0px",
+        "margin": "0px",
+        "gap": "normal"
+      }
+    },
+    {
+      "tag": "span",
+      "id": null,
+      "classes": [
+        "wixui-rich-text__text"
+      ],
+      "role": null,
+      "ariaLabel": null,
+      "text": "®",
+      "rect": {
+        "x": 924,
+        "y": 1804,
+        "width": 12,
+        "height": 27
+      },
+      "style": {
+        "display": "inline",
+        "position": "static",
+        "color": "rgb(65, 65, 65)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "backgroundImage": "none",
+        "borderColor": "rgb(65, 65, 65)",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "fontFamily": "proxima-n-w01-reg, sans-serif",
+        "fontSize": "25px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "35px",
+        "textAlign": "start",
+        "textTransform": "none",
+        "padding": "0px",
+        "margin": "0px",
+        "gap": "normal"
+      }
+    },
+    {
+      "tag": "span",
+      "id": null,
+      "classes": [
+        "color_37",
+        "wixui-rich-text__text"
+      ],
+      "role": null,
+      "ariaLabel": null,
+      "text": "®,",
+      "rect": {
+        "x": 702,
+        "y": 2119,
+        "width": 18,
+        "height": 27
+      },
+      "style": {
+        "display": "inline",
+        "position": "static",
+        "color": "rgb(65, 65, 65)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "backgroundImage": "none",
+        "borderColor": "rgb(65, 65, 65)",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "fontFamily": "proxima-n-w01-reg, sans-serif",
+        "fontSize": "25px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "35px",
+        "textAlign": "start",
+        "textTransform": "none",
+        "padding": "0px",
+        "margin": "0px",
+        "gap": "normal"
+      }
+    },
+    {
+      "tag": "span",
+      "id": null,
+      "classes": [
+        "wixui-rich-text__text"
+      ],
+      "role": null,
+      "ariaLabel": null,
+      "text": "®",
+      "rect": {
+        "x": 702,
+        "y": 2119,
+        "width": 12,
+        "height": 27
+      },
+      "style": {
+        "display": "inline",
+        "position": "static",
+        "color": "rgb(65, 65, 65)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "backgroundImage": "none",
+        "borderColor": "rgb(65, 65, 65)",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "fontFamily": "proxima-n-w01-reg, sans-serif",
+        "fontSize": "25px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "35px",
+        "textAlign": "start",
+        "textTransform": "none",
+        "padding": "0px",
+        "margin": "0px",
+        "gap": "normal"
+      }
+    },
+    {
+      "tag": "span",
+      "id": null,
+      "classes": [
+        "wixui-rich-text__text"
+      ],
+      "role": null,
+      "ariaLabel": null,
+      "text": "®",
+      "rect": {
+        "x": 527,
+        "y": 3554,
+        "width": 12,
+        "height": 27
+      },
+      "style": {
+        "display": "inline",
+        "position": "static",
+        "color": "rgb(65, 65, 65)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "backgroundImage": "none",
+        "borderColor": "rgb(65, 65, 65)",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "fontFamily": "proxima-n-w01-reg, sans-serif",
+        "fontSize": "25px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "35px",
+        "textAlign": "start",
+        "textTransform": "none",
+        "padding": "0px",
+        "margin": "0px",
+        "gap": "normal"
+      }
+    },
+    {
+      "tag": "div",
+      "id": null,
+      "classes": [],
+      "role": null,
+      "ariaLabel": null,
+      "text": "Download WD Brown's Speaker Sheet Visit WD Brown's LinkTree",
+      "rect": {
+        "x": 334,
+        "y": 3637,
+        "width": 780,
+        "height": 76
+      },
+      "style": {
+        "display": "grid",
+        "position": "static",
+        "color": "rgb(0, 0, 0)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "backgroundImage": "none",
+        "borderColor": "rgb(0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "fontFamily": "Arial, Helvetica, sans-serif",
+        "fontSize": "10px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "normal",
+        "textAlign": "start",
+        "textTransform": "none",
+        "padding": "0px",
+        "margin": "0px",
+        "gap": "normal"
+      }
+    },
+    {
+      "tag": "span",
+      "id": null,
+      "classes": [
+        "StylableButton2545352419__label",
+        "wixui-button__label"
+      ],
+      "role": null,
+      "ariaLabel": null,
+      "text": "Download WD Brown's Speaker Sheet",
+      "rect": {
+        "x": 345,
+        "y": 3665,
+        "width": 304,
+        "height": 21
+      },
+      "style": {
+        "display": "block",
+        "position": "static",
+        "color": "rgb(65, 65, 65)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "backgroundImage": "none",
+        "borderColor": "rgb(65, 65, 65)",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "fontFamily": "\"playfair display\", serif",
+        "fontSize": "16px",
+        "fontWeight": "700",
+        "letterSpacing": "0.8px",
+        "lineHeight": "normal",
+        "textAlign": "center",
+        "textTransform": "none",
+        "padding": "0px",
+        "margin": "0px",
+        "gap": "normal"
+      }
+    },
+    {
+      "tag": "span",
+      "id": null,
+      "classes": [
+        "StylableButton2545352419__label",
+        "wixui-button__label"
+      ],
+      "role": null,
+      "ariaLabel": null,
+      "text": "Visit WD Brown's LinkTree",
+      "rect": {
+        "x": 841,
+        "y": 3665,
+        "width": 219,
+        "height": 21
+      },
+      "style": {
+        "display": "block",
+        "position": "static",
+        "color": "rgb(65, 65, 65)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "backgroundImage": "none",
+        "borderColor": "rgb(65, 65, 65)",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "fontFamily": "\"playfair display\", serif",
+        "fontSize": "16px",
+        "fontWeight": "700",
+        "letterSpacing": "0.8px",
+        "lineHeight": "normal",
+        "textAlign": "center",
+        "textTransform": "none",
+        "padding": "0px",
+        "margin": "0px",
+        "gap": "normal"
+      }
+    },
+    {
+      "tag": "div",
+      "id": null,
+      "classes": [],
+      "role": null,
+      "ariaLabel": null,
+      "text": "​ Are you ready to take the next step toward achieving your goals? Interested in having WD Brown speak at your event? Contact the Vision Buildaz team today. We’re here to help. “You Ready? Let’s Grow!”® Please Complete Form Details EMAIL SUBJECT Choose an option Choose an option Speaking Inquiry Coaching Session(s) Book Tours General Inquiry ADD MESSAGE I accept terms & conditions SUBMIT CONTACT US",
+      "rect": {
+        "x": 0,
+        "y": 3752,
+        "width": 1440,
+        "height": 1132
+      },
+      "style": {
+        "display": "grid",
+        "position": "static",
+        "color": "rgb(0, 0, 0)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "backgroundImage": "none",
+        "borderColor": "rgb(0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "fontFamily": "Arial, Helvetica, sans-serif",
+        "fontSize": "10px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "normal",
+        "textAlign": "start",
+        "textTransform": "none",
+        "padding": "0px",
+        "margin": "0px",
+        "gap": "normal"
+      }
+    },
+    {
+      "tag": "div",
+      "id": "comp-mokjhy5j",
+      "classes": [
+        "N8MGzv",
+        "_v6ohL",
+        "AWXfZq",
+        "PO9MfV",
+        "comp-mokjhy5j",
+        "wixui-rich-text"
+      ],
+      "role": null,
+      "ariaLabel": null,
+      "text": "​ Are you ready to take the next step toward achieving your goals? Interested in having WD Brown speak at your event? Contact the Vision Buildaz team today. We’re here to help. “You Ready? Let’s Grow!”®",
+      "rect": {
+        "x": 316,
+        "y": 3849,
+        "width": 807,
+        "height": 195
+      },
+      "style": {
+        "display": "block",
+        "position": "relative",
+        "color": "rgb(0, 0, 0)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "backgroundImage": "none",
+        "borderColor": "rgb(0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "fontFamily": "Arial, Helvetica, sans-serif",
+        "fontSize": "10px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "normal",
+        "textAlign": "start",
+        "textTransform": "none",
+        "padding": "0px",
+        "margin": "0px 0px -48px 230px",
+        "gap": "normal"
+      }
+    },
+    {
+      "tag": "span",
+      "id": null,
+      "classes": [
+        "wixui-rich-text__text"
+      ],
+      "role": null,
+      "ariaLabel": null,
+      "text": "Are you ready to take the next step toward achieving your goals? Interested in having WD Brown speak at your event? Contact the Vision Buildaz team today. We’re here to help. “You Ready? Let’s Grow!”®",
+      "rect": {
+        "x": 348,
+        "y": 3890,
+        "width": 743,
+        "height": 147
+      },
+      "style": {
+        "display": "inline",
+        "position": "static",
+        "color": "rgb(255, 255, 255)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "backgroundImage": "none",
+        "borderColor": "rgb(255, 255, 255)",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "fontFamily": "raleway, sans-serif",
+        "fontSize": "25px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "35px",
+        "textAlign": "center",
+        "textTransform": "none",
+        "padding": "0px",
+        "margin": "0px",
+        "gap": "normal"
+      }
+    },
+    {
+      "tag": "div",
+      "id": null,
+      "classes": [],
+      "role": null,
+      "ariaLabel": null,
+      "text": "Please Complete Form Details EMAIL SUBJECT Choose an option Choose an option Speaking Inquiry Coaching Session(s) Book Tours General Inquiry ADD MESSAGE I accept terms & conditions SUBMIT",
+      "rect": {
+        "x": 466,
+        "y": 3996,
+        "width": 472,
+        "height": 856
+      },
+      "style": {
+        "display": "grid",
+        "position": "static",
+        "color": "rgb(0, 0, 0)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "backgroundImage": "none",
+        "borderColor": "rgb(0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "fontFamily": "Arial, Helvetica, sans-serif",
+        "fontSize": "10px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "normal",
+        "textAlign": "start",
+        "textTransform": "none",
+        "padding": "0px",
+        "margin": "0px",
+        "gap": "normal"
+      }
+    },
+    {
+      "tag": "span",
+      "id": null,
+      "classes": [
+        "wixui-rich-text__text"
+      ],
+      "role": null,
+      "ariaLabel": null,
+      "text": "Please Complete Form Details",
+      "rect": {
+        "x": 572,
+        "y": 4045,
+        "width": 270,
+        "height": 24
+      },
+      "style": {
+        "display": "inline",
+        "position": "static",
+        "color": "rgb(255, 255, 255)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "backgroundImage": "none",
+        "borderColor": "rgb(255, 255, 255)",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "fontFamily": "avenir-lt-w01_35-light1475496, avenir-lt-w05_35-light, sans-serif",
+        "fontSize": "20px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "28px",
+        "textAlign": "center",
+        "textTransform": "none",
+        "padding": "0px",
+        "margin": "0px",
+        "gap": "normal"
+      }
+    },
+    {
+      "tag": "label",
+      "id": null,
+      "classes": [
+        "QyrExM",
+        "wixui-text-input__label"
+      ],
+      "role": null,
+      "ariaLabel": null,
+      "text": "EMAIL",
+      "rect": {
+        "x": 497,
+        "y": 4101,
+        "width": 410,
+        "height": 13
+      },
+      "style": {
+        "display": "block",
+        "position": "static",
+        "color": "rgb(255, 255, 255)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "backgroundImage": "none",
+        "borderColor": "rgb(255, 255, 255)",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "fontFamily": "avenir-lt-w01_35-light1475496, sans-serif",
+        "fontSize": "13px",
+        "fontWeight": "700",
+        "letterSpacing": "normal",
+        "lineHeight": "13px",
+        "textAlign": "center",
+        "textTransform": "none",
+        "padding": "0px",
+        "margin": "0px 0px 8px",
+        "gap": "normal"
+      }
+    },
+    {
+      "tag": "label",
+      "id": null,
+      "classes": [
+        "QyrExM",
+        "wixui-text-input__label"
+      ],
+      "role": null,
+      "ariaLabel": null,
+      "text": "SUBJECT",
+      "rect": {
+        "x": 497,
+        "y": 4196,
+        "width": 410,
+        "height": 13
+      },
+      "style": {
+        "display": "block",
+        "position": "static",
+        "color": "rgb(255, 255, 255)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "backgroundImage": "none",
+        "borderColor": "rgb(255, 255, 255)",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "fontFamily": "avenir-lt-w01_35-light1475496, sans-serif",
+        "fontSize": "13px",
+        "fontWeight": "700",
+        "letterSpacing": "normal",
+        "lineHeight": "13px",
+        "textAlign": "center",
+        "textTransform": "none",
+        "padding": "0px",
+        "margin": "0px 0px 8px",
+        "gap": "normal"
+      }
+    },
+    {
+      "tag": "div",
+      "id": "comp-mt0wrcu9",
+      "classes": [
+        "qa3D4M",
+        "uvl2Tw",
+        "comp-mt0wrcu9",
+        "wixui-dropdown",
+        "VYqX7C"
+      ],
+      "role": null,
+      "ariaLabel": null,
+      "text": "Choose an option Choose an option Speaking Inquiry Coaching Session(s) Book Tours General Inquiry",
+      "rect": {
+        "x": 488,
+        "y": 4295,
+        "width": 410,
+        "height": 76
+      },
+      "style": {
+        "display": "flex",
+        "position": "relative",
+        "color": "rgb(0, 0, 0)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "backgroundImage": "none",
+        "borderColor": "rgb(0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "fontFamily": "Arial, Helvetica, sans-serif",
+        "fontSize": "10px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "normal",
+        "textAlign": "center",
+        "textTransform": "none",
+        "padding": "0px",
+        "margin": "0px 0px 30px",
+        "gap": "normal"
+      }
+    },
+    {
+      "tag": "label",
+      "id": null,
+      "classes": [
+        "lo03zG",
+        "wixui-dropdown__label"
+      ],
+      "role": null,
+      "ariaLabel": null,
+      "text": "Choose an option",
+      "rect": {
+        "x": 488,
+        "y": 4295,
+        "width": 410,
+        "height": 13
+      },
+      "style": {
+        "display": "block",
+        "position": "static",
+        "color": "rgb(255, 255, 255)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "backgroundImage": "none",
+        "borderColor": "rgb(255, 255, 255)",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "fontFamily": "avenir-lt-w01_35-light1475496, sans-serif",
+        "fontSize": "13px",
+        "fontWeight": "700",
+        "letterSpacing": "normal",
+        "lineHeight": "13px",
+        "textAlign": "center",
+        "textTransform": "none",
+        "padding": "0px",
+        "margin": "0px 0px 8px",
+        "gap": "normal"
+      }
+    },
+    {
+      "tag": "select",
+      "id": "collection_comp-mt0wrcu9",
+      "classes": [
+        "wixui-dropdown__input",
+        "Hae_iI",
+        "has-custom-focus",
+        "ztWMYz"
+      ],
+      "role": null,
+      "ariaLabel": null,
+      "text": "Choose an option Speaking Inquiry Coaching Session(s) Book Tours General Inquiry",
+      "rect": {
+        "x": 488,
+        "y": 4316,
+        "width": 410,
+        "height": 55
+      },
+      "style": {
+        "display": "block",
+        "position": "relative",
+        "color": "rgb(0, 0, 0)",
+        "backgroundColor": "rgb(230, 194, 20)",
+        "backgroundImage": "none",
+        "borderColor": "rgba(29, 103, 205, 0)",
+        "borderRadius": "12px",
+        "boxShadow": "none",
+        "fontFamily": "avenir-lt-w01_35-light1475496, sans-serif",
+        "fontSize": "15px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "21px",
+        "textAlign": "start",
+        "textTransform": "none",
+        "padding": "0px 48px",
+        "margin": "0px",
+        "gap": "normal"
+      }
+    },
+    {
+      "tag": "label",
+      "id": null,
+      "classes": [
+        "P3lL3X",
+        "wixui-text-box__label"
+      ],
+      "role": null,
+      "ariaLabel": null,
+      "text": "ADD MESSAGE",
+      "rect": {
+        "x": 488,
+        "y": 4401,
+        "width": 410,
+        "height": 13
+      },
+      "style": {
+        "display": "inline-block",
+        "position": "static",
+        "color": "rgb(255, 255, 255)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "backgroundImage": "none",
+        "borderColor": "rgb(255, 255, 255)",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "fontFamily": "avenir-lt-w01_35-light1475496, sans-serif",
+        "fontSize": "13px",
+        "fontWeight": "700",
+        "letterSpacing": "normal",
+        "lineHeight": "13px",
+        "textAlign": "center",
+        "textTransform": "none",
+        "padding": "0px",
+        "margin": "0px 0px 8px",
+        "gap": "normal"
+      }
+    },
+    {
+      "tag": "span",
+      "id": null,
+      "classes": [
+        "ueXQuT"
+      ],
+      "role": null,
+      "ariaLabel": null,
+      "text": "I accept terms & conditions",
+      "rect": {
+        "x": 538,
+        "y": 4545,
+        "width": 182,
+        "height": 18
+      },
+      "style": {
+        "display": "inline",
+        "position": "static",
+        "color": "rgb(255, 255, 255)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "backgroundImage": "none",
+        "borderColor": "rgb(255, 255, 255)",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "fontFamily": "avenir-lt-w01_35-light1475496, sans-serif",
+        "fontSize": "15px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "15px",
+        "textAlign": "start",
+        "textTransform": "none",
+        "padding": "0px",
+        "margin": "0px",
+        "gap": "normal"
+      }
+    },
+    {
+      "tag": "span",
+      "id": null,
+      "classes": [
+        "OR4Nv8",
+        "wixui-button__label"
+      ],
+      "role": null,
+      "ariaLabel": null,
+      "text": "SUBMIT",
+      "rect": {
+        "x": 672,
+        "y": 4661,
+        "width": 60,
+        "height": 22
+      },
+      "style": {
+        "display": "block",
+        "position": "relative",
+        "color": "rgb(255, 255, 255)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "backgroundImage": "none",
+        "borderColor": "rgb(255, 255, 255)",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "fontFamily": "avenir-lt-w01_85-heavy1475544, sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "22.4px",
+        "textAlign": "start",
+        "textTransform": "none",
+        "padding": "0px",
+        "margin": "0px",
+        "gap": "normal"
+      }
+    },
+    {
+      "tag": "span",
+      "id": null,
+      "classes": [
+        "wixui-rich-text__text"
+      ],
+      "role": null,
+      "ariaLabel": null,
+      "text": "CONTACT US",
+      "rect": {
+        "x": 579,
+        "y": 3777,
+        "width": 326,
+        "height": 87
+      },
+      "style": {
+        "display": "inline",
+        "position": "static",
+        "color": "rgb(255, 255, 255)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "backgroundImage": "none",
+        "borderColor": "rgb(255, 255, 255)",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "fontFamily": "trirong, serif",
+        "fontSize": "50px",
+        "fontWeight": "700",
+        "letterSpacing": "normal",
+        "lineHeight": "normal",
+        "textAlign": "center",
+        "textTransform": "none",
+        "padding": "0px",
+        "margin": "0px",
+        "gap": "normal"
+      }
+    },
+    {
+      "tag": "span",
+      "id": null,
+      "classes": [
+        "wixui-rich-text__text"
+      ],
+      "role": null,
+      "ariaLabel": null,
+      "text": "Copyright Vision Buildaz, LLC 2026 | Miami, Florida",
+      "rect": {
+        "x": 468,
+        "y": 4903,
+        "width": 505,
+        "height": 33
+      },
+      "style": {
+        "display": "inline",
+        "position": "static",
+        "color": "rgb(255, 255, 255)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "backgroundImage": "none",
+        "borderColor": "rgb(255, 255, 255)",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "fontFamily": "trirong, serif",
+        "fontSize": "19px",
+        "fontWeight": "700",
+        "letterSpacing": "normal",
+        "lineHeight": "normal",
+        "textAlign": "center",
+        "textTransform": "none",
+        "padding": "0px",
+        "margin": "0px",
+        "gap": "normal"
+      }
+    }
+  ],
+  "links": [
+    {
+      "tag": "a",
+      "id": null,
+      "classes": [
+        "qMvpu5"
+      ],
+      "role": null,
+      "ariaLabel": null,
+      "text": "Home",
+      "rect": {
+        "x": 420,
+        "y": 236,
+        "width": 80,
+        "height": 50
+      },
+      "style": {
+        "display": "inline-block",
+        "position": "static",
+        "color": "rgb(0, 0, 238)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "backgroundImage": "none",
+        "borderColor": "rgb(0, 0, 238)",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "fontFamily": "proxima-n-w01-reg, sans-serif",
+        "fontSize": "19px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "26.6px",
+        "textAlign": "center",
+        "textTransform": "none",
+        "padding": "0px",
+        "margin": "0px",
+        "gap": "normal"
+      },
+      "href": "https://www.visionbuildaz.com/",
+      "target": "_self"
+    },
+    {
+      "tag": "a",
+      "id": null,
+      "classes": [
+        "qMvpu5"
+      ],
+      "role": null,
+      "ariaLabel": null,
+      "text": "Let's Grow",
+      "rect": {
+        "x": 500,
+        "y": 236,
+        "width": 118,
+        "height": 50
+      },
+      "style": {
+        "display": "inline-block",
+        "position": "static",
+        "color": "rgb(0, 0, 238)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "backgroundImage": "none",
+        "borderColor": "rgb(0, 0, 238)",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "fontFamily": "proxima-n-w01-reg, sans-serif",
+        "fontSize": "19px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "26.6px",
+        "textAlign": "center",
+        "textTransform": "none",
+        "padding": "0px",
+        "margin": "0px",
+        "gap": "normal"
+      },
+      "href": "https://www.visionbuildaz.com/letsgrow",
+      "target": "_self"
+    },
+    {
+      "tag": "a",
+      "id": null,
+      "classes": [
+        "qMvpu5"
+      ],
+      "role": null,
+      "ariaLabel": null,
+      "text": "About",
+      "rect": {
+        "x": 618,
+        "y": 236,
+        "width": 80,
+        "height": 50
+      },
+      "style": {
+        "display": "inline-block",
+        "position": "static",
+        "color": "rgb(0, 0, 238)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "backgroundImage": "none",
+        "borderColor": "rgb(0, 0, 238)",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "fontFamily": "proxima-n-w01-reg, sans-serif",
+        "fontSize": "19px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "26.6px",
+        "textAlign": "center",
+        "textTransform": "none",
+        "padding": "0px",
+        "margin": "0px",
+        "gap": "normal"
+      },
+      "href": "https://www.visionbuildaz.com/about",
+      "target": "_self"
+    },
+    {
+      "tag": "a",
+      "id": null,
+      "classes": [
+        "qMvpu5"
+      ],
+      "role": null,
+      "ariaLabel": null,
+      "text": "Our Founder",
+      "rect": {
+        "x": 698,
+        "y": 236,
+        "width": 136,
+        "height": 50
+      },
+      "style": {
+        "display": "inline-block",
+        "position": "static",
+        "color": "rgb(0, 0, 238)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "backgroundImage": "none",
+        "borderColor": "rgb(0, 0, 238)",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "fontFamily": "proxima-n-w01-reg, sans-serif",
+        "fontSize": "19px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "26.6px",
+        "textAlign": "center",
+        "textTransform": "none",
+        "padding": "0px",
+        "margin": "0px",
+        "gap": "normal"
+      },
+      "href": "https://www.visionbuildaz.com/wdbrown",
+      "target": "_self"
+    },
+    {
+      "tag": "a",
+      "id": null,
+      "classes": [
+        "qMvpu5"
+      ],
+      "role": null,
+      "ariaLabel": null,
+      "text": "Speaker",
+      "rect": {
+        "x": 834,
+        "y": 236,
+        "width": 99,
+        "height": 50
+      },
+      "style": {
+        "display": "inline-block",
+        "position": "static",
+        "color": "rgb(0, 0, 238)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "backgroundImage": "none",
+        "borderColor": "rgb(0, 0, 238)",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "fontFamily": "proxima-n-w01-reg, sans-serif",
+        "fontSize": "19px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "26.6px",
+        "textAlign": "center",
+        "textTransform": "none",
+        "padding": "0px",
+        "margin": "0px",
+        "gap": "normal"
+      },
+      "href": "https://www.visionbuildaz.com/speaker",
+      "target": "_self"
+    },
+    {
+      "tag": "a",
+      "id": null,
+      "classes": [
+        "qMvpu5"
+      ],
+      "role": null,
+      "ariaLabel": null,
+      "text": "Contact",
+      "rect": {
+        "x": 933,
+        "y": 236,
+        "width": 95,
+        "height": 50
+      },
+      "style": {
+        "display": "inline-block",
+        "position": "static",
+        "color": "rgb(0, 0, 238)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "backgroundImage": "none",
+        "borderColor": "rgb(0, 0, 238)",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "fontFamily": "proxima-n-w01-reg, sans-serif",
+        "fontSize": "19px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "26.6px",
+        "textAlign": "center",
+        "textTransform": "none",
+        "padding": "0px",
+        "margin": "0px",
+        "gap": "normal"
+      },
+      "href": "https://www.visionbuildaz.com/contact",
+      "target": "_self"
+    },
+    {
+      "tag": "a",
+      "id": null,
+      "classes": [
+        "twXk19"
+      ],
+      "role": null,
+      "ariaLabel": "Instagram",
+      "text": "",
+      "rect": {
+        "x": 572,
+        "y": 1113,
+        "width": 42,
+        "height": 42
+      },
+      "style": {
+        "display": "block",
+        "position": "static",
+        "color": "rgb(0, 0, 238)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "backgroundImage": "none",
+        "borderColor": "rgb(0, 0, 238)",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "fontFamily": "Arial, Helvetica, sans-serif",
+        "fontSize": "10px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "normal",
+        "textAlign": "start",
+        "textTransform": "none",
+        "padding": "0px",
+        "margin": "0px",
+        "gap": "normal"
+      },
+      "href": "https://www.instagram.com/visionbuildaz",
+      "target": "_blank"
+    },
+    {
+      "tag": "a",
+      "id": null,
+      "classes": [
+        "twXk19"
+      ],
+      "role": null,
+      "ariaLabel": "Facebook",
+      "text": "",
+      "rect": {
+        "x": 634,
+        "y": 1113,
+        "width": 42,
+        "height": 42
+      },
+      "style": {
+        "display": "block",
+        "position": "static",
+        "color": "rgb(0, 0, 238)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "backgroundImage": "none",
+        "borderColor": "rgb(0, 0, 238)",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "fontFamily": "Arial, Helvetica, sans-serif",
+        "fontSize": "10px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "normal",
+        "textAlign": "start",
+        "textTransform": "none",
+        "padding": "0px",
+        "margin": "0px",
+        "gap": "normal"
+      },
+      "href": "https://www.facebook.com/visionbuildaz",
+      "target": "_blank"
+    },
+    {
+      "tag": "a",
+      "id": null,
+      "classes": [
+        "twXk19"
+      ],
+      "role": null,
+      "ariaLabel": "LinkedIn",
+      "text": "",
+      "rect": {
+        "x": 696,
+        "y": 1113,
+        "width": 42,
+        "height": 42
+      },
+      "style": {
+        "display": "block",
+        "position": "static",
+        "color": "rgb(0, 0, 238)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "backgroundImage": "none",
+        "borderColor": "rgb(0, 0, 238)",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "fontFamily": "Arial, Helvetica, sans-serif",
+        "fontSize": "10px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "normal",
+        "textAlign": "start",
+        "textTransform": "none",
+        "padding": "0px",
+        "margin": "0px",
+        "gap": "normal"
+      },
+      "href": "https://il.linkedin.com/company/visionbuildaz",
+      "target": "_blank"
+    },
+    {
+      "tag": "a",
+      "id": null,
+      "classes": [
+        "twXk19"
+      ],
+      "role": null,
+      "ariaLabel": "YouTube",
+      "text": "",
+      "rect": {
+        "x": 758,
+        "y": 1113,
+        "width": 42,
+        "height": 42
+      },
+      "style": {
+        "display": "block",
+        "position": "static",
+        "color": "rgb(0, 0, 238)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "backgroundImage": "none",
+        "borderColor": "rgb(0, 0, 238)",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "fontFamily": "Arial, Helvetica, sans-serif",
+        "fontSize": "10px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "normal",
+        "textAlign": "start",
+        "textTransform": "none",
+        "padding": "0px",
+        "margin": "0px",
+        "gap": "normal"
+      },
+      "href": "https://www.youtube.com/user/visionbuildaz",
+      "target": "_blank"
+    },
+    {
+      "tag": "a",
+      "id": null,
+      "classes": [
+        "twXk19"
+      ],
+      "role": null,
+      "ariaLabel": "TikTok   ",
+      "text": "",
+      "rect": {
+        "x": 820,
+        "y": 1113,
+        "width": 42,
+        "height": 42
+      },
+      "style": {
+        "display": "block",
+        "position": "static",
+        "color": "rgb(0, 0, 238)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "backgroundImage": "none",
+        "borderColor": "rgb(0, 0, 238)",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "fontFamily": "Arial, Helvetica, sans-serif",
+        "fontSize": "10px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "normal",
+        "textAlign": "start",
+        "textTransform": "none",
+        "padding": "0px",
+        "margin": "0px",
+        "gap": "normal"
+      },
+      "href": "https://www.tiktok.com/@%20visionbuildaz",
+      "target": "_blank"
+    },
+    {
+      "tag": "a",
+      "id": null,
+      "classes": [
+        "StylableButton2545352419__root",
+        "style-mt0wpcbu1__root",
+        "wixui-button",
+        "StylableButton2545352419__link"
+      ],
+      "role": null,
+      "ariaLabel": "Download WD Brown's Speaker Sheet",
+      "text": "Download WD Brown's Speaker Sheet",
+      "rect": {
+        "x": 334,
+        "y": 3637,
+        "width": 326,
+        "height": 76
+      },
+      "style": {
+        "display": "block",
+        "position": "static",
+        "color": "rgb(0, 0, 0)",
+        "backgroundColor": "rgb(230, 194, 20)",
+        "backgroundImage": "none",
+        "borderColor": "rgb(29, 103, 205)",
+        "borderRadius": "60px",
+        "boxShadow": "none",
+        "fontFamily": "Arial, Helvetica, sans-serif",
+        "fontSize": "10px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "normal",
+        "textAlign": "start",
+        "textTransform": "none",
+        "padding": "0px",
+        "margin": "0px",
+        "gap": "normal"
+      },
+      "href": "https://www.visionbuildaz.com/_files/ugd/7fb596_b7ba1f1b57fd49b3a732819124d5f4b7.pdf",
+      "target": "_blank"
+    },
+    {
+      "tag": "a",
+      "id": null,
+      "classes": [
+        "StylableButton2545352419__root",
+        "style-mt0wpcbz2__root",
+        "wixui-button",
+        "StylableButton2545352419__link"
+      ],
+      "role": null,
+      "ariaLabel": "Visit WD Brown's LinkTree",
+      "text": "Visit WD Brown's LinkTree",
+      "rect": {
+        "x": 788,
+        "y": 3637,
+        "width": 326,
+        "height": 76
+      },
+      "style": {
+        "display": "block",
+        "position": "static",
+        "color": "rgb(0, 0, 0)",
+        "backgroundColor": "rgb(230, 194, 20)",
+        "backgroundImage": "none",
+        "borderColor": "rgb(29, 103, 205)",
+        "borderRadius": "60px",
+        "boxShadow": "none",
+        "fontFamily": "Arial, Helvetica, sans-serif",
+        "fontSize": "10px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "normal",
+        "textAlign": "start",
+        "textTransform": "none",
+        "padding": "0px",
+        "margin": "0px",
+        "gap": "normal"
+      },
+      "href": "https://linktr.ee/visionbuildaz",
+      "target": "_blank"
+    },
+    {
+      "tag": "a",
+      "id": null,
+      "classes": [
+        "twXk19"
+      ],
+      "role": null,
+      "ariaLabel": "TikTok",
+      "text": "",
+      "rect": {
+        "x": 635,
+        "y": 4955,
+        "width": 25,
+        "height": 25
+      },
+      "style": {
+        "display": "block",
+        "position": "static",
+        "color": "rgb(0, 0, 238)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "backgroundImage": "none",
+        "borderColor": "rgb(0, 0, 238)",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "fontFamily": "Arial, Helvetica, sans-serif",
+        "fontSize": "10px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "normal",
+        "textAlign": "start",
+        "textTransform": "none",
+        "padding": "0px",
+        "margin": "0px",
+        "gap": "normal"
+      },
+      "href": "https://www.tiktok.com/@visionbuildaz",
+      "target": "_blank"
+    },
+    {
+      "tag": "a",
+      "id": null,
+      "classes": [
+        "twXk19"
+      ],
+      "role": null,
+      "ariaLabel": "Instagram",
+      "text": "",
+      "rect": {
+        "x": 671,
+        "y": 4955,
+        "width": 25,
+        "height": 25
+      },
+      "style": {
+        "display": "block",
+        "position": "static",
+        "color": "rgb(0, 0, 238)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "backgroundImage": "none",
+        "borderColor": "rgb(0, 0, 238)",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "fontFamily": "Arial, Helvetica, sans-serif",
+        "fontSize": "10px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "normal",
+        "textAlign": "start",
+        "textTransform": "none",
+        "padding": "0px",
+        "margin": "0px",
+        "gap": "normal"
+      },
+      "href": "https://www.instagram.com/visionbuildaz",
+      "target": "_blank"
+    },
+    {
+      "tag": "a",
+      "id": null,
+      "classes": [
+        "twXk19"
+      ],
+      "role": null,
+      "ariaLabel": "Youtube",
+      "text": "",
+      "rect": {
+        "x": 707,
+        "y": 4955,
+        "width": 25,
+        "height": 25
+      },
+      "style": {
+        "display": "block",
+        "position": "static",
+        "color": "rgb(0, 0, 238)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "backgroundImage": "none",
+        "borderColor": "rgb(0, 0, 238)",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "fontFamily": "Arial, Helvetica, sans-serif",
+        "fontSize": "10px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "normal",
+        "textAlign": "start",
+        "textTransform": "none",
+        "padding": "0px",
+        "margin": "0px",
+        "gap": "normal"
+      },
+      "href": "https://www.youtube.com/@visionbuildaz",
+      "target": "_blank"
+    },
+    {
+      "tag": "a",
+      "id": null,
+      "classes": [
+        "twXk19"
+      ],
+      "role": null,
+      "ariaLabel": "Facebook",
+      "text": "",
+      "rect": {
+        "x": 743,
+        "y": 4955,
+        "width": 25,
+        "height": 25
+      },
+      "style": {
+        "display": "block",
+        "position": "static",
+        "color": "rgb(0, 0, 238)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "backgroundImage": "none",
+        "borderColor": "rgb(0, 0, 238)",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "fontFamily": "Arial, Helvetica, sans-serif",
+        "fontSize": "10px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "normal",
+        "textAlign": "start",
+        "textTransform": "none",
+        "padding": "0px",
+        "margin": "0px",
+        "gap": "normal"
+      },
+      "href": "http://www.facebook.com/visionbuildaz",
+      "target": "_blank"
+    },
+    {
+      "tag": "a",
+      "id": null,
+      "classes": [
+        "twXk19"
+      ],
+      "role": null,
+      "ariaLabel": "LinkedIn",
+      "text": "",
+      "rect": {
+        "x": 779,
+        "y": 4955,
+        "width": 25,
+        "height": 25
+      },
+      "style": {
+        "display": "block",
+        "position": "static",
+        "color": "rgb(0, 0, 238)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "backgroundImage": "none",
+        "borderColor": "rgb(0, 0, 238)",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "fontFamily": "Arial, Helvetica, sans-serif",
+        "fontSize": "10px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "normal",
+        "textAlign": "start",
+        "textTransform": "none",
+        "padding": "0px",
+        "margin": "0px",
+        "gap": "normal"
+      },
+      "href": "https://www.linkedin.com/company/visionbuildaz",
+      "target": "_blank"
+    }
+  ],
+  "controls": [
+    {
+      "tag": "header",
+      "id": "SITE_HEADER",
+      "classes": [
+        "HQtdHX",
+        "SITE_HEADER",
+        "wixui-header"
+      ],
+      "role": null,
+      "ariaLabel": null,
+      "text": "Home Let's Grow About Our Founder Speaker Contact YOU READY? LET’S GROW!®",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 1440,
+        "height": 454
+      },
+      "style": {
+        "display": "block",
+        "position": "relative",
+        "color": "rgb(0, 0, 0)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "backgroundImage": "none",
+        "borderColor": "rgb(0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "fontFamily": "Arial, Helvetica, sans-serif",
+        "fontSize": "10px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "normal",
+        "textAlign": "start",
+        "textTransform": "none",
+        "padding": "0px",
+        "margin": "0px",
+        "gap": "normal"
+      },
+      "type": null,
+      "name": null,
+      "placeholder": null,
+      "value": null
+    },
+    {
+      "tag": "wix-dropdown-menu",
+      "id": "comp-kzb4v3cm",
+      "classes": [
+        "MV6Z4B",
+        "H5oXMS",
+        "comp-kzb4v3cm",
+        "wixui-dropdown-menu",
+        "hidden-during-prewarmup"
+      ],
+      "role": null,
+      "ariaLabel": null,
+      "text": "Home Let's Grow About Our Founder Speaker Contact",
+      "rect": {
+        "x": 236,
+        "y": 236,
+        "width": 975,
+        "height": 50
+      },
+      "style": {
+        "display": "block",
+        "position": "relative",
+        "color": "rgb(0, 0, 0)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "backgroundImage": "none",
+        "borderColor": "rgb(0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "fontFamily": "Arial, Helvetica, sans-serif",
+        "fontSize": "10px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "normal",
+        "textAlign": "start",
+        "textTransform": "none",
+        "padding": "0px",
+        "margin": "0px 0px 34px 230px",
+        "gap": "normal"
+      },
+      "type": null,
+      "name": null,
+      "placeholder": null,
+      "value": null
+    },
+    {
+      "tag": "main",
+      "id": "PAGES_CONTAINER",
+      "classes": [
+        "PAGES_CONTAINER"
+      ],
+      "role": null,
+      "ariaLabel": null,
+      "text": "Author Mentor Speaker Coach WD Brown is the voice behind a simple but powerful question: “You Ready? Let’s Grow!”® In his experience, most people don’t always need more money first, they need clarity, focus, and wholeness. ​ Raised in the inner city of New York, WD’s journey has been anything but linear. He has faced failure, started over, and learned firsthand what it takes to rebuild not just financially, but mentally, emotionally, and spiritually. He dropped out of high school, passed his GED on his third attempt, and had to develop discipline and perspective long before he ever saw results",
+      "rect": {
+        "x": 0,
+        "y": 454,
+        "width": 1440,
+        "height": 4430
+      },
+      "style": {
+        "display": "block",
+        "position": "relative",
+        "color": "rgb(0, 0, 0)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "backgroundImage": "none",
+        "borderColor": "rgb(0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "fontFamily": "Arial, Helvetica, sans-serif",
+        "fontSize": "10px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "normal",
+        "textAlign": "start",
+        "textTransform": "none",
+        "padding": "0px",
+        "margin": "0px",
+        "gap": "normal"
+      },
+      "type": null,
+      "name": null,
+      "placeholder": null,
+      "value": null
+    },
+    {
+      "tag": "section",
+      "id": "comp-mahbr6yd",
+      "classes": [
+        "Le88gL",
+        "comp-mahbr6yd",
+        "wixui-section"
+      ],
+      "role": null,
+      "ariaLabel": null,
+      "text": "Author Mentor Speaker Coach WD Brown is the voice behind a simple but powerful question: “You Ready? Let’s Grow!”® In his experience, most people don’t always need more money first, they need clarity, focus, and wholeness. ​ Raised in the inner city of New York, WD’s journey has been anything but linear. He has faced failure, started over, and learned firsthand what it takes to rebuild not just financially, but mentally, emotionally, and spiritually. He dropped out of high school, passed his GED on his third attempt, and had to develop discipline and perspective long before he ever saw results",
+      "rect": {
+        "x": 0,
+        "y": 454,
+        "width": 1440,
+        "height": 3134
+      },
+      "style": {
+        "display": "block",
+        "position": "relative",
+        "color": "rgb(0, 0, 0)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "backgroundImage": "none",
+        "borderColor": "rgb(0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "fontFamily": "Arial, Helvetica, sans-serif",
+        "fontSize": "10px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "normal",
+        "textAlign": "start",
+        "textTransform": "none",
+        "padding": "0px",
+        "margin": "0px",
+        "gap": "normal"
+      },
+      "type": null,
+      "name": null,
+      "placeholder": null,
+      "value": null
+    },
+    {
+      "tag": "section",
+      "id": "comp-mt0wot4f",
+      "classes": [
+        "Le88gL",
+        "comp-mt0wot4f",
+        "wixui-section"
+      ],
+      "role": null,
+      "ariaLabel": null,
+      "text": "Download WD Brown's Speaker Sheet Visit WD Brown's LinkTree",
+      "rect": {
+        "x": 0,
+        "y": 3588,
+        "width": 1440,
+        "height": 164
+      },
+      "style": {
+        "display": "block",
+        "position": "relative",
+        "color": "rgb(0, 0, 0)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "backgroundImage": "none",
+        "borderColor": "rgb(0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "fontFamily": "Arial, Helvetica, sans-serif",
+        "fontSize": "10px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "normal",
+        "textAlign": "start",
+        "textTransform": "none",
+        "padding": "0px",
+        "margin": "0px",
+        "gap": "normal"
+      },
+      "type": null,
+      "name": null,
+      "placeholder": null,
+      "value": null
+    },
+    {
+      "tag": "section",
+      "id": "comp-mokjhy55",
+      "classes": [
+        "Le88gL",
+        "comp-mokjhy55",
+        "wixui-section"
+      ],
+      "role": null,
+      "ariaLabel": null,
+      "text": "​ Are you ready to take the next step toward achieving your goals? Interested in having WD Brown speak at your event? Contact the Vision Buildaz team today. We’re here to help. “You Ready? Let’s Grow!”® Please Complete Form Details EMAIL SUBJECT Choose an option Choose an option Speaking Inquiry Coaching Session(s) Book Tours General Inquiry ADD MESSAGE I accept terms & conditions SUBMIT CONTACT US",
+      "rect": {
+        "x": 0,
+        "y": 3752,
+        "width": 1440,
+        "height": 1132
+      },
+      "style": {
+        "display": "block",
+        "position": "relative",
+        "color": "rgb(0, 0, 0)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "backgroundImage": "none",
+        "borderColor": "rgb(0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "fontFamily": "Arial, Helvetica, sans-serif",
+        "fontSize": "10px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "normal",
+        "textAlign": "start",
+        "textTransform": "none",
+        "padding": "0px",
+        "margin": "0px",
+        "gap": "normal"
+      },
+      "type": null,
+      "name": null,
+      "placeholder": null,
+      "value": null
+    },
+    {
+      "tag": "input",
+      "id": "input_comp-mokjhy6i",
+      "classes": [
+        "nbaJII",
+        "has-custom-focus",
+        "wixui-text-input__input"
+      ],
+      "role": null,
+      "ariaLabel": null,
+      "text": "",
+      "rect": {
+        "x": 497,
+        "y": 4122,
+        "width": 410,
+        "height": 55
+      },
+      "style": {
+        "display": "inline-block",
+        "position": "static",
+        "color": "rgb(0, 0, 0)",
+        "backgroundColor": "rgb(230, 194, 20)",
+        "backgroundImage": "none",
+        "borderColor": "rgba(29, 103, 205, 0)",
+        "borderRadius": "12px",
+        "boxShadow": "none",
+        "fontFamily": "avenir-lt-w01_35-light1475496, sans-serif",
+        "fontSize": "15px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "21px",
+        "textAlign": "center",
+        "textTransform": "none",
+        "padding": "3px",
+        "margin": "0px",
+        "gap": "normal"
+      },
+      "type": "email",
+      "name": "email",
+      "placeholder": null,
+      "value": null
+    },
+    {
+      "tag": "input",
+      "id": "input_comp-mokjhy6o",
+      "classes": [
+        "nbaJII",
+        "has-custom-focus",
+        "wixui-text-input__input"
+      ],
+      "role": null,
+      "ariaLabel": null,
+      "text": "",
+      "rect": {
+        "x": 497,
+        "y": 4217,
+        "width": 410,
+        "height": 55
+      },
+      "style": {
+        "display": "inline-block",
+        "position": "static",
+        "color": "rgb(0, 0, 0)",
+        "backgroundColor": "rgb(230, 194, 20)",
+        "backgroundImage": "none",
+        "borderColor": "rgba(29, 103, 205, 0)",
+        "borderRadius": "12px",
+        "boxShadow": "none",
+        "fontFamily": "avenir-lt-w01_35-light1475496, sans-serif",
+        "fontSize": "15px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "21px",
+        "textAlign": "center",
+        "textTransform": "none",
+        "padding": "3px",
+        "margin": "0px",
+        "gap": "normal"
+      },
+      "type": "text",
+      "name": "subject",
+      "placeholder": null,
+      "value": null
+    },
+    {
+      "tag": "select",
+      "id": "collection_comp-mt0wrcu9",
+      "classes": [
+        "wixui-dropdown__input",
+        "Hae_iI",
+        "has-custom-focus",
+        "ztWMYz"
+      ],
+      "role": null,
+      "ariaLabel": null,
+      "text": "Choose an option Speaking Inquiry Coaching Session(s) Book Tours General Inquiry",
+      "rect": {
+        "x": 488,
+        "y": 4316,
+        "width": 410,
+        "height": 55
+      },
+      "style": {
+        "display": "block",
+        "position": "relative",
+        "color": "rgb(0, 0, 0)",
+        "backgroundColor": "rgb(230, 194, 20)",
+        "backgroundImage": "none",
+        "borderColor": "rgba(29, 103, 205, 0)",
+        "borderRadius": "12px",
+        "boxShadow": "none",
+        "fontFamily": "avenir-lt-w01_35-light1475496, sans-serif",
+        "fontSize": "15px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "21px",
+        "textAlign": "start",
+        "textTransform": "none",
+        "padding": "0px 48px",
+        "margin": "0px",
+        "gap": "normal"
+      },
+      "type": "select-one",
+      "name": null,
+      "placeholder": null,
+      "value": null
+    },
+    {
+      "tag": "textarea",
+      "id": "textarea_comp-mokjhy6r",
+      "classes": [
+        "XXgBXC",
+        "has-custom-focus",
+        "wixui-text-box__input"
+      ],
+      "role": null,
+      "ariaLabel": null,
+      "text": "",
+      "rect": {
+        "x": 488,
+        "y": 4422,
+        "width": 410,
+        "height": 108
+      },
+      "style": {
+        "display": "block",
+        "position": "static",
+        "color": "rgb(0, 0, 0)",
+        "backgroundColor": "rgb(230, 194, 20)",
+        "backgroundImage": "none",
+        "borderColor": "rgba(29, 103, 205, 0)",
+        "borderRadius": "12px",
+        "boxShadow": "none",
+        "fontFamily": "avenir-lt-w01_35-light1475496, sans-serif",
+        "fontSize": "15px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "21px",
+        "textAlign": "center",
+        "textTransform": "none",
+        "padding": "11.25px 16px 3px",
+        "margin": "0px",
+        "gap": "normal"
+      },
+      "type": "textarea",
+      "name": null,
+      "placeholder": "Enter text here",
+      "value": null
+    },
+    {
+      "tag": "button",
+      "id": null,
+      "classes": [
+        "twJknM",
+        "wixui-button",
+        "ZhVEJq"
+      ],
+      "role": null,
+      "ariaLabel": "SUBMIT",
+      "text": "SUBMIT",
+      "rect": {
+        "x": 630,
+        "y": 4647,
+        "width": 144,
+        "height": 50
+      },
+      "style": {
+        "display": "flex",
+        "position": "absolute",
+        "color": "rgb(0, 0, 0)",
+        "backgroundColor": "rgb(0, 0, 0)",
+        "backgroundImage": "none",
+        "borderColor": "rgb(26, 45, 243)",
+        "borderRadius": "10px",
+        "boxShadow": "none",
+        "fontFamily": "Arial",
+        "fontSize": "13.3333px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "normal",
+        "textAlign": "start",
+        "textTransform": "none",
+        "padding": "0px",
+        "margin": "0px",
+        "gap": "normal"
+      },
+      "type": "submit",
+      "name": null,
+      "placeholder": null,
+      "value": null
+    },
+    {
+      "tag": "footer",
+      "id": "SITE_FOOTER",
+      "classes": [
+        "MLzr0a",
+        "SITE_FOOTER",
+        "wixui-footer"
+      ],
+      "role": null,
+      "ariaLabel": null,
+      "text": "Copyright Vision Buildaz, LLC 2026 | Miami, Florida",
+      "rect": {
+        "x": 0,
+        "y": 4884,
+        "width": 1440,
+        "height": 135
+      },
+      "style": {
+        "display": "block",
+        "position": "relative",
+        "color": "rgb(0, 0, 0)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "backgroundImage": "none",
+        "borderColor": "rgb(0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "fontFamily": "Arial, Helvetica, sans-serif",
+        "fontSize": "10px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "normal",
+        "textAlign": "start",
+        "textTransform": "none",
+        "padding": "0px",
+        "margin": "0px",
+        "gap": "normal"
+      },
+      "type": null,
+      "name": null,
+      "placeholder": null,
+      "value": null
+    }
+  ],
+  "images": [
+    {
+      "src": "https://static.wixstatic.com/media/f93eb2_9aaaeb98a9414dfa9a5ba0610e5b8f1f~mv2.jpg/v1/fill/w_341,h_241,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/f93eb2_9aaaeb98a9414dfa9a5ba0610e5b8f1f~mv2.jpg",
+      "currentSrc": "https://static.wixstatic.com/media/f93eb2_9aaaeb98a9414dfa9a5ba0610e5b8f1f~mv2.jpg/v1/fill/w_341,h_241,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/f93eb2_9aaaeb98a9414dfa9a5ba0610e5b8f1f~mv2.jpg",
+      "srcset": "https://static.wixstatic.com/media/f93eb2_9aaaeb98a9414dfa9a5ba0610e5b8f1f~mv2.jpg/v1/fill/w_341,h_241,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/f93eb2_9aaaeb98a9414dfa9a5ba0610e5b8f1f~mv2.jpg 1x, https://static.wixstatic.com/media/f93eb2_9aaaeb98a9414dfa9a5ba0610e5b8f1f~mv2.jpg/v1/fill/w_682,h_482,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/f93eb2_9aaaeb98a9414dfa9a5ba0610e5b8f1f~mv2.jpg 2x",
+      "alt": "Vision Buildaz Logo",
+      "naturalWidth": 341,
+      "naturalHeight": 241,
+      "tag": "img",
+      "id": "img_comp-m1kmq8jw",
+      "classes": [
+        "gRkIq0",
+        "sFiSiq"
+      ],
+      "role": null,
+      "ariaLabel": null,
+      "text": "",
+      "rect": {
+        "x": 553,
+        "y": 0,
+        "width": 341,
+        "height": 241
+      },
+      "style": {
+        "display": "block",
+        "position": "static",
+        "color": "rgb(0, 0, 0)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "backgroundImage": "none",
+        "borderColor": "rgb(0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "fontFamily": "Arial, Helvetica, sans-serif",
+        "fontSize": "10px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "normal",
+        "textAlign": "start",
+        "textTransform": "none",
+        "padding": "0px",
+        "margin": "0px",
+        "gap": "normal"
+      }
+    },
+    {
+      "src": "https://static.wixstatic.com/media/f93eb2_65c12556cd2f49faa0c10d4da7510143~mv2.jpg/v1/fill/w_734,h_68,al_c,lg_1,q_80,enc_avif,quality_auto/f93eb2_65c12556cd2f49faa0c10d4da7510143~mv2.jpg",
+      "currentSrc": "https://static.wixstatic.com/media/f93eb2_65c12556cd2f49faa0c10d4da7510143~mv2.jpg/v1/fill/w_734,h_68,al_c,lg_1,q_80,enc_avif,quality_auto/f93eb2_65c12556cd2f49faa0c10d4da7510143~mv2.jpg",
+      "srcset": "",
+      "alt": "Gold Strip.jpg",
+      "naturalWidth": 734,
+      "naturalHeight": 68,
+      "tag": "img",
+      "id": null,
+      "classes": [],
+      "role": null,
+      "ariaLabel": null,
+      "text": "",
+      "rect": {
+        "x": 0,
+        "y": 320,
+        "width": 1440,
+        "height": 134
+      },
+      "style": {
+        "display": "inline",
+        "position": "static",
+        "color": "rgb(0, 0, 0)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "backgroundImage": "none",
+        "borderColor": "rgb(0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "fontFamily": "Arial, Helvetica, sans-serif",
+        "fontSize": "10px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "normal",
+        "textAlign": "start",
+        "textTransform": "none",
+        "padding": "0px",
+        "margin": "0px",
+        "gap": "normal"
+      }
+    },
+    {
+      "src": "https://static.wixstatic.com/media/813b164e6ecd49b0b09f5f9913d34577.jpg/v1/fill/w_1440,h_639,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/813b164e6ecd49b0b09f5f9913d34577.jpg",
+      "currentSrc": "https://static.wixstatic.com/media/813b164e6ecd49b0b09f5f9913d34577.jpg/v1/fill/w_1440,h_639,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/813b164e6ecd49b0b09f5f9913d34577.jpg",
+      "srcset": "",
+      "alt": "Modern City",
+      "naturalWidth": 1440,
+      "naturalHeight": 639,
+      "tag": "img",
+      "id": null,
+      "classes": [],
+      "role": null,
+      "ariaLabel": null,
+      "text": "",
+      "rect": {
+        "x": 0,
+        "y": 454,
+        "width": 1440,
+        "height": 639
+      },
+      "style": {
+        "display": "inline",
+        "position": "static",
+        "color": "rgb(0, 0, 0)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "backgroundImage": "none",
+        "borderColor": "rgb(0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "fontFamily": "Arial, Helvetica, sans-serif",
+        "fontSize": "10px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "normal",
+        "textAlign": "start",
+        "textTransform": "none",
+        "padding": "0px",
+        "margin": "0px",
+        "gap": "normal"
+      }
+    },
+    {
+      "src": "https://static.wixstatic.com/media/7fb596_dd34b3512c944fbcbcbc8c85ded3ecf9~mv2.png/v1/crop/x_0,y_0,w_2400,h_2990/fill/w_504,h_628,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/WDB%20Standing_edited.png",
+      "currentSrc": "https://static.wixstatic.com/media/7fb596_dd34b3512c944fbcbcbc8c85ded3ecf9~mv2.png/v1/crop/x_0,y_0,w_2400,h_2990/fill/w_504,h_628,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/WDB%20Standing_edited.png",
+      "srcset": "https://static.wixstatic.com/media/7fb596_dd34b3512c944fbcbcbc8c85ded3ecf9~mv2.png/v1/crop/x_0,y_0,w_2400,h_2990/fill/w_504,h_628,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/WDB%20Standing_edited.png 1x, https://static.wixstatic.com/media/7fb596_dd34b3512c944fbcbcbc8c85ded3ecf9~mv2.png/v1/crop/x_0,y_0,w_2400,h_2990/fill/w_1008,h_1256,al_c,q_90,usm_0.66_1.00_0.01,enc_avif,quality_auto/WDB%20Standing_edited.png 2x",
+      "alt": "WD Brown",
+      "naturalWidth": 504,
+      "naturalHeight": 628,
+      "tag": "img",
+      "id": "img_comp-mahbr6ys",
+      "classes": [
+        "gRkIq0",
+        "sFiSiq"
+      ],
+      "role": null,
+      "ariaLabel": null,
+      "text": "",
+      "rect": {
+        "x": 663,
+        "y": 446,
+        "width": 504,
+        "height": 628
+      },
+      "style": {
+        "display": "block",
+        "position": "static",
+        "color": "rgb(0, 0, 0)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "backgroundImage": "none",
+        "borderColor": "rgb(0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "fontFamily": "Arial, Helvetica, sans-serif",
+        "fontSize": "10px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "normal",
+        "textAlign": "start",
+        "textTransform": "none",
+        "padding": "0px",
+        "margin": "0px",
+        "gap": "normal"
+      }
+    },
+    {
+      "src": "https://static.wixstatic.com/media/8d6893330740455c96d218258a458aa4.png/v1/fill/w_42,h_42,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/8d6893330740455c96d218258a458aa4.png",
+      "currentSrc": "https://static.wixstatic.com/media/8d6893330740455c96d218258a458aa4.png/v1/fill/w_42,h_42,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/8d6893330740455c96d218258a458aa4.png",
+      "srcset": "https://static.wixstatic.com/media/8d6893330740455c96d218258a458aa4.png/v1/fill/w_42,h_42,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/8d6893330740455c96d218258a458aa4.png 1x, https://static.wixstatic.com/media/8d6893330740455c96d218258a458aa4.png/v1/fill/w_84,h_84,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/8d6893330740455c96d218258a458aa4.png 2x",
+      "alt": "Instagram",
+      "naturalWidth": 42,
+      "naturalHeight": 42,
+      "tag": "img",
+      "id": "img_0_comp-martnops",
+      "classes": [
+        "ZK9snE",
+        "sFiSiq"
+      ],
+      "role": null,
+      "ariaLabel": null,
+      "text": "",
+      "rect": {
+        "x": 572,
+        "y": 1113,
+        "width": 42,
+        "height": 42
+      },
+      "style": {
+        "display": "block",
+        "position": "static",
+        "color": "rgb(0, 0, 238)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "backgroundImage": "none",
+        "borderColor": "rgb(0, 0, 238)",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "fontFamily": "Arial, Helvetica, sans-serif",
+        "fontSize": "10px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "normal",
+        "textAlign": "start",
+        "textTransform": "none",
+        "padding": "0px",
+        "margin": "0px",
+        "gap": "normal"
+      }
+    },
+    {
+      "src": "https://static.wixstatic.com/media/e316f544f9094143b9eac01f1f19e697.png/v1/fill/w_42,h_42,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/e316f544f9094143b9eac01f1f19e697.png",
+      "currentSrc": "https://static.wixstatic.com/media/e316f544f9094143b9eac01f1f19e697.png/v1/fill/w_42,h_42,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/e316f544f9094143b9eac01f1f19e697.png",
+      "srcset": "https://static.wixstatic.com/media/e316f544f9094143b9eac01f1f19e697.png/v1/fill/w_42,h_42,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/e316f544f9094143b9eac01f1f19e697.png 1x, https://static.wixstatic.com/media/e316f544f9094143b9eac01f1f19e697.png/v1/fill/w_84,h_84,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/e316f544f9094143b9eac01f1f19e697.png 2x",
+      "alt": "Facebook",
+      "naturalWidth": 42,
+      "naturalHeight": 42,
+      "tag": "img",
+      "id": "img_1_comp-martnops",
+      "classes": [
+        "ZK9snE",
+        "sFiSiq"
+      ],
+      "role": null,
+      "ariaLabel": null,
+      "text": "",
+      "rect": {
+        "x": 634,
+        "y": 1113,
+        "width": 42,
+        "height": 42
+      },
+      "style": {
+        "display": "block",
+        "position": "static",
+        "color": "rgb(0, 0, 238)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "backgroundImage": "none",
+        "borderColor": "rgb(0, 0, 238)",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "fontFamily": "Arial, Helvetica, sans-serif",
+        "fontSize": "10px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "normal",
+        "textAlign": "start",
+        "textTransform": "none",
+        "padding": "0px",
+        "margin": "0px",
+        "gap": "normal"
+      }
+    },
+    {
+      "src": "https://static.wixstatic.com/media/48a2a42b19814efaa824450f23e8a253.png/v1/fill/w_42,h_42,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/48a2a42b19814efaa824450f23e8a253.png",
+      "currentSrc": "https://static.wixstatic.com/media/48a2a42b19814efaa824450f23e8a253.png/v1/fill/w_42,h_42,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/48a2a42b19814efaa824450f23e8a253.png",
+      "srcset": "https://static.wixstatic.com/media/48a2a42b19814efaa824450f23e8a253.png/v1/fill/w_42,h_42,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/48a2a42b19814efaa824450f23e8a253.png 1x, https://static.wixstatic.com/media/48a2a42b19814efaa824450f23e8a253.png/v1/fill/w_84,h_84,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/48a2a42b19814efaa824450f23e8a253.png 2x",
+      "alt": "LinkedIn",
+      "naturalWidth": 42,
+      "naturalHeight": 42,
+      "tag": "img",
+      "id": "img_2_comp-martnops",
+      "classes": [
+        "ZK9snE",
+        "sFiSiq"
+      ],
+      "role": null,
+      "ariaLabel": null,
+      "text": "",
+      "rect": {
+        "x": 696,
+        "y": 1113,
+        "width": 42,
+        "height": 42
+      },
+      "style": {
+        "display": "block",
+        "position": "static",
+        "color": "rgb(0, 0, 238)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "backgroundImage": "none",
+        "borderColor": "rgb(0, 0, 238)",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "fontFamily": "Arial, Helvetica, sans-serif",
+        "fontSize": "10px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "normal",
+        "textAlign": "start",
+        "textTransform": "none",
+        "padding": "0px",
+        "margin": "0px",
+        "gap": "normal"
+      }
+    },
+    {
+      "src": "https://static.wixstatic.com/media/a1b09fe8b7f04378a9fe076748ad4a6a.png/v1/fill/w_42,h_42,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/a1b09fe8b7f04378a9fe076748ad4a6a.png",
+      "currentSrc": "https://static.wixstatic.com/media/a1b09fe8b7f04378a9fe076748ad4a6a.png/v1/fill/w_42,h_42,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/a1b09fe8b7f04378a9fe076748ad4a6a.png",
+      "srcset": "https://static.wixstatic.com/media/a1b09fe8b7f04378a9fe076748ad4a6a.png/v1/fill/w_42,h_42,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/a1b09fe8b7f04378a9fe076748ad4a6a.png 1x, https://static.wixstatic.com/media/a1b09fe8b7f04378a9fe076748ad4a6a.png/v1/fill/w_84,h_84,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/a1b09fe8b7f04378a9fe076748ad4a6a.png 2x",
+      "alt": "YouTube",
+      "naturalWidth": 42,
+      "naturalHeight": 42,
+      "tag": "img",
+      "id": "img_3_comp-martnops",
+      "classes": [
+        "ZK9snE",
+        "sFiSiq"
+      ],
+      "role": null,
+      "ariaLabel": null,
+      "text": "",
+      "rect": {
+        "x": 758,
+        "y": 1113,
+        "width": 42,
+        "height": 42
+      },
+      "style": {
+        "display": "block",
+        "position": "static",
+        "color": "rgb(0, 0, 238)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "backgroundImage": "none",
+        "borderColor": "rgb(0, 0, 238)",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "fontFamily": "Arial, Helvetica, sans-serif",
+        "fontSize": "10px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "normal",
+        "textAlign": "start",
+        "textTransform": "none",
+        "padding": "0px",
+        "margin": "0px",
+        "gap": "normal"
+      }
+    },
+    {
+      "src": "https://static.wixstatic.com/media/11062b_7a80704b0d4547c4a6a39347d587411d~mv2.png/v1/fill/w_42,h_42,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/11062b_7a80704b0d4547c4a6a39347d587411d~mv2.png",
+      "currentSrc": "https://static.wixstatic.com/media/11062b_7a80704b0d4547c4a6a39347d587411d~mv2.png/v1/fill/w_42,h_42,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/11062b_7a80704b0d4547c4a6a39347d587411d~mv2.png",
+      "srcset": "https://static.wixstatic.com/media/11062b_7a80704b0d4547c4a6a39347d587411d~mv2.png/v1/fill/w_42,h_42,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/11062b_7a80704b0d4547c4a6a39347d587411d~mv2.png 1x, https://static.wixstatic.com/media/11062b_7a80704b0d4547c4a6a39347d587411d~mv2.png/v1/fill/w_84,h_84,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/11062b_7a80704b0d4547c4a6a39347d587411d~mv2.png 2x",
+      "alt": "TikTok   ",
+      "naturalWidth": 42,
+      "naturalHeight": 42,
+      "tag": "img",
+      "id": "img_4_comp-martnops",
+      "classes": [
+        "ZK9snE",
+        "sFiSiq"
+      ],
+      "role": null,
+      "ariaLabel": null,
+      "text": "",
+      "rect": {
+        "x": 820,
+        "y": 1113,
+        "width": 42,
+        "height": 42
+      },
+      "style": {
+        "display": "block",
+        "position": "static",
+        "color": "rgb(0, 0, 238)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "backgroundImage": "none",
+        "borderColor": "rgb(0, 0, 238)",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "fontFamily": "Arial, Helvetica, sans-serif",
+        "fontSize": "10px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "normal",
+        "textAlign": "start",
+        "textTransform": "none",
+        "padding": "0px",
+        "margin": "0px",
+        "gap": "normal"
+      }
+    },
+    {
+      "src": "https://static.wixstatic.com/media/11062b_7edd292d29b34c309100535a26dc5033~mv2.png/v1/fill/w_25,h_25,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/11062b_7edd292d29b34c309100535a26dc5033~mv2.png",
+      "currentSrc": "https://static.wixstatic.com/media/11062b_7edd292d29b34c309100535a26dc5033~mv2.png/v1/fill/w_25,h_25,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/11062b_7edd292d29b34c309100535a26dc5033~mv2.png",
+      "srcset": "https://static.wixstatic.com/media/11062b_7edd292d29b34c309100535a26dc5033~mv2.png/v1/fill/w_25,h_25,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/11062b_7edd292d29b34c309100535a26dc5033~mv2.png 1x, https://static.wixstatic.com/media/11062b_7edd292d29b34c309100535a26dc5033~mv2.png/v1/fill/w_50,h_50,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/11062b_7edd292d29b34c309100535a26dc5033~mv2.png 2x",
+      "alt": "TikTok",
+      "naturalWidth": 25,
+      "naturalHeight": 25,
+      "tag": "img",
+      "id": "img_0_comp-mokirpvx",
+      "classes": [
+        "ZK9snE",
+        "sFiSiq"
+      ],
+      "role": null,
+      "ariaLabel": null,
+      "text": "",
+      "rect": {
+        "x": 635,
+        "y": 4955,
+        "width": 25,
+        "height": 25
+      },
+      "style": {
+        "display": "block",
+        "position": "static",
+        "color": "rgb(0, 0, 238)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "backgroundImage": "none",
+        "borderColor": "rgb(0, 0, 238)",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "fontFamily": "Arial, Helvetica, sans-serif",
+        "fontSize": "10px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "normal",
+        "textAlign": "start",
+        "textTransform": "none",
+        "padding": "0px",
+        "margin": "0px",
+        "gap": "normal"
+      }
+    },
+    {
+      "src": "https://static.wixstatic.com/media/11062b_603340b7bcb14e7785c7b65b233cd9f9~mv2.png/v1/fill/w_25,h_25,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/11062b_603340b7bcb14e7785c7b65b233cd9f9~mv2.png",
+      "currentSrc": "https://static.wixstatic.com/media/11062b_603340b7bcb14e7785c7b65b233cd9f9~mv2.png/v1/fill/w_25,h_25,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/11062b_603340b7bcb14e7785c7b65b233cd9f9~mv2.png",
+      "srcset": "https://static.wixstatic.com/media/11062b_603340b7bcb14e7785c7b65b233cd9f9~mv2.png/v1/fill/w_25,h_25,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/11062b_603340b7bcb14e7785c7b65b233cd9f9~mv2.png 1x, https://static.wixstatic.com/media/11062b_603340b7bcb14e7785c7b65b233cd9f9~mv2.png/v1/fill/w_50,h_50,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/11062b_603340b7bcb14e7785c7b65b233cd9f9~mv2.png 2x",
+      "alt": "Instagram",
+      "naturalWidth": 25,
+      "naturalHeight": 25,
+      "tag": "img",
+      "id": "img_1_comp-mokirpvx",
+      "classes": [
+        "ZK9snE",
+        "sFiSiq"
+      ],
+      "role": null,
+      "ariaLabel": null,
+      "text": "",
+      "rect": {
+        "x": 671,
+        "y": 4955,
+        "width": 25,
+        "height": 25
+      },
+      "style": {
+        "display": "block",
+        "position": "static",
+        "color": "rgb(0, 0, 238)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "backgroundImage": "none",
+        "borderColor": "rgb(0, 0, 238)",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "fontFamily": "Arial, Helvetica, sans-serif",
+        "fontSize": "10px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "normal",
+        "textAlign": "start",
+        "textTransform": "none",
+        "padding": "0px",
+        "margin": "0px",
+        "gap": "normal"
+      }
+    },
+    {
+      "src": "https://static.wixstatic.com/media/11062b_c67939a99eaf442d95d3f851857ceedf~mv2.png/v1/fill/w_25,h_25,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/11062b_c67939a99eaf442d95d3f851857ceedf~mv2.png",
+      "currentSrc": "https://static.wixstatic.com/media/11062b_c67939a99eaf442d95d3f851857ceedf~mv2.png/v1/fill/w_25,h_25,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/11062b_c67939a99eaf442d95d3f851857ceedf~mv2.png",
+      "srcset": "https://static.wixstatic.com/media/11062b_c67939a99eaf442d95d3f851857ceedf~mv2.png/v1/fill/w_25,h_25,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/11062b_c67939a99eaf442d95d3f851857ceedf~mv2.png 1x, https://static.wixstatic.com/media/11062b_c67939a99eaf442d95d3f851857ceedf~mv2.png/v1/fill/w_50,h_50,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/11062b_c67939a99eaf442d95d3f851857ceedf~mv2.png 2x",
+      "alt": "Youtube",
+      "naturalWidth": 25,
+      "naturalHeight": 25,
+      "tag": "img",
+      "id": "img_2_comp-mokirpvx",
+      "classes": [
+        "ZK9snE",
+        "sFiSiq"
+      ],
+      "role": null,
+      "ariaLabel": null,
+      "text": "",
+      "rect": {
+        "x": 707,
+        "y": 4955,
+        "width": 25,
+        "height": 25
+      },
+      "style": {
+        "display": "block",
+        "position": "static",
+        "color": "rgb(0, 0, 238)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "backgroundImage": "none",
+        "borderColor": "rgb(0, 0, 238)",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "fontFamily": "Arial, Helvetica, sans-serif",
+        "fontSize": "10px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "normal",
+        "textAlign": "start",
+        "textTransform": "none",
+        "padding": "0px",
+        "margin": "0px",
+        "gap": "normal"
+      }
+    },
+    {
+      "src": "https://static.wixstatic.com/media/11062b_f4e3e7f537ff4762a1914aa14e3e36b9~mv2.png/v1/fill/w_25,h_25,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/11062b_f4e3e7f537ff4762a1914aa14e3e36b9~mv2.png",
+      "currentSrc": "https://static.wixstatic.com/media/11062b_f4e3e7f537ff4762a1914aa14e3e36b9~mv2.png/v1/fill/w_25,h_25,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/11062b_f4e3e7f537ff4762a1914aa14e3e36b9~mv2.png",
+      "srcset": "https://static.wixstatic.com/media/11062b_f4e3e7f537ff4762a1914aa14e3e36b9~mv2.png/v1/fill/w_25,h_25,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/11062b_f4e3e7f537ff4762a1914aa14e3e36b9~mv2.png 1x, https://static.wixstatic.com/media/11062b_f4e3e7f537ff4762a1914aa14e3e36b9~mv2.png/v1/fill/w_50,h_50,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/11062b_f4e3e7f537ff4762a1914aa14e3e36b9~mv2.png 2x",
+      "alt": "Facebook",
+      "naturalWidth": 25,
+      "naturalHeight": 25,
+      "tag": "img",
+      "id": "img_3_comp-mokirpvx",
+      "classes": [
+        "ZK9snE",
+        "sFiSiq"
+      ],
+      "role": null,
+      "ariaLabel": null,
+      "text": "",
+      "rect": {
+        "x": 743,
+        "y": 4955,
+        "width": 25,
+        "height": 25
+      },
+      "style": {
+        "display": "block",
+        "position": "static",
+        "color": "rgb(0, 0, 238)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "backgroundImage": "none",
+        "borderColor": "rgb(0, 0, 238)",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "fontFamily": "Arial, Helvetica, sans-serif",
+        "fontSize": "10px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "normal",
+        "textAlign": "start",
+        "textTransform": "none",
+        "padding": "0px",
+        "margin": "0px",
+        "gap": "normal"
+      }
+    },
+    {
+      "src": "https://static.wixstatic.com/media/11062b_7dcffe5daf2944b7be0a46ac6d472634~mv2.png/v1/fill/w_25,h_25,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/11062b_7dcffe5daf2944b7be0a46ac6d472634~mv2.png",
+      "currentSrc": "https://static.wixstatic.com/media/11062b_7dcffe5daf2944b7be0a46ac6d472634~mv2.png/v1/fill/w_25,h_25,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/11062b_7dcffe5daf2944b7be0a46ac6d472634~mv2.png",
+      "srcset": "https://static.wixstatic.com/media/11062b_7dcffe5daf2944b7be0a46ac6d472634~mv2.png/v1/fill/w_25,h_25,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/11062b_7dcffe5daf2944b7be0a46ac6d472634~mv2.png 1x, https://static.wixstatic.com/media/11062b_7dcffe5daf2944b7be0a46ac6d472634~mv2.png/v1/fill/w_50,h_50,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/11062b_7dcffe5daf2944b7be0a46ac6d472634~mv2.png 2x",
+      "alt": "LinkedIn",
+      "naturalWidth": 25,
+      "naturalHeight": 25,
+      "tag": "img",
+      "id": "img_4_comp-mokirpvx",
+      "classes": [
+        "ZK9snE",
+        "sFiSiq"
+      ],
+      "role": null,
+      "ariaLabel": null,
+      "text": "",
+      "rect": {
+        "x": 779,
+        "y": 4955,
+        "width": 25,
+        "height": 25
+      },
+      "style": {
+        "display": "block",
+        "position": "static",
+        "color": "rgb(0, 0, 238)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "backgroundImage": "none",
+        "borderColor": "rgb(0, 0, 238)",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "fontFamily": "Arial, Helvetica, sans-serif",
+        "fontSize": "10px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "normal",
+        "textAlign": "start",
+        "textTransform": "none",
+        "padding": "0px",
+        "margin": "0px",
+        "gap": "normal"
+      }
+    }
+  ],
+  "media": [
+    {
+      "tag": "svg",
+      "id": null,
+      "classes": [
+        "ue5GsJ",
+        "wixui-dropdown__icon"
+      ],
+      "role": null,
+      "ariaLabel": null,
+      "text": "",
+      "rect": {
+        "x": 866,
+        "y": 4341,
+        "width": 12,
+        "height": 6
+      },
+      "style": {
+        "display": "inline",
+        "position": "static",
+        "color": "rgb(0, 0, 0)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "backgroundImage": "none",
+        "borderColor": "rgb(0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "fontFamily": "Arial, Helvetica, sans-serif",
+        "fontSize": "10px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "normal",
+        "textAlign": "center",
+        "textTransform": "none",
+        "padding": "0px",
+        "margin": "0px",
+        "gap": "normal"
+      }
+    },
+    {
+      "tag": "iframe",
+      "id": null,
+      "classes": [],
+      "role": "presentation",
+      "ariaLabel": null,
+      "text": "",
+      "rect": {
+        "x": 501,
+        "y": 4581,
+        "width": 234,
+        "height": 60
+      },
+      "style": {
+        "display": "inline",
+        "position": "static",
+        "color": "rgb(0, 0, 0)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "backgroundImage": "none",
+        "borderColor": "rgb(0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "fontFamily": "Arial, Helvetica, sans-serif",
+        "fontSize": "10px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "normal",
+        "textAlign": "start",
+        "textTransform": "none",
+        "padding": "0px",
+        "margin": "0px",
+        "gap": "normal"
+      }
+    }
+  ],
+  "forms": [
+    {
+      "tag": "form",
+      "id": "comp-mokjhy691",
+      "classes": [
+        "AYCJGp",
+        "comp-mokjhy691",
+        "wixui-form"
+      ],
+      "role": null,
+      "ariaLabel": null,
+      "text": "Please Complete Form Details EMAIL SUBJECT Choose an option Choose an option Speaking Inquiry Coaching Session(s) Book Tours General Inquiry ADD MESSAGE I accept terms & conditions SUBMIT",
+      "rect": {
+        "x": 466,
+        "y": 3996,
+        "width": 472,
+        "height": 856
+      },
+      "style": {
+        "display": "block",
+        "position": "relative",
+        "color": "rgb(0, 0, 0)",
+        "backgroundColor": "rgba(255, 255, 255, 0)",
+        "backgroundImage": "none",
+        "borderColor": "rgb(227, 227, 227)",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "fontFamily": "Arial, Helvetica, sans-serif",
+        "fontSize": "10px",
+        "fontWeight": "400",
+        "letterSpacing": "normal",
+        "lineHeight": "normal",
+        "textAlign": "start",
+        "textTransform": "none",
+        "padding": "0px",
+        "margin": "0px",
+        "gap": "normal"
+      }
+    }
+  ],
+  "stickyOrFixed": [],
+  "backgrounds": [],
+  "stylesheets": [
+    {
+      "index": 0,
+      "href": null,
+      "media": "",
+      "disabled": false,
+      "ruleCount": 4
+    },
+    {
+      "index": 1,
+      "href": null,
+      "media": "",
+      "disabled": false,
+      "ruleCount": 38
+    },
+    {
+      "index": 2,
+      "href": null,
+      "media": "",
+      "disabled": false,
+      "ruleCount": 61
+    },
+    {
+      "index": 3,
+      "href": null,
+      "media": "",
+      "disabled": false,
+      "ruleCount": 1
+    },
+    {
+      "index": 4,
+      "href": null,
+      "media": "",
+      "disabled": false,
+      "ruleCount": 134
+    },
+    {
+      "index": 5,
+      "href": null,
+      "media": "",
+      "disabled": false,
+      "ruleCount": 2
+    },
+    {
+      "index": 6,
+      "href": null,
+      "media": "",
+      "disabled": false,
+      "ruleCount": 48
+    },
+    {
+      "index": 7,
+      "href": null,
+      "media": "",
+      "disabled": false,
+      "ruleCount": 147
+    },
+    {
+      "index": 8,
+      "href": null,
+      "media": "",
+      "disabled": false,
+      "ruleCount": 31
+    },
+    {
+      "index": 9,
+      "href": null,
+      "media": "",
+      "disabled": false,
+      "ruleCount": 3
+    },
+    {
+      "index": 10,
+      "href": null,
+      "media": "",
+      "disabled": false,
+      "ruleCount": 54
+    },
+    {
+      "index": 11,
+      "href": null,
+      "media": "",
+      "disabled": false,
+      "ruleCount": 47
+    },
+    {
+      "index": 12,
+      "href": null,
+      "media": "",
+      "disabled": false,
+      "ruleCount": 48
+    },
+    {
+      "index": 13,
+      "href": null,
+      "media": "",
+      "disabled": false,
+      "ruleCount": 34
+    },
+    {
+      "index": 14,
+      "href": null,
+      "media": "",
+      "disabled": false,
+      "ruleCount": 25
+    },
+    {
+      "index": 15,
+      "href": null,
+      "media": "",
+      "disabled": false,
+      "ruleCount": 7
+    },
+    {
+      "index": 16,
+      "href": null,
+      "media": "",
+      "disabled": false,
+      "ruleCount": 2
+    },
+    {
+      "index": 17,
+      "href": null,
+      "media": "",
+      "disabled": false,
+      "ruleCount": 35
+    },
+    {
+      "index": 18,
+      "href": null,
+      "media": "",
+      "disabled": false,
+      "ruleCount": 64
+    },
+    {
+      "index": 19,
+      "href": null,
+      "media": "",
+      "disabled": false,
+      "ruleCount": 7
+    },
+    {
+      "index": 20,
+      "href": null,
+      "media": "",
+      "disabled": false,
+      "ruleCount": 29
+    },
+    {
+      "index": 21,
+      "href": null,
+      "media": "",
+      "disabled": false,
+      "ruleCount": 22
+    },
+    {
+      "index": 22,
+      "href": null,
+      "media": "",
+      "disabled": false,
+      "ruleCount": 13
+    },
+    {
+      "index": 23,
+      "href": null,
+      "media": "",
+      "disabled": false,
+      "ruleCount": 2
+    },
+    {
+      "index": 24,
+      "href": null,
+      "media": "",
+      "disabled": false,
+      "ruleCount": 1
+    },
+    {
+      "index": 25,
+      "href": null,
+      "media": "",
+      "disabled": false,
+      "ruleCount": 15
+    },
+    {
+      "index": 26,
+      "href": null,
+      "media": "",
+      "disabled": false,
+      "ruleCount": 252
+    },
+    {
+      "index": 27,
+      "href": null,
+      "media": "",
+      "disabled": false,
+      "ruleCount": 152
+    },
+    {
+      "index": 28,
+      "href": null,
+      "media": "",
+      "disabled": false,
+      "ruleCount": 20
+    },
+    {
+      "index": 29,
+      "href": null,
+      "media": "",
+      "disabled": false,
+      "ruleCount": 24
+    },
+    {
+      "index": 30,
+      "href": null,
+      "media": "",
+      "disabled": false,
+      "ruleCount": 1
+    }
+  ],
+  "inlineStyleTagCount": 31,
+  "typography": {
+    "fontFamilies": [
+      [
+        "proxima-n-w01-reg, sans-serif",
+        13
+      ],
+      [
+        "Arial, Helvetica, sans-serif",
+        7
+      ],
+      [
+        "avenir-lt-w01_35-light1475496, sans-serif",
+        6
+      ],
+      [
+        "avenida-w01, fantasy",
+        4
+      ],
+      [
+        "trirong, serif",
+        3
+      ],
+      [
+        "\"playfair display\", serif",
+        2
+      ],
+      [
+        "raleway, sans-serif",
+        1
+      ],
+      [
+        "avenir-lt-w01_35-light1475496, avenir-lt-w05_35-light, sans-serif",
+        1
+      ],
+      [
+        "avenir-lt-w01_85-heavy1475544, sans-serif",
+        1
+      ]
+    ],
+    "fontSizes": [
+      [
+        "10px",
+        7
+      ],
+      [
+        "19px",
+        7
+      ],
+      [
+        "25px",
+        7
+      ],
+      [
+        "71px",
+        4
+      ],
+      [
+        "13px",
+        4
+      ],
+      [
+        "16px",
+        3
+      ],
+      [
+        "38px",
+        2
+      ],
+      [
+        "15px",
+        2
+      ],
+      [
+        "20px",
+        1
+      ],
+      [
+        "50px",
+        1
+      ]
+    ],
+    "fontWeights": [
+      [
+        "400",
+        25
+      ],
+      [
+        "700",
+        13
+      ]
+    ],
+    "lineHeights": [
+      [
+        "normal",
+        14
+      ],
+      [
+        "50px",
+        6
+      ],
+      [
+        "35px",
+        6
+      ],
+      [
+        "99.4px",
+        4
+      ],
+      [
+        "13px",
+        4
+      ],
+      [
+        "28px",
+        1
+      ],
+      [
+        "21px",
+        1
+      ],
+      [
+        "15px",
+        1
+      ],
+      [
+        "22.4px",
+        1
+      ]
+    ],
+    "letterSpacings": [
+      [
+        "normal",
+        36
+      ],
+      [
+        "0.8px",
+        2
+      ]
+    ]
+  },
+  "palette": {
+    "textColors": [
+      [
+        "rgb(255, 255, 255)",
+        15
+      ],
+      [
+        "rgb(0, 0, 0)",
+        13
+      ],
+      [
+        "rgb(65, 65, 65)",
+        9
+      ],
+      [
+        "rgb(151, 136, 25)",
+        1
+      ]
+    ],
+    "backgrounds": [
+      [
+        "rgba(0, 0, 0, 0)",
+        275
+      ],
+      [
+        "rgb(230, 194, 20)",
+        7
+      ],
+      [
+        "rgb(27, 36, 79)",
+        4
+      ],
+      [
+        "rgb(255, 255, 255)",
+        3
+      ],
+      [
+        "rgba(255, 255, 255, 0)",
+        1
+      ],
+      [
+        "rgb(0, 0, 0)",
+        1
+      ]
+    ],
+    "borders": [
+      [
+        "rgb(0, 0, 0)",
+        169
+      ],
+      [
+        "rgb(65, 65, 65)",
+        41
+      ],
+      [
+        "rgb(0, 0, 238)",
+        38
+      ],
+      [
+        "rgb(255, 255, 255)",
+        32
+      ],
+      [
+        "rgba(29, 103, 205, 0)",
+        5
+      ],
+      [
+        "rgb(29, 103, 205)",
+        2
+      ],
+      [
+        "rgb(151, 136, 25)",
+        1
+      ],
+      [
+        "rgb(227, 227, 227)",
+        1
+      ],
+      [
+        "rgb(26, 45, 243)",
+        1
+      ],
+      [
+        "rgb(255, 255, 255) rgb(0, 0, 0)",
+        1
+      ]
+    ]
+  },
+  "resources": [
+    {
+      "name": "https://static.klaviyo.com/onsite/js/klaviyo.js?company_id=Y2mvxv",
+      "initiatorType": "script",
+      "transferSize": 0,
+      "decodedBodySize": 0
+    },
+    {
+      "name": "https://static.wixstatic.com/media/f93eb2_9aaaeb98a9414dfa9a5ba0610e5b8f1f~mv2.jpg/v1/fill/w_341,h_241,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/f93eb2_9aaaeb98a9414dfa9a5ba0610e5b8f1f~mv2.jpg",
+      "initiatorType": "img",
+      "transferSize": 8524,
+      "decodedBodySize": 8224
+    },
+    {
+      "name": "https://static.wixstatic.com/media/f93eb2_65c12556cd2f49faa0c10d4da7510143~mv2.jpg/v1/fill/w_34,h_20,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/f93eb2_65c12556cd2f49faa0c10d4da7510143~mv2.jpg",
+      "initiatorType": "img",
+      "transferSize": 902,
+      "decodedBodySize": 602
+    },
+    {
+      "name": "https://static.wixstatic.com/media/813b164e6ecd49b0b09f5f9913d34577.jpg/v1/fill/w_143,h_96,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/813b164e6ecd49b0b09f5f9913d34577.jpg",
+      "initiatorType": "img",
+      "transferSize": 1861,
+      "decodedBodySize": 1561
+    },
+    {
+      "name": "https://static.wixstatic.com/media/7fb596_dd34b3512c944fbcbcbc8c85ded3ecf9~mv2.png/v1/crop/x_0,y_0,w_2400,h_2990/fill/w_504,h_628,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/WDB%20Standing_edited.png",
+      "initiatorType": "img",
+      "transferSize": 18097,
+      "decodedBodySize": 17797
+    },
+    {
+      "name": "https://static.wixstatic.com/media/8d6893330740455c96d218258a458aa4.png/v1/fill/w_42,h_42,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/8d6893330740455c96d218258a458aa4.png",
+      "initiatorType": "img",
+      "transferSize": 1471,
+      "decodedBodySize": 1171
+    },
+    {
+      "name": "https://static.wixstatic.com/media/e316f544f9094143b9eac01f1f19e697.png/v1/fill/w_42,h_42,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/e316f544f9094143b9eac01f1f19e697.png",
+      "initiatorType": "img",
+      "transferSize": 1192,
+      "decodedBodySize": 892
+    },
+    {
+      "name": "https://static.wixstatic.com/media/48a2a42b19814efaa824450f23e8a253.png/v1/fill/w_42,h_42,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/48a2a42b19814efaa824450f23e8a253.png",
+      "initiatorType": "img",
+      "transferSize": 1331,
+      "decodedBodySize": 1031
+    },
+    {
+      "name": "https://static.wixstatic.com/media/a1b09fe8b7f04378a9fe076748ad4a6a.png/v1/fill/w_42,h_42,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/a1b09fe8b7f04378a9fe076748ad4a6a.png",
+      "initiatorType": "img",
+      "transferSize": 1202,
+      "decodedBodySize": 902
+    },
+    {
+      "name": "https://static.wixstatic.com/media/11062b_7a80704b0d4547c4a6a39347d587411d~mv2.png/v1/fill/w_42,h_42,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/11062b_7a80704b0d4547c4a6a39347d587411d~mv2.png",
+      "initiatorType": "img",
+      "transferSize": 1345,
+      "decodedBodySize": 1045
+    },
+    {
+      "name": "https://static.wixstatic.com/media/11062b_7edd292d29b34c309100535a26dc5033~mv2.png/v1/fill/w_25,h_25,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/11062b_7edd292d29b34c309100535a26dc5033~mv2.png",
+      "initiatorType": "img",
+      "transferSize": 1171,
+      "decodedBodySize": 871
+    },
+    {
+      "name": "https://static.wixstatic.com/media/11062b_603340b7bcb14e7785c7b65b233cd9f9~mv2.png/v1/fill/w_25,h_25,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/11062b_603340b7bcb14e7785c7b65b233cd9f9~mv2.png",
+      "initiatorType": "img",
+      "transferSize": 1198,
+      "decodedBodySize": 898
+    },
+    {
+      "name": "https://static.wixstatic.com/media/11062b_c67939a99eaf442d95d3f851857ceedf~mv2.png/v1/fill/w_25,h_25,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/11062b_c67939a99eaf442d95d3f851857ceedf~mv2.png",
+      "initiatorType": "img",
+      "transferSize": 1149,
+      "decodedBodySize": 849
+    },
+    {
+      "name": "https://static.wixstatic.com/media/11062b_f4e3e7f537ff4762a1914aa14e3e36b9~mv2.png/v1/fill/w_25,h_25,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/11062b_f4e3e7f537ff4762a1914aa14e3e36b9~mv2.png",
+      "initiatorType": "img",
+      "transferSize": 1132,
+      "decodedBodySize": 832
+    },
+    {
+      "name": "https://static.wixstatic.com/media/11062b_7dcffe5daf2944b7be0a46ac6d472634~mv2.png/v1/fill/w_25,h_25,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/11062b_7dcffe5daf2944b7be0a46ac6d472634~mv2.png",
+      "initiatorType": "img",
+      "transferSize": 1174,
+      "decodedBodySize": 874
+    },
+    {
+      "name": "https://static.parastorage.com/fonts/v2/c24fcada-6239-48bc-8b88-9288338191c9/v1/proxima-n-w01-reg.woff2",
+      "initiatorType": "css",
+      "transferSize": 23388,
+      "decodedBodySize": 23088
+    },
+    {
+      "name": "https://static.parastorage.com/tag-bundler/api/v1/fonts-cache/googlefont/woff2/s/trirong/v6/7r3DqXNgp8wxdOdOlzANzalB58P9ito.woff2",
+      "initiatorType": "css",
+      "transferSize": 12580,
+      "decodedBodySize": 12280
+    },
+    {
+      "name": "https://static.parastorage.com/fonts/v2/dc8f9c70-edcd-4e03-b2e5-5fc23398a067/v1/avenida-w01.woff2",
+      "initiatorType": "css",
+      "transferSize": 15464,
+      "decodedBodySize": 15164
+    },
+    {
+      "name": "https://static.parastorage.com/tag-bundler/api/v1/fonts-cache/googlefont/woff2/s/playfairdisplay/v18/nuFlD-vYSZviVYUb_rj3ij__anPXBYf9lW4e5j5hNKc.woff2",
+      "initiatorType": "css",
+      "transferSize": 18736,
+      "decodedBodySize": 18436
+    },
+    {
+      "name": "https://static.parastorage.com/tag-bundler/api/v1/fonts-cache/googlefont/woff2/s/raleway/v26/1Ptug8zYS_SKggPNyC0IT4ttDfA.woff2",
+      "initiatorType": "css",
+      "transferSize": 42636,
+      "decodedBodySize": 42336
+    },
+    {
+      "name": "https://static.parastorage.com/fonts/v2/af36905f-3c92-4ef9-b0c1-f91432f16ac1/v1/avenir-lt-w01_35-light1475496.woff2",
+      "initiatorType": "css",
+      "transferSize": 17516,
+      "decodedBodySize": 17216
+    },
+    {
+      "name": "https://static.parastorage.com/fonts/v2/74290729-59ae-4129-87d0-2eec3974dce1/v1/avenir-lt-w01_85-heavy1475544.woff2",
+      "initiatorType": "css",
+      "transferSize": 17476,
+      "decodedBodySize": 17176
+    },
+    {
+      "name": "https://static.parastorage.com/tag-bundler/api/v1/fonts-cache/googlefont/woff2/s/trirong/v6/7r3GqXNgp8wxdOdOn4so2IRj6uk.woff2",
+      "initiatorType": "css",
+      "transferSize": 12556,
+      "decodedBodySize": 12256
+    },
+    {
+      "name": "https://frog.wix.com/bolt-performance?src=72&evid=21&appName=thunderbolt&is_rollout=0&is_company_network=false&is_sav_rollout=0&is_dac_rollout=0&dc=ireland-pub&microPop=fastly_cf&is_cached=true&msid=1e66ef17-5555-4663-b0e9-d7d1ff444f3e&session_id=a8b37c90-9175-4360-85d2-d7f5cd93d7b0&ish=false&isb=false&vsi=fa9a7246-1853-41c9-afe2-8d32b1036286&caching=miss,miss_hit&pv=visible&pn=1&v=1.17973.0&url=https%3A%2F%2Fwww.visionbuildaz.com%2Fwdbrown&client_url=https%3A%2F%2Fwww.visionbuildaz.com%2Fwdbrown&st=2&ts=327&tsn=462&platformOnSite=true&hasInitialZoom=false&infoInitialZoom=%7B%22devicePixelRatio%22%3A1%2C%22innerWidth%22%3A1440%2C%22outerWidth%22%3A1440%2C%22visualViewportScale%22%3A1%7D&mpaSessionId=014961c7-2338-4ea9-85ba-2855be9dfe27",
+      "initiatorType": "beacon",
+      "transferSize": 0,
+      "decodedBodySize": 0
+    },
+    {
+      "name": "https://panorama.wixapps.net/api/v1/bulklog",
+      "initiatorType": "beacon",
+      "transferSize": 0,
+      "decodedBodySize": 0
+    },
+    {
+      "name": "https://siteassets.parastorage.com/pages/pages/thunderbolt?appDefinitionIdToSiteRevision=%7B%221522827f-c56c-a5c9-2ac9-00f9e6ae12d3%22%3A%221903%22%2C%2213d21c63-b5ec-5912-8397-c3a5ddb27a97%22%3A%22440%22%2C%2214271d6f-ba62-d045-549b-ab972ae1f70e%22%3A%2225%22%7D&beckyExperiments=.DatePickerPortal%2C.DisableDocumentScrollWhenLightBoxOpen%2C.EnableCustomCSSVarsForLoginSocialBar%2C.FreemiumBannerOdeditor%2C.LoginBarEnableLoggingInStateInSSR%2C.TextInputAutoFillFix%2C.UseLoginSocialBarCustomMenu%2C.UseNestedLoginSocialBarMenuItems%2C.UseNewLoginBarDropdownMenuAlignment%2C.UseNewLoginSocialBarElementStructure%2C.UseNewLoginSocialBarMemberInitialsAvatar%2C.WixFreeSiteBannerDesktop%2C.WixFreeSiteBannerMobile%2C.a11yContrast%2C.addIdAsClassName%2C.allowWebpAvifTransforms%2C.builderBoxSizingBorderBox%2C.buttonUdp%2C.calculateCollapsibleTextLineHeightByFont%2C.dom_store%2C.dontApplyDacOverridesOnBoBApps%2C.dynamicPageLinkTarget%2C.dynamicSlots%2C.fiveGridLineStudioSkins%2C.fixDocumentLinkInPremiumPreview%2C.fixFirefoxLinkBarIntrinsicSizing%2C.fixRemappedFullNameCompType%2C.imageEncodingAVIF%2C.interactionsUseReactionEffectId%2C.isClassNameToRootEnabled%2C.logVsmFeaturesModuleDiff%2C.motionTimeAnimationsCSS%2C.resolveManifestInTB%2C.responsiveContainerRoleGroup%2C.sectionA11yProps%2C.shouldUseResponsiveImages%2C.splitSlotSelectors%2C.stopResolvingInnerSelectors_VAG%2C.svgResolver_2%2C.updateRichTextSemanticClassNamesOnCorvid%2C.useClassnameInResponsiveAppWidget%2C.useFragmentHrefForTopBottomAnchor%2C.useImageAvifFormatInNativeProGallery%2C.useResponsiveImgClassicFixed%2C.useSvgLoaderFeature%2C.useSvgLoaderFeatureOnBuilderComps%2C.useWowImageInFastGallery%2C.vsmFeaturesModule%2C.vsm_interactions_v1&blocksBuilderManifestGeneratorVersion=1.129.0&contentType=application%2Fjson&deviceType=Desktop&dfCk=6&dfVersion=1.5627.0&disableStaticPagesUrlHierarchy=false&editorName=Unknown&experiments=dm_masterPageVariablesQueryFixer%2Cdm_migrateOldHoverBoxToNewFixer&externalBaseUrl=https%3A%2F%2Fwww.visionbuildaz.com&fileId=a6091b14.bundle.min&formFactor=desktop&hasTPAWorkerOnSite=false&hasUserDomainMedia=false&isBuilderComponentModel=false&isHttps=true&isInSeo=false&isMultilingualEnabled=false&isPremiumDomain=true&isTrackClicksAnalyticsEnabled=false&isUrlMigrated=true&isWixCodeOnPage=false&isWixCodeOnSite=false&language=en&languageResolutionMethod=QueryParam&locale=en-us&metaSiteId=1e66ef17-5555-4663-b0e9-d7d1ff444f3e&module=thunderbolt-features&originalLanguage=en&pageId=7fb596_83c0cbba492bc00c5cbaa518cf67598c_638.json&pilerExperiments=specs.piler.useEditorReactComponents&quickActionsMenuEnabled=false&registryLibrariesTopology=%5B%7B%22artifactId%22%3A%22editor-elements%22%2C%22namespace%22%3A%22wixui%22%2C%22url%22%3A%22https%3A%2F%2Fstatic.parastorage.com%2Fservices%2Feditor-elements%2F1.15523.0%22%7D%2C%7B%22artifactId%22%3A%22editor-elements%22%2C%22namespace%22%3A%22dsgnsys%22%2C%22url%22%3A%22https%3A%2F%2Fstatic.parastorage.com%2Fservices%2Feditor-elements%2F1.15523.0%22%7D%5D&remoteWidgetStructureBuilderVersion=1.251.0&siteId=56ca2c80-e5f6-46db-9147-ae1f05d50a13&siteRevision=638&staticHTMLComponentUrl=https%3A%2F%2Fwww-visionbuildaz-com.filesusr.com%2F&useSandboxInHTMLComp=false&viewMode=desktop",
+      "initiatorType": "link",
+      "transferSize": 34380,
+      "decodedBodySize": 206287
+    },
+    {
+      "name": "https://siteassets.parastorage.com/pages/pages/thunderbolt?appDefinitionIdToSiteRevision=%7B%221522827f-c56c-a5c9-2ac9-00f9e6ae12d3%22%3A%221903%22%2C%2213d21c63-b5ec-5912-8397-c3a5ddb27a97%22%3A%22440%22%2C%2214271d6f-ba62-d045-549b-ab972ae1f70e%22%3A%2225%22%7D&beckyExperiments=.DatePickerPortal%2C.DisableDocumentScrollWhenLightBoxOpen%2C.EnableCustomCSSVarsForLoginSocialBar%2C.FreemiumBannerOdeditor%2C.LoginBarEnableLoggingInStateInSSR%2C.TextInputAutoFillFix%2C.UseLoginSocialBarCustomMenu%2C.UseNestedLoginSocialBarMenuItems%2C.UseNewLoginBarDropdownMenuAlignment%2C.UseNewLoginSocialBarElementStructure%2C.UseNewLoginSocialBarMemberInitialsAvatar%2C.WixFreeSiteBannerDesktop%2C.WixFreeSiteBannerMobile%2C.a11yContrast%2C.addIdAsClassName%2C.allowWebpAvifTransforms%2C.builderBoxSizingBorderBox%2C.buttonUdp%2C.calculateCollapsibleTextLineHeightByFont%2C.dom_store%2C.dontApplyDacOverridesOnBoBApps%2C.dynamicPageLinkTarget%2C.dynamicSlots%2C.fiveGridLineStudioSkins%2C.fixDocumentLinkInPremiumPreview%2C.fixFirefoxLinkBarIntrinsicSizing%2C.fixRemappedFullNameCompType%2C.imageEncodingAVIF%2C.interactionsUseReactionEffectId%2C.isClassNameToRootEnabled%2C.logVsmFeaturesModuleDiff%2C.motionTimeAnimationsCSS%2C.resolveManifestInTB%2C.responsiveContainerRoleGroup%2C.sectionA11yProps%2C.shouldUseResponsiveImages%2C.splitSlotSelectors%2C.stopResolvingInnerSelectors_VAG%2C.svgResolver_2%2C.updateRichTextSemanticClassNamesOnCorvid%2C.useClassnameInResponsiveAppWidget%2C.useFragmentHrefForTopBottomAnchor%2C.useImageAvifFormatInNativeProGallery%2C.useResponsiveImgClassicFixed%2C.useSvgLoaderFeature%2C.useSvgLoaderFeatureOnBuilderComps%2C.useWowImageInFastGallery%2C.vsmFeaturesModule%2C.vsm_interactions_v1&blocksBuilderManifestGeneratorVersion=1.129.0&contentType=application%2Fjson&deviceType=Desktop&dfCk=6&dfVersion=1.5627.0&disableStaticPagesUrlHierarchy=false&editorName=Unknown&experiments=dm_masterPageVariablesQueryFixer%2Cdm_migrateOldHoverBoxToNewFixer&externalBaseUrl=https%3A%2F%2Fwww.visionbuildaz.com&fileId=a6091b14.bundle.min&formFactor=desktop&hasTPAWorkerOnSite=false&hasUserDomainMedia=false&isBuilderComponentModel=false&isHttps=true&isInSeo=false&isMultilingualEnabled=false&isPremiumDomain=true&isTrackClicksAnalyticsEnabled=false&isUrlMigrated=true&isWixCodeOnPage=false&isWixCodeOnSite=false&language=en&languageResolutionMethod=QueryParam&locale=en-us&metaSiteId=1e66ef17-5555-4663-b0e9-d7d1ff444f3e&module=thunderbolt-features&originalLanguage=en&pageId=7fb596_0e2dec8afc5f88f3bc95b36e49d1580b_638.json&pilerExperiments=specs.piler.useEditorReactComponents&quickActionsMenuEnabled=false&registryLibrariesTopology=%5B%7B%22artifactId%22%3A%22editor-elements%22%2C%22namespace%22%3A%22wixui%22%2C%22url%22%3A%22https%3A%2F%2Fstatic.parastorage.com%2Fservices%2Feditor-elements%2F1.15523.0%22%7D%2C%7B%22artifactId%22%3A%22editor-elements%22%2C%22namespace%22%3A%22dsgnsys%22%2C%22url%22%3A%22https%3A%2F%2Fstatic.parastorage.com%2Fservices%2Feditor-elements%2F1.15523.0%22%7D%5D&remoteWidgetStructureBuilderVersion=1.251.0&siteId=56ca2c80-e5f6-46db-9147-ae1f05d50a13&siteRevision=638&staticHTMLComponentUrl=https%3A%2F%2Fwww-visionbuildaz-com.filesusr.com%2F&useSandboxInHTMLComp=false&viewMode=desktop",
+      "initiatorType": "link",
+      "transferSize": 13235,
+      "decodedBodySize": 55797
+    },
+    {
+      "name": "https://siteassets.parastorage.com/pages/pages/thunderbolt?appDefinitionIdToSiteRevision=%7B%221522827f-c56c-a5c9-2ac9-00f9e6ae12d3%22%3A%221903%22%2C%2213d21c63-b5ec-5912-8397-c3a5ddb27a97%22%3A%22440%22%2C%2214271d6f-ba62-d045-549b-ab972ae1f70e%22%3A%2225%22%7D&beckyExperiments=.DatePickerPortal%2C.EnableCustomCSSVarsForLoginSocialBar%2C.FreemiumBannerOdeditor%2C.LoginBarEnableLoggingInStateInSSR%2C.TextInputAutoFillFix%2C.UseLoginSocialBarCustomMenu%2C.UseNestedLoginSocialBarMenuItems%2C.UseNewLoginBarDropdownMenuAlignment%2C.UseNewLoginSocialBarElementStructure%2C.UseNewLoginSocialBarMemberInitialsAvatar%2C.WixFreeSiteBannerDesktop%2C.WixFreeSiteBannerMobile%2C.addIdAsClassName%2C.buttonUdp%2C.calculateCollapsibleTextLineHeightByFont%2C.dynamicPageLinkTarget%2C.dynamicSlots%2C.fiveGridLineStudioSkins%2C.fixFirefoxLinkBarIntrinsicSizing%2C.isClassNameToRootEnabled%2C.logVsmPlatformDiff%2C.migrateSdkDataMappers%2C.resolveManifestInTB%2C.splitSlotSelectors%2C.stopResolvingInnerSelectors_VAG%2C.svgResolver_2%2C.updateRichTextSemanticClassNamesOnCorvid%2C.useClassnameInResponsiveAppWidget%2C.useImageAvifFormatInNativeProGallery%2C.useWowImageInFastGallery%2C.vsmPlatform&blocksBuilderManifestGeneratorVersion=1.129.0&contentType=application%2Fjson&dfCk=6&dfVersion=1.5627.0&editorName=Unknown&experiments=dm_masterPageVariablesQueryFixer%2Cdm_migrateOldHoverBoxToNewFixer&externalBaseUrl=https%3A%2F%2Fwww.visionbuildaz.com&fileId=903d398e.bundle.min&formFactor=desktop&hasTPAWorkerOnSite=false&hasUserDomainMedia=false&isBuilderComponentModel=false&isHttps=true&isInSeo=false&isPremiumDomain=true&isUrlMigrated=true&isWixCodeOnPage=false&isWixCodeOnSite=false&language=en&locale=en-us&metaSiteId=1e66ef17-5555-4663-b0e9-d7d1ff444f3e&module=thunderbolt-platform&originalLanguage=en&pageId=7fb596_83c0cbba492bc00c5cbaa518cf67598c_638.json&pilerExperiments=specs.piler.useEditorReactComponents&quickActionsMenuEnabled=false&registryLibrariesTopology=%5B%7B%22artifactId%22%3A%22editor-elements%22%2C%22namespace%22%3A%22wixui%22%2C%22url%22%3A%22https%3A%2F%2Fstatic.parastorage.com%2Fservices%2Feditor-elements%2F1.15523.0%22%7D%2C%7B%22artifactId%22%3A%22editor-elements%22%2C%22namespace%22%3A%22dsgnsys%22%2C%22url%22%3A%22https%3A%2F%2Fstatic.parastorage.com%2Fservices%2Feditor-elements%2F1.15523.0%22%7D%5D&remoteWidgetStructureBuilderVersion=1.251.0&siteId=56ca2c80-e5f6-46db-9147-ae1f05d50a13&siteRevision=638&staticHTMLComponentUrl=https%3A%2F%2Fwww-visionbuildaz-com.filesusr.com%2F&viewMode=desktop",
+      "initiatorType": "link",
+      "transferSize": 3493,
+      "decodedBodySize": 15851
+    },
+    {
+      "name": "https://siteassets.parastorage.com/pages/pages/thunderbolt?appDefinitionIdToSiteRevision=%7B%221522827f-c56c-a5c9-2ac9-00f9e6ae12d3%22%3A%221903%22%2C%2213d21c63-b5ec-5912-8397-c3a5ddb27a97%22%3A%22440%22%2C%2214271d6f-ba62-d045-549b-ab972ae1f70e%22%3A%2225%22%7D&beckyExperiments=.DatePickerPortal%2C.EnableCustomCSSVarsForLoginSocialBar%2C.FreemiumBannerOdeditor%2C.LoginBarEnableLoggingInStateInSSR%2C.TextInputAutoFillFix%2C.UseLoginSocialBarCustomMenu%2C.UseNestedLoginSocialBarMenuItems%2C.UseNewLoginBarDropdownMenuAlignment%2C.UseNewLoginSocialBarElementStructure%2C.UseNewLoginSocialBarMemberInitialsAvatar%2C.WixFreeSiteBannerDesktop%2C.WixFreeSiteBannerMobile%2C.addIdAsClassName%2C.buttonUdp%2C.calculateCollapsibleTextLineHeightByFont%2C.dynamicPageLinkTarget%2C.dynamicSlots%2C.fiveGridLineStudioSkins%2C.fixFirefoxLinkBarIntrinsicSizing%2C.isClassNameToRootEnabled%2C.logVsmPlatformDiff%2C.migrateSdkDataMappers%2C.resolveManifestInTB%2C.splitSlotSelectors%2C.stopResolvingInnerSelectors_VAG%2C.svgResolver_2%2C.updateRichTextSemanticClassNamesOnCorvid%2C.useClassnameInResponsiveAppWidget%2C.useImageAvifFormatInNativeProGallery%2C.useWowImageInFastGallery%2C.vsmPlatform&blocksBuilderManifestGeneratorVersion=1.129.0&contentType=application%2Fjson&dfCk=6&dfVersion=1.5627.0&editorName=Unknown&experiments=dm_masterPageVariablesQueryFixer%2Cdm_migrateOldHoverBoxToNewFixer&externalBaseUrl=https%3A%2F%2Fwww.visionbuildaz.com&fileId=903d398e.bundle.min&formFactor=desktop&hasTPAWorkerOnSite=false&hasUserDomainMedia=false&isBuilderComponentModel=false&isHttps=true&isInSeo=false&isPremiumDomain=true&isUrlMigrated=true&isWixCodeOnPage=false&isWixCodeOnSite=false&language=en&locale=en-us&metaSiteId=1e66ef17-5555-4663-b0e9-d7d1ff444f3e&module=thunderbolt-platform&originalLanguage=en&pageId=7fb596_0e2dec8afc5f88f3bc95b36e49d1580b_638.json&pilerExperiments=specs.piler.useEditorReactComponents&quickActionsMenuEnabled=false&registryLibrariesTopology=%5B%7B%22artifactId%22%3A%22editor-elements%22%2C%22namespace%22%3A%22wixui%22%2C%22url%22%3A%22https%3A%2F%2Fstatic.parastorage.com%2Fservices%2Feditor-elements%2F1.15523.0%22%7D%2C%7B%22artifactId%22%3A%22editor-elements%22%2C%22namespace%22%3A%22dsgnsys%22%2C%22url%22%3A%22https%3A%2F%2Fstatic.parastorage.com%2Fservices%2Feditor-elements%2F1.15523.0%22%7D%5D&remoteWidgetStructureBuilderVersion=1.251.0&siteId=56ca2c80-e5f6-46db-9147-ae1f05d50a13&siteRevision=638&staticHTMLComponentUrl=https%3A%2F%2Fwww-visionbuildaz-com.filesusr.com%2F&viewMode=desktop",
+      "initiatorType": "link",
+      "transferSize": 3593,
+      "decodedBodySize": 14611
+    },
+    {
+      "name": "https://browser.sentry-cdn.com/7.120.3/modulemetadata.es5.min.js",
+      "initiatorType": "script",
+      "transferSize": 0,
+      "decodedBodySize": 0
+    },
+    {
+      "name": "https://static.wixstatic.com/media/f93eb2_65c12556cd2f49faa0c10d4da7510143~mv2.jpg/v1/fill/w_734,h_57,al_c,lg_1,q_80,enc_avif,quality_auto/f93eb2_65c12556cd2f49faa0c10d4da7510143~mv2.jpg",
+      "initiatorType": "img",
+      "transferSize": 1216,
+      "decodedBodySize": 916
+    },
+    {
+      "name": "https://static.wixstatic.com/media/813b164e6ecd49b0b09f5f9913d34577.jpg/v1/fill/w_1440,h_637,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/813b164e6ecd49b0b09f5f9913d34577.jpg",
+      "initiatorType": "img",
+      "transferSize": 0,
+      "decodedBodySize": 0
+    },
+    {
+      "name": "https://static.parastorage.com/unpkg/react@18.3.1/umd/react.production.min.js",
+      "initiatorType": "script",
+      "transferSize": 4563,
+      "decodedBodySize": 10751
+    },
+    {
+      "name": "https://static.parastorage.com/unpkg/react-dom@18.3.1/umd/react-dom.production.min.js",
+      "initiatorType": "script",
+      "transferSize": 43206,
+      "decodedBodySize": 131835
+    },
+    {
+      "name": "https://static.parastorage.com/unpkg/lodash@4.17.23/lodash.min.js",
+      "initiatorType": "script",
+      "transferSize": 26301,
+      "decodedBodySize": 73320
+    },
+    {
+      "name": "https://static.parastorage.com/services/wix-thunderbolt/dist/thunderbolt-commons.ad3bdc38.bundle.min.js",
+      "initiatorType": "script",
+      "transferSize": 44109,
+      "decodedBodySize": 155157
+    },
+    {
+      "name": "https://static.parastorage.com/services/wix-thunderbolt/dist/main.f9375119.bundle.min.js",
+      "initiatorType": "script",
+      "transferSize": 57981,
+      "decodedBodySize": 230026
+    },
+    {
+      "name": "https://static.parastorage.com/services/wix-thunderbolt/dist/main.renderer.32731c34.bundle.min.js",
+      "initiatorType": "script",
+      "transferSize": 409,
+      "decodedBodySize": 152
+    },
+    {
+      "name": "https://static.parastorage.com/services/wix-thunderbolt/dist/browser-deprecation.bundle.es5.js",
+      "initiatorType": "script",
+      "transferSize": 2211,
+      "decodedBodySize": 3828
+    },
+    {
+      "name": "https://static.parastorage.com/services/tag-manager-client/1.1075.0/siteTags.bundle.min.js",
+      "initiatorType": "script",
+      "transferSize": 4245,
+      "decodedBodySize": 9416
+    },
+    {
+      "name": "https://widgets.leadconnectorhq.com/loader.js",
+      "initiatorType": "script",
+      "transferSize": 0,
+      "decodedBodySize": 0
+    },
+    {
+      "name": "https://static-tracking.klaviyo.com/onsite/js/fender_analytics.afed75cbdca9e.js?cb=2",
+      "initiatorType": "script",
+      "transferSize": 0,
+      "decodedBodySize": 0
+    },
+    {
+      "name": "https://static-tracking.klaviyo.com/onsite/js/static.22dfffd569857.js?cb=2",
+      "initiatorType": "script",
+      "transferSize": 0,
+      "decodedBodySize": 0
+    },
+    {
+      "name": "https://static.klaviyo.com/onsite/js/runtime.276c8da00dec0.js?cb=2",
+      "initiatorType": "script",
+      "transferSize": 0,
+      "decodedBodySize": 0
+    },
+    {
+      "name": "https://static.klaviyo.com/onsite/js/sharedUtils.6bd0e71dd516d.js?cb=2",
+      "initiatorType": "script",
+      "transferSize": 0,
+      "decodedBodySize": 0
+    },
+    {
+      "name": "https://static.klaviyo.com/onsite/js/vendors~signup_forms~fender_analytics~post_identification_sync~web_personalization~client_identity~server_side_cookies~reviews~atlas~in_app_forms~telemetry~static~.88d9527e36308.js?cb=2",
+      "initiatorType": "script",
+      "transferSize": 0,
+      "decodedBodySize": 0
+    },
+    {
+      "name": "https://static-tracking.klaviyo.com/onsite/js/post_identification_sync.6795377d279ad.js?cb=2",
+      "initiatorType": "script",
+      "transferSize": 0,
+      "decodedBodySize": 0
+    },
+    {
+      "name": "https://static.klaviyo.com/onsite/js/event_adapter.6ddb33fa4a95c.js?cb=2",
+      "initiatorType": "script",
+      "transferSize": 0,
+      "decodedBodySize": 0
+    },
+    {
+      "name": "https://frog.wix.com/bolt-performance?src=72&evid=28&appName=thunderbolt&is_rollout=0&is_company_network=false&is_sav_rollout=0&is_dac_rollout=0&dc=ireland-pub&microPop=fastly_cf&is_cached=true&msid=1e66ef17-5555-4663-b0e9-d7d1ff444f3e&session_id=a8b37c90-9175-4360-85d2-d7f5cd93d7b0&ish=false&isb=false&vsi=fa9a7246-1853-41c9-afe2-8d32b1036286&caching=miss,miss_hit&pv=visible&pn=1&v=1.17973.0&url=https%3A%2F%2Fwww.visionbuildaz.com%2Fwdbrown&client_url=https%3A%2F%2Fwww.visionbuildaz.com%2Fwdbrown&st=2&ts=327&tsn=462&name=partially_visible&duration=1790425276784&pageId=xqrex&isSuccessfulSSR=true",
+      "initiatorType": "beacon",
+      "transferSize": 0,
+      "decodedBodySize": 0
+    },
+    {
+      "name": "https://static.klaviyo.com/onsite/js/vendors~signup_forms~in_app_forms~telemetry~client_identity~onsite-personalization~onsite-triggering-v2~.4326feb44f2d6.js?cb=2",
+      "initiatorType": "script",
+      "transferSize": 0,
+      "decodedBodySize": 0
+    },
+    {
+      "name": "https://static.klaviyo.com/onsite/js/vendors~onsite-back-in-stock~ClientStore~~Render~.9c910c51a1025.js?cb=2",
+      "initiatorType": "script",
+      "transferSize": 0,
+      "decodedBodySize": 0
+    },
+    {
+      "name": "https://static.klaviyo.com/onsite/js/3117.048d2c9956720.js?cb=2",
+      "initiatorType": "script",
+      "transferSize": 0,
+      "decodedBodySize": 0
+    },
+    {
+      "name": "https://static.parastorage.com/services/wix-thunderbolt/dist/thunderbolt-components-registry.d1d3cd39.chunk.min.js",
+      "initiatorType": "script",
+      "transferSize": 8496,
+      "decodedBodySize": 24025
+    },
+    {
+      "name": "https://static.parastorage.com/services/wix-thunderbolt/dist/group_2.af5924c5.chunk.min.js",
+      "initiatorType": "script",
+      "transferSize": 17881,
+      "decodedBodySize": 54456
+    },
+    {
+      "name": "https://static.parastorage.com/services/wix-thunderbolt/dist/assetsLoader.8157cf54.chunk.min.js",
+      "initiatorType": "script",
+      "transferSize": 3005,
+      "decodedBodySize": 6969
+    },
+    {
+      "name": "https://static.parastorage.com/services/wix-thunderbolt/dist/group_3.267d3a50.chunk.min.js",
+      "initiatorType": "script",
+      "transferSize": 23444,
+      "decodedBodySize": 71988
+    },
+    {
+      "name": "https://static.parastorage.com/services/wix-thunderbolt/dist/businessLogger.b3c0de71.chunk.min.js",
+      "initiatorType": "script",
+      "transferSize": 654,
+      "decodedBodySize": 543
+    },
+    {
+      "name": "https://static.parastorage.com/services/wix-thunderbolt/dist/consentPolicy.a987db6a.chunk.min.js",
+      "initiatorType": "script",
+      "transferSize": 653,
+      "decodedBodySize": 540
+    },
+    {
+      "name": "https://static.parastorage.com/services/wix-thunderbolt/dist/domSelectors.1772351a.chunk.min.js",
+      "initiatorType": "script",
+      "transferSize": 978,
+      "decodedBodySize": 1467
+    },
+    {
+      "name": "https://static.parastorage.com/services/wix-thunderbolt/dist/group_7.0a21109c.chunk.min.js",
+      "initiatorType": "script",
+      "transferSize": 7086,
+      "decodedBodySize": 16896
+    },
+    {
+      "name": "https://static.parastorage.com/services/wix-thunderbolt/dist/ooi.35dd0965.chunk.min.js",
+      "initiatorType": "script",
+      "transferSize": 636,
+      "decodedBodySize": 449
+    },
+    {
+      "name": "https://static.parastorage.com/services/wix-thunderbolt/dist/protectedPages.f0b86b2d.chunk.min.js",
+      "initiatorType": "script",
+      "transferSize": 2443,
+      "decodedBodySize": 5337
+    },
+    {
+      "name": "https://static.parastorage.com/services/wix-thunderbolt/dist/renderer.320eeef1.chunk.min.js",
+      "initiatorType": "script",
+      "transferSize": 4636,
+      "decodedBodySize": 13152
+    },
+    {
+      "name": "https://static.parastorage.com/services/wix-thunderbolt/dist/group_4.98b3bffd.chunk.min.js",
+      "initiatorType": "script",
+      "transferSize": 12555,
+      "decodedBodySize": 38612
+    },
+    {
+      "name": "https://static.parastorage.com/services/wix-thunderbolt/dist/router.32a795c0.chunk.min.js",
+      "initiatorType": "script",
+      "transferSize": 1190,
+      "decodedBodySize": 1660
+    },
+    {
+      "name": "https://static.parastorage.com/services/wix-thunderbolt/dist/stores.271cca5b.chunk.min.js",
+      "initiatorType": "script",
+      "transferSize": 2900,
+      "decodedBodySize": 6716
+    },
+    {
+      "name": "https://static.parastorage.com/services/wix-thunderbolt/dist/usedPlatformApis.2fac58dc.chunk.min.js",
+      "initiatorType": "script",
+      "transferSize": 730,
+      "decodedBodySize": 691
+    },
+    {
+      "name": "https://static.parastorage.com/services/wix-thunderbolt/dist/warmupData.780ab490.chunk.min.js",
+      "initiatorType": "script",
+      "transferSize": 524,
+      "decodedBodySize": 378
+    },
+    {
+      "name": "https://static.parastorage.com/services/wix-thunderbolt/dist/componentsLoader.037bc6b5.chunk.min.js",
+      "initiatorType": "script",
+      "transferSize": 685,
+      "decodedBodySize": 543
+    },
+    {
+      "name": "https://static.parastorage.com/services/wix-thunderbolt/dist/accessibilityBrowserZoom.f43a588a.chunk.min.js",
+      "initiatorType": "script",
+      "transferSize": 2826,
+      "decodedBodySize": 6355
+    },
+    {
+      "name": "https://static.parastorage.com/services/wix-thunderbolt/dist/appMonitoring.a1c8acba.chunk.min.js",
+      "initiatorType": "script",
+      "transferSize": 7101,
+      "decodedBodySize": 20825
+    },
+    {
+      "name": "https://static.parastorage.com/services/wix-thunderbolt/dist/group_5.a9552603.chunk.min.js",
+      "initiatorType": "script",
+      "transferSize": 12753,
+      "decodedBodySize": 37828
+    },
+    {
+      "name": "https://static.parastorage.com/services/wix-thunderbolt/dist/group_44.32da439a.chunk.min.js",
+      "initiatorType": "script",
+      "transferSize": 1855,
+      "decodedBodySize": 3062
+    },
+    {
+      "name": "https://static.parastorage.com/services/wix-thunderbolt/dist/contentReflow.3a7544b6.chunk.min.js",
+      "initiatorType": "script",
+      "transferSize": 1308,
+      "decodedBodySize": 1830
+    },
+    {
+      "name": "https://static.parastorage.com/services/wix-thunderbolt/dist/cyclicTabbing.a0ad2cb2.chunk.min.js",
+      "initiatorType": "script",
+      "transferSize": 785,
+      "decodedBodySize": 767
+    },
+    {
+      "name": "https://static.parastorage.com/services/wix-thunderbolt/dist/domStore.ece10f59.chunk.min.js",
+      "initiatorType": "script",
+      "transferSize": 11014,
+      "decodedBodySize": 32161
+    },
+    {
+      "name": "https://static.parastorage.com/services/wix-thunderbolt/dist/group_38.2fb20b49.chunk.min.js",
+      "initiatorType": "script",
+      "transferSize": 2766,
+      "decodedBodySize": 4885
+    },
+    {
+      "name": "https://static.parastorage.com/services/wix-thunderbolt/dist/dynamicPages.4ff4e6f5.chunk.min.js",
+      "initiatorType": "script",
+      "transferSize": 577,
+      "decodedBodySize": 347
+    },
+    {
+      "name": "https://static.parastorage.com/services/wix-thunderbolt/dist/environmentWixCodeSdk.566c4d0f.chunk.min.js",
+      "initiatorType": "script",
+      "transferSize": 666,
+      "decodedBodySize": 503
+    },
+    {
+      "name": "https://static.parastorage.com/services/wix-thunderbolt/dist/environment.7ac3f543.chunk.min.js",
+      "initiatorType": "script",
+      "transferSize": 649,
+      "decodedBodySize": 536
+    },
+    {
+      "name": "https://static.parastorage.com/services/wix-thunderbolt/dist/externalServices.a9aa058b.chunk.min.js",
+      "initiatorType": "script",
+      "transferSize": 1453,
+      "decodedBodySize": 2642
+    },
+    {
+      "name": "https://static.parastorage.com/services/wix-thunderbolt/dist/group_20.d976ca4c.chunk.min.js",
+      "initiatorType": "script",
+      "transferSize": 3314,
+      "decodedBodySize": 8393
+    },
+    {
+      "name": "https://static.parastorage.com/services/wix-thunderbolt/dist/popups.2b704839.chunk.min.js",
+      "initiatorType": "script",
+      "transferSize": 816,
+      "decodedBodySize": 828
+    },
+    {
+      "name": "https://static.parastorage.com/services/wix-thunderbolt/dist/tslib.inline.cdbfecc7.chunk.min.js",
+      "initiatorType": "script",
+      "transferSize": 4378,
+      "decodedBodySize": 11256
+    },
+    {
+      "name": "https://static.parastorage.com/services/wix-thunderbolt/dist/mpaNavigation.bd7e02b4.chunk.min.js",
+      "initiatorType": "script",
+      "transferSize": 3852,
+      "decodedBodySize": 7513
+    },
+    {
+      "name": "https://static.parastorage.com/services/wix-thunderbolt/dist/panorama.a27650b3.chunk.min.js",
+      "initiatorType": "script",
+      "transferSize": 962,
+      "decodedBodySize": 1020
+    },
+    {
+      "name": "https://static.parastorage.com/services/wix-thunderbolt/dist/routerFetch.c9420889.chunk.min.js",
+      "initiatorType": "script",
+      "transferSize": 15984,
+      "decodedBodySize": 48843
+    },
+    {
+      "name": "https://static.parastorage.com/services/wix-thunderbolt/dist/group_6.fdce0ad2.chunk.min.js",
+      "initiatorType": "script",
+      "transferSize": 57632,
+      "decodedBodySize": 252702
+    },
+    {
+      "name": "https://static.parastorage.com/services/wix-thunderbolt/dist/siteMembersWixCodeSdk.6a6c6afd.chunk.min.js",
+      "initiatorType": "script",
+      "transferSize": 9297,
+      "decodedBodySize": 32289
+    },
+    {
+      "name": "https://static.parastorage.com/services/wix-thunderbolt/dist/group_9.51e774fe.chunk.min.js",
+      "initiatorType": "script",
+      "transferSize": 15940,
+      "decodedBodySize": 62926
+    },
+    {
+      "name": "https://static.parastorage.com/services/wix-thunderbolt/dist/siteMembers.e6468e98.chunk.min.js",
+      "initiatorType": "script",
+      "transferSize": 20973,
+      "decodedBodySize": 68474
+    },
+    {
+      "name": "https://static.parastorage.com/services/wix-thunderbolt/dist/siteScrollBlocker.d7ac0282.chunk.min.js",
+      "initiatorType": "script",
+      "transferSize": 625,
+      "decodedBodySize": 479
+    },
+    {
+      "name": "https://static.parastorage.com/services/wix-thunderbolt/dist/speculationRules.851746fd.chunk.min.js",
+      "initiatorType": "script",
+      "transferSize": 1379,
+      "decodedBodySize": 1793
+    },
+    {
+      "name": "https://static.parastorage.com/services/wix-thunderbolt/dist/ssrCache.f7fb72e6.chunk.min.js",
+      "initiatorType": "script",
+      "transferSize": 1259,
+      "decodedBodySize": 1970
+    },
+    {
+      "name": "https://static.parastorage.com/services/wix-thunderbolt/dist/group_22.e636f159.chunk.min.js",
+      "initiatorType": "script",
+      "transferSize": 1683,
+      "decodedBodySize": 2552
+    },
+    {
+      "name": "https://static.parastorage.com/services/wix-thunderbolt/dist/platform.1e4742a6.chunk.min.js",
+      "initiatorType": "script",
+      "transferSize": 3202,
+      "decodedBodySize": 7338
+    },
+    {
+      "name": "https://www.visionbuildaz.com/_partials/wix-thunderbolt/dist/clientWorker.74db2e02.bundle.min.js",
+      "initiatorType": "other",
+      "transferSize": 165357,
+      "decodedBodySize": 668100
+    },
+    {
+      "name": "https://static.wixstatic.com/media/f93eb2_65c12556cd2f49faa0c10d4da7510143~mv2.jpg/v1/fill/w_734,h_68,al_c,lg_1,q_80,enc_avif,quality_auto/f93eb2_65c12556cd2f49faa0c10d4da7510143~mv2.jpg",
+      "initiatorType": "img",
+      "transferSize": 1376,
+      "decodedBodySize": 1076
+    },
+    {
+      "name": "https://services.leadconnectorhq.com/chat-widget/public/config/6a9b781a3dadf9f23ded3b35",
+      "initiatorType": "fetch",
+      "transferSize": 1081,
+      "decodedBodySize": 2119
+    },
+    {
+      "name": "https://static.wixstatic.com/media/813b164e6ecd49b0b09f5f9913d34577.jpg/v1/fill/w_1440,h_639,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/813b164e6ecd49b0b09f5f9913d34577.jpg",
+      "initiatorType": "img",
+      "transferSize": 167844,
+      "decodedBodySize": 167544
+    },
+    {
+      "name": "https://a.klaviyo.com/forms/api/v3/geo-ip",
+      "initiatorType": "xmlhttprequest",
+      "transferSize": 0,
+      "decodedBodySize": 0
+    },
+    {
+      "name": "https://panorama.wixapps.net/api/v1/bulklog",
+      "initiatorType": "beacon",
+      "transferSize": 0,
+      "decodedBodySize": 0
+    },
+    {
+      "name": "https://siteassets.parastorage.com/pages/pages/thunderbolt?appDefinitionIdToSiteRevision=%7B%221522827f-c56c-a5c9-2ac9-00f9e6ae12d3%22%3A%221903%22%2C%2213d21c63-b5ec-5912-8397-c3a5ddb27a97%22%3A%22440%22%2C%2214271d6f-ba62-d045-549b-ab972ae1f70e%22%3A%2225%22%7D&beckyExperiments=.DatePickerPortal%2C.DisableDocumentScrollWhenLightBoxOpen%2C.EnableCustomCSSVarsForLoginSocialBar%2C.FreemiumBannerOdeditor%2C.LoginBarEnableLoggingInStateInSSR%2C.TextInputAutoFillFix%2C.UseLoginSocialBarCustomMenu%2C.UseNestedLoginSocialBarMenuItems%2C.UseNewLoginBarDropdownMenuAlignment%2C.UseNewLoginSocialBarElementStructure%2C.UseNewLoginSocialBarMemberInitialsAvatar%2C.WixFreeSiteBannerDesktop%2C.WixFreeSiteBannerMobile%2C.a11yContrast%2C.addIdAsClassName%2C.allowWebpAvifTransforms%2C.builderBoxSizingBorderBox%2C.buttonUdp%2C.calculateCollapsibleTextLineHeightByFont%2C.dom_store%2C.dontApplyDacOverridesOnBoBApps%2C.dynamicPageLinkTarget%2C.dynamicSlots%2C.fiveGridLineStudioSkins%2C.fixDocumentLinkInPremiumPreview%2C.fixFirefoxLinkBarIntrinsicSizing%2C.fixRemappedFullNameCompType%2C.imageEncodingAVIF%2C.interactionsUseReactionEffectId%2C.isClassNameToRootEnabled%2C.logVsmFeaturesModuleDiff%2C.motionTimeAnimationsCSS%2C.resolveManifestInTB%2C.responsiveContainerRoleGroup%2C.sectionA11yProps%2C.shouldUseResponsiveImages%2C.splitSlotSelectors%2C.stopResolvingInnerSelectors_VAG%2C.svgResolver_2%2C.updateRichTextSemanticClassNamesOnCorvid%2C.useClassnameInResponsiveAppWidget%2C.useFragmentHrefForTopBottomAnchor%2C.useImageAvifFormatInNativeProGallery%2C.useResponsiveImgClassicFixed%2C.useSvgLoaderFeature%2C.useSvgLoaderFeatureOnBuilderComps%2C.useWowImageInFastGallery%2C.vsmFeaturesModule%2C.vsm_interactions_v1&blocksBuilderManifestGeneratorVersion=1.129.0&contentType=application%2Fjson&deviceType=Desktop&dfCk=6&dfVersion=1.5627.0&disableStaticPagesUrlHierarchy=false&editorName=Unknown&experiments=dm_masterPageVariablesQueryFixer%2Cdm_migrateOldHoverBoxToNewFixer&externalBaseUrl=https%3A%2F%2Fwww.visionbuildaz.com&fileId=a6091b14.bundle.min&formFactor=desktop&hasTPAWorkerOnSite=false&hasUserDomainMedia=false&isBuilderComponentModel=false&isHttps=true&isInSeo=false&isMultilingualEnabled=false&isPremiumDomain=true&isTrackClicksAnalyticsEnabled=false&isUrlMigrated=true&isWixCodeOnPage=false&isWixCodeOnSite=false&language=en&languageResolutionMethod=QueryParam&locale=en-us&metaSiteId=1e66ef17-5555-4663-b0e9-d7d1ff444f3e&module=thunderbolt-features&originalLanguage=en&pageId=7fb596_83c0cbba492bc00c5cbaa518cf67598c_638.json&pilerExperiments=specs.piler.useEditorReactComponents&quickActionsMenuEnabled=false&registryLibrariesTopology=%5B%7B%22artifactId%22%3A%22editor-elements%22%2C%22namespace%22%3A%22wixui%22%2C%22url%22%3A%22https%3A%2F%2Fstatic.parastorage.com%2Fservices%2Feditor-elements%2F1.15523.0%22%7D%2C%7B%22artifactId%22%3A%22editor-elements%22%2C%22namespace%22%3A%22dsgnsys%22%2C%22url%22%3A%22https%3A%2F%2Fstatic.parastorage.com%2Fservices%2Feditor-elements%2F1.15523.0%22%7D%5D&remoteWidgetStructureBuilderVersion=1.251.0&siteId=56ca2c80-e5f6-46db-9147-ae1f05d50a13&siteRevision=638&staticHTMLComponentUrl=https%3A%2F%2Fwww-visionbuildaz-com.filesusr.com%2F&useSandboxInHTMLComp=false&viewMode=desktop",
+      "initiatorType": "fetch",
+      "transferSize": 0,
+      "decodedBodySize": 206287
+    },
+    {
+      "name": "https://www.visionbuildaz.com/_api/v1/access-tokens",
+      "initiatorType": "fetch",
+      "transferSize": 15040,
+      "decodedBodySize": 96925
+    },
+    {
+      "name": "https://frog.wix.com/",
+      "initiatorType": "beacon",
+      "transferSize": 0,
+      "decodedBodySize": 0
+    },
+    {
+      "name": "https://widgets.leadconnectorhq.com/chat-widget/chat-widget.esm.js?v=1790425277305",
+      "initiatorType": "script",
+      "transferSize": 0,
+      "decodedBodySize": 0
+    },
+    {
+      "name": "https://frog.wix.com/site-members?_msid=1e66ef17-5555-4663-b0e9-d7d1ff444f3e&vsi=fa9a7246-1853-41c9-afe2-8d32b1036286&_av=thunderbolt-1.17973.0&isb=false&_brandId=wix&_siteBranchId=undefined&_ms=1417&_isHeadless=undefined&_hostingPlatform=VIEWER&_lv=2.0.985%7CC&_visitorId=0f85b5a2-ee53-4ffa-b07f-c1ad85d9f0a9&_siteMemberId=undefined&bsi=b8a1c8b3-f9d9-4299-ae8d-76bf40ff359c%7C1&src=5&evid=698&biToken=1e66ef17-5555-4663-b0e9-d7d1ff444f3e&context=undefined&ts=1282&viewmode=undefined&visitor_id=0f85b5a2-ee53-4ffa-b07f-c1ad85d9f0a9&site_member_id=undefined&site_settings_lng=en&browser_lng=en&lng_mismatch=false&layout=undefined&_isca=1&_iscf=1&_ispd=0&_ise=0&_=17904252777890",
+      "initiatorType": "beacon",
+      "transferSize": 0,
+      "decodedBodySize": 0
+    },
+    {
+      "name": "https://static.parastorage.com/services/wix-thunderbolt/dist/reporter-api.71a5ef2b.chunk.min.js",
+      "initiatorType": "script",
+      "transferSize": 11787,
+      "decodedBodySize": 37168
+    },
+    {
+      "name": "https://frog.wix.com/bolt-performance?_msid=1e66ef17-5555-4663-b0e9-d7d1ff444f3e&vsi=fa9a7246-1853-41c9-afe2-8d32b1036286&_av=thunderbolt-1.17973.0&isb=false&_brandId=wix&_siteBranchId=undefined&_ms=1437&_isHeadless=undefined&_hostingPlatform=VIEWER&_lv=2.0.985%7CC&_visitorId=0f85b5a2-ee53-4ffa-b07f-c1ad85d9f0a9&_siteMemberId=undefined&bsi=b8a1c8b3-f9d9-4299-ae8d-76bf40ff359c%7C1&src=72&evid=19&isEligible=true&_isca=1&_iscf=1&_ispd=0&_ise=0&_=17904252778061",
+      "initiatorType": "beacon",
+      "transferSize": 0,
+      "decodedBodySize": 0
+    },
+    {
+      "name": "https://static.parastorage.com/services/wix-thunderbolt/dist/group_0.b58e75e0.chunk.min.js",
+      "initiatorType": "script",
+      "transferSize": 872,
+      "decodedBodySize": 1131
+    },
+    {
+      "name": "https://www.visionbuildaz.com/_api/tag-manager/api/v1/tags/sites/1e66ef17-5555-4663-b0e9-d7d1ff444f3e?wixSite=false&htmlsiteId=56ca2c80-e5f6-46db-9147-ae1f05d50a13&language=en",
+      "initiatorType": "xmlhttprequest",
+      "transferSize": 686,
+      "decodedBodySize": 768
+    },
+    {
+      "name": "https://siteassets.parastorage.com/pages/pages/thunderbolt?appDefinitionIdToSiteRevision=%7B%221522827f-c56c-a5c9-2ac9-00f9e6ae12d3%22%3A%221903%22%2C%2213d21c63-b5ec-5912-8397-c3a5ddb27a97%22%3A%22440%22%2C%2214271d6f-ba62-d045-549b-ab972ae1f70e%22%3A%2225%22%7D&beckyExperiments=.DatePickerPortal%2C.DisableDocumentScrollWhenLightBoxOpen%2C.EnableCustomCSSVarsForLoginSocialBar%2C.FreemiumBannerOdeditor%2C.LoginBarEnableLoggingInStateInSSR%2C.TextInputAutoFillFix%2C.UseLoginSocialBarCustomMenu%2C.UseNestedLoginSocialBarMenuItems%2C.UseNewLoginBarDropdownMenuAlignment%2C.UseNewLoginSocialBarElementStructure%2C.UseNewLoginSocialBarMemberInitialsAvatar%2C.WixFreeSiteBannerDesktop%2C.WixFreeSiteBannerMobile%2C.a11yContrast%2C.addIdAsClassName%2C.allowWebpAvifTransforms%2C.builderBoxSizingBorderBox%2C.buttonUdp%2C.calculateCollapsibleTextLineHeightByFont%2C.dom_store%2C.dontApplyDacOverridesOnBoBApps%2C.dynamicPageLinkTarget%2C.dynamicSlots%2C.fiveGridLineStudioSkins%2C.fixDocumentLinkInPremiumPreview%2C.fixFirefoxLinkBarIntrinsicSizing%2C.fixRemappedFullNameCompType%2C.imageEncodingAVIF%2C.interactionsUseReactionEffectId%2C.isClassNameToRootEnabled%2C.logVsmFeaturesModuleDiff%2C.motionTimeAnimationsCSS%2C.resolveManifestInTB%2C.responsiveContainerRoleGroup%2C.sectionA11yProps%2C.shouldUseResponsiveImages%2C.splitSlotSelectors%2C.stopResolvingInnerSelectors_VAG%2C.svgResolver_2%2C.updateRichTextSemanticClassNamesOnCorvid%2C.useClassnameInResponsiveAppWidget%2C.useFragmentHrefForTopBottomAnchor%2C.useImageAvifFormatInNativeProGallery%2C.useResponsiveImgClassicFixed%2C.useSvgLoaderFeature%2C.useSvgLoaderFeatureOnBuilderComps%2C.useWowImageInFastGallery%2C.vsmFeaturesModule%2C.vsm_interactions_v1&blocksBuilderManifestGeneratorVersion=1.129.0&contentType=application%2Fjson&deviceType=Desktop&dfCk=6&dfVersion=1.5627.0&disableStaticPagesUrlHierarchy=false&editorName=Unknown&experiments=dm_masterPageVariablesQueryFixer%2Cdm_migrateOldHoverBoxToNewFixer&externalBaseUrl=https%3A%2F%2Fwww.visionbuildaz.com&fileId=a6091b14.bundle.min&formFactor=desktop&hasTPAWorkerOnSite=false&hasUserDomainMedia=false&isBuilderComponentModel=false&isHttps=true&isInSeo=false&isMultilingualEnabled=false&isPremiumDomain=true&isTrackClicksAnalyticsEnabled=false&isUrlMigrated=true&isWixCodeOnPage=false&isWixCodeOnSite=false&language=en&languageResolutionMethod=QueryParam&locale=en-us&metaSiteId=1e66ef17-5555-4663-b0e9-d7d1ff444f3e&module=thunderbolt-features&originalLanguage=en&pageId=7fb596_0e2dec8afc5f88f3bc95b36e49d1580b_638.json&pilerExperiments=specs.piler.useEditorReactComponents&quickActionsMenuEnabled=false&registryLibrariesTopology=%5B%7B%22artifactId%22%3A%22editor-elements%22%2C%22namespace%22%3A%22wixui%22%2C%22url%22%3A%22https%3A%2F%2Fstatic.parastorage.com%2Fservices%2Feditor-elements%2F1.15523.0%22%7D%2C%7B%22artifactId%22%3A%22editor-elements%22%2C%22namespace%22%3A%22dsgnsys%22%2C%22url%22%3A%22https%3A%2F%2Fstatic.parastorage.com%2Fservices%2Feditor-elements%2F1.15523.0%22%7D%5D&remoteWidgetStructureBuilderVersion=1.251.0&siteId=56ca2c80-e5f6-46db-9147-ae1f05d50a13&siteRevision=638&staticHTMLComponentUrl=https%3A%2F%2Fwww-visionbuildaz-com.filesusr.com%2F&useSandboxInHTMLComp=false&viewMode=desktop",
+      "initiatorType": "fetch",
+      "transferSize": 0,
+      "decodedBodySize": 55797
+    },
+    {
+      "name": "https://static.parastorage.com/services/editor-elements/1.15523.0/rb_wixui.thunderbolt.manifest.min.json",
+      "initiatorType": "fetch",
+      "transferSize": 10783,
+      "decodedBodySize": 44435
+    },
+    {
+      "name": "https://static.parastorage.com/services/editor-elements/1.15523.0/rb_dsgnsys.thunderbolt.manifest.min.json",
+      "initiatorType": "fetch",
+      "transferSize": 1589,
+      "decodedBodySize": 4181
+    },
+    {
+      "name": "https://panorama.wixapps.net/api/v1/bulklog",
+      "initiatorType": "beacon",
+      "transferSize": 0,
+      "decodedBodySize": 0
+    },
+    {
+      "name": "https://static.parastorage.com/unpkg/requirejs-bolt@2.3.6/requirejs.min.js",
+      "initiatorType": "script",
+      "transferSize": 6734,
+      "decodedBodySize": 17493
+    },
+    {
+      "name": "https://static.parastorage.com/services/wix-thunderbolt/dist/accessibility.e4888b8e.chunk.min.js",
+      "initiatorType": "script",
+      "transferSize": 924,
+      "decodedBodySize": 1123
+    },
+    {
+      "name": "https://static.parastorage.com/services/wix-thunderbolt/dist/group_14.a7e0cdf0.chunk.min.js",
+      "initiatorType": "script",
+      "transferSize": 1710,
+      "decodedBodySize": 3463
+    },
+    {
+      "name": "https://static.parastorage.com/services/wix-thunderbolt/dist/animations.d94f0463.chunk.min.js",
+      "initiatorType": "script",
+      "transferSize": 5265,
+      "decodedBodySize": 15443
+    },
+    {
+      "name": "https://static.parastorage.com/services/wix-thunderbolt/dist/animationsWixCodeSdk.9f05a568.chunk.min.js",
+      "initiatorType": "script",
+      "transferSize": 776,
+      "decodedBodySize": 1007
+    },
+    {
+      "name": "https://static.parastorage.com/services/wix-thunderbolt/dist/group_24.72c38df6.chunk.min.js",
+      "initiatorType": "script",
+      "transferSize": 1835,
+      "decodedBodySize": 3379
+    },
+    {
+      "name": "https://static.parastorage.com/services/wix-thunderbolt/dist/pageAnchors.5ac241c2.chunk.min.js",
+      "initiatorType": "script",
+      "transferSize": 615,
+      "decodedBodySize": 462
+    },
+    {
+      "name": "https://static.parastorage.com/services/wix-thunderbolt/dist/imagePlaceholder.3c11dd4b.chunk.min.js",
+      "initiatorType": "script",
+      "transferSize": 818,
+      "decodedBodySize": 754
+    },
+    {
+      "name": "https://static.parastorage.com/services/wix-thunderbolt/dist/platformPubsub.d41c28b7.chunk.min.js",
+      "initiatorType": "script",
+      "transferSize": 1346,
+      "decodedBodySize": 2023
+    },
+    {
+      "name": "https://static.parastorage.com/services/wix-thunderbolt/dist/navigation.eba89c08.chunk.min.js",
+      "initiatorType": "script",
+      "transferSize": 812,
+      "decodedBodySize": 884
+    },
+    {
+      "name": "https://static.parastorage.com/services/wix-thunderbolt/dist/scrollToAnchor.bd63e157.chunk.min.js",
+      "initiatorType": "script",
+      "transferSize": 1907,
+      "decodedBodySize": 3040
+    },
+    {
+      "name": "https://static.parastorage.com/services/wix-thunderbolt/dist/windowScroll.94e57fc8.chunk.min.js",
+      "initiatorType": "script",
+      "transferSize": 644,
+      "decodedBodySize": 463
+    },
+    {
+      "name": "https://static.parastorage.com/services/wix-thunderbolt/dist/group_23.5877541f.chunk.min.js",
+      "initiatorType": "script",
+      "transferSize": 1951,
+      "decodedBodySize": 3879
+    },
+    {
+      "name": "https://static.parastorage.com/services/wix-thunderbolt/dist/group_27.c4c38b3c.chunk.min.js",
+      "initiatorType": "script",
+      "transferSize": 740,
+      "decodedBodySize": 741
+    },
+    {
+      "name": "https://static.parastorage.com/services/wix-thunderbolt/dist/group_28.517aa7aa.chunk.min.js",
+      "initiatorType": "script",
+      "transferSize": 765,
+      "decodedBodySize": 676
+    },
+    {
+      "name": "https://static.parastorage.com/services/wix-thunderbolt/dist/mobileFullScreen.26016b15.chunk.min.js",
+      "initiatorType": "script",
+      "transferSize": 900,
+      "decodedBodySize": 910
+    },
+    {
+      "name": "https://static.parastorage.com/services/wix-thunderbolt/dist/motion.b080ca8f.chunk.min.js",
+      "initiatorType": "script",
+      "transferSize": 29984,
+      "decodedBodySize": 139393
+    },
+    {
+      "name": "https://static.parastorage.com/services/wix-thunderbolt/dist/group_30.3f1bd6a0.chunk.min.js",
+      "initiatorType": "script",
+      "transferSize": 4693,
+      "decodedBodySize": 12267
+    },
+    {
+      "name": "https://static.parastorage.com/services/wix-thunderbolt/dist/triggersAndReactions.2c5caf8e.chunk.min.js",
+      "initiatorType": "script",
+      "transferSize": 990,
+      "decodedBodySize": 1271
+    },
+    {
+      "name": "https://static.parastorage.com/services/wix-thunderbolt/dist/environmentService.676d132e.chunk.min.js",
+      "initiatorType": "script",
+      "transferSize": 1721,
+      "decodedBodySize": 2939
+    },
+    {
+      "name": "https://widgets.leadconnectorhq.com/chat-widget/p-Do7bswAW.js",
+      "initiatorType": "script",
+      "transferSize": 0,
+      "decodedBodySize": 0
+    },
+    {
+      "name": "https://static.parastorage.com/services/wix-thunderbolt/dist/group_11.eeaeabf5.chunk.min.js",
+      "initiatorType": "script",
+      "transferSize": 859,
+      "decodedBodySize": 1078
+    },
+    {
+      "name": "https://static.parastorage.com/services/wix-thunderbolt/dist/group_32.71b56717.chunk.min.js",
+      "initiatorType": "script",
+      "transferSize": 2184,
+      "decodedBodySize": 4207
+    },
+    {
+      "name": "https://static.parastorage.com/services/wix-thunderbolt/dist/group_36.4b0f738f.chunk.min.js",
+      "initiatorType": "script",
+      "transferSize": 823,
+      "decodedBodySize": 792
+    },
+    {
+      "name": "https://static.parastorage.com/services/wix-thunderbolt/dist/onloadCompsBehaviors.b457547d.chunk.min.js",
+      "initiatorType": "script",
+      "transferSize": 775,
+      "decodedBodySize": 1007
+    },
+    {
+      "name": "https://static.parastorage.com/services/editor-elements-library/dist/thunderbolt/wix-image-kit.d06a1127.bundle.min.js",
+      "initiatorType": "script",
+      "transferSize": 7844,
+      "decodedBodySize": 26322
+    },
+    {
+      "name": "https://static.parastorage.com/services/editor-elements-library/dist/thunderbolt/htmlparser2-xml.4f17eecc.bundle.min.js",
+      "initiatorType": "script",
+      "transferSize": 15591,
+      "decodedBodySize": 50720
+    },
+    {
+      "name": "https://static.parastorage.com/services/editor-elements-library/dist/thunderbolt/rb_wixui.thunderbolt[SkipToContentButton].d886e6d7.bundle.min.js",
+      "initiatorType": "script",
+      "transferSize": 1365,
+      "decodedBodySize": 2151
+    },
+    {
+      "name": "https://static.parastorage.com/services/editor-elements-library/dist/thunderbolt/rb_wixui.thunderbolt_bootstrap-responsive.1bfc1371.bundle.min.js",
+      "initiatorType": "script",
+      "transferSize": 9226,
+      "decodedBodySize": 24564
+    },
+    {
+      "name": "https://static.parastorage.com/services/editor-elements-library/dist/thunderbolt/rb_wixui.thunderbolt[MeshGroup].012bc6b1.bundle.min.js",
+      "initiatorType": "script",
+      "transferSize": 1752,
+      "decodedBodySize": 3224
+    },
+    {
+      "name": "https://static.parastorage.com/services/editor-elements-library/dist/thunderbolt/rb_wixui.thunderbolt[Container_DefaultAreaSkin].3eaf4c42.bundle.min.js",
+      "initiatorType": "script",
+      "transferSize": 2489,
+      "decodedBodySize": 4953
+    },
+    {
+      "name": "https://static.parastorage.com/services/editor-elements-library/dist/thunderbolt/rb_wixui.thunderbolt[VerticalMenu_VerticalMenuSolidColorSkin].5ee10e26.bundle.min.js",
+      "initiatorType": "script",
+      "transferSize": 5146,
+      "decodedBodySize": 11937
+    },
+    {
+      "name": "https://static.parastorage.com/services/editor-elements-library/dist/thunderbolt/rb_wixui.thunderbolt[AppWidget_Classic].2a070355.bundle.min.js",
+      "initiatorType": "script",
+      "transferSize": 1831,
+      "decodedBodySize": 3386
+    },
+    {
+      "name": "https://static.parastorage.com/services/editor-elements-library/dist/thunderbolt/rb_wixui.thunderbolt[FormContainer_FormContainerSkin].fc2d99fa.bundle.min.js",
+      "initiatorType": "script",
+      "transferSize": 1960,
+      "decodedBodySize": 3827
+    },
+    {
+      "name": "https://static.parastorage.com/services/editor-elements-library/dist/thunderbolt/rb_wixui.thunderbolt[TextInput].93a0b2cf.bundle.min.js",
+      "initiatorType": "script",
+      "transferSize": 4022,
+      "decodedBodySize": 8477
+    },
+    {
+      "name": "https://static.parastorage.com/services/editor-elements-library/dist/thunderbolt/rb_wixui.thunderbolt[ComboBoxInput].0f934d88.bundle.min.js",
+      "initiatorType": "script",
+      "transferSize": 15713,
+      "decodedBodySize": 43258
+    },
+    {
+      "name": "https://static.parastorage.com/services/editor-elements-library/dist/thunderbolt/rb_wixui.thunderbolt[ComboBoxInputListModal].f805e83a.bundle.min.js",
+      "initiatorType": "script",
+      "transferSize": 2538,
+      "decodedBodySize": 4953
+    },
+    {
+      "name": "https://static.parastorage.com/services/editor-elements-library/dist/thunderbolt/rb_wixui.thunderbolt[TextAreaInput].7c257711.bundle.min.js",
+      "initiatorType": "script",
+      "transferSize": 3105,
+      "decodedBodySize": 6343
+    },
+    {
+      "name": "https://static.parastorage.com/services/editor-elements-library/dist/thunderbolt/rb_wixui.thunderbolt[Checkbox].6e5bb8bd.bundle.min.js",
+      "initiatorType": "script",
+      "transferSize": 3771,
+      "decodedBodySize": 8826
+    },
+    {
+      "name": "https://static.parastorage.com/services/editor-elements-library/dist/thunderbolt/rb_wixui.thunderbolt[Captcha].85aa52d3.bundle.min.js",
+      "initiatorType": "script",
+      "transferSize": 5558,
+      "decodedBodySize": 10670
+    },
+    {
+      "name": "https://widgets.leadconnectorhq.com/chat-widget/p-c1caca05.entry.js",
+      "initiatorType": "script",
+      "transferSize": 0,
+      "decodedBodySize": 0
+    },
+    {
+      "name": "https://static.parastorage.com/services/profile-card-tpa-ooi/1.2966.0/ProfileCardViewerWidgetNoCss.bundle.min.js",
+      "initiatorType": "script",
+      "transferSize": 57617,
+      "decodedBodySize": 242038
+    },
+    {
+      "name": "https://panorama.wixapps.net/api/v1/bulklog",
+      "initiatorType": "beacon",
+      "transferSize": 0,
+      "decodedBodySize": 0
+    },
+    {
+      "name": "https://frog.wix.com/bolt-performance",
+      "initiatorType": "beacon",
+      "transferSize": 0,
+      "decodedBodySize": 0
+    },
+    {
+      "name": "https://widgets.leadconnectorhq.com/chat-widget/p-DSHh5Nbu.js",
+      "initiatorType": "script",
+      "transferSize": 0,
+      "decodedBodySize": 0
+    },
+    {
+      "name": "https://widgets.leadconnectorhq.com/chat-widget/p-BQebNtXI.js",
+      "initiatorType": "script",
+      "transferSize": 0,
+      "decodedBodySize": 0
+    },
+    {
+      "name": "https://widgets.leadconnectorhq.com/chat-widget/p-B3uWI_WS.js",
+      "initiatorType": "script",
+      "transferSize": 0,
+      "decodedBodySize": 0
+    },
+    {
+      "name": "https://static.parastorage.com/services/editor-elements-library/dist/thunderbolt/rb_wixui.thunderbolt_bootstrap.da83ff7e.bundle.min.js",
+      "initiatorType": "script",
+      "transferSize": 14466,
+      "decodedBodySize": 43960
+    },
+    {
+      "name": "https://static.parastorage.com/services/editor-elements-library/dist/thunderbolt/rb_wixui.thunderbolt[StripColumnsContainer_Default].119e0578.bundle.min.js",
+      "initiatorType": "script",
+      "transferSize": 5687,
+      "decodedBodySize": 13003
+    },
+    {
+      "name": "https://static.parastorage.com/services/editor-elements-library/dist/thunderbolt/rb_wixui.thunderbolt_bootstrap-classic.08bbe812.bundle.min.js",
+      "initiatorType": "script",
+      "transferSize": 14735,
+      "decodedBodySize": 43396
+    },
+    {
+      "name": "https://static.parastorage.com/services/editor-elements-library/dist/thunderbolt/rb_wixui.thunderbolt[FooterContainer_DefaultWithFillLayers].aca4ada3.bundle.min.js",
+      "initiatorType": "script",
+      "transferSize": 6777,
+      "decodedBodySize": 16007
+    },
+    {
+      "name": "https://static.parastorage.com/services/editor-elements-library/dist/thunderbolt/rb_wixui.thunderbolt[ClassicSection].95b2f0f2.bundle.min.js",
+      "initiatorType": "script",
+      "transferSize": 6478,
+      "decodedBodySize": 16267
+    },
+    {
+      "name": "https://static.parastorage.com/services/editor-elements-library/dist/thunderbolt/rb_wixui.thunderbolt[Column_DesignedColumn].3fc62da9.bundle.min.js",
+      "initiatorType": "script",
+      "transferSize": 5857,
+      "decodedBodySize": 13490
+    },
+    {
+      "name": "https://static.parastorage.com/services/editor-elements-library/dist/thunderbolt/rb_wixui.thunderbolt[StylableButton_Default].773a433c.bundle.min.js",
+      "initiatorType": "script",
+      "transferSize": 5861,
+      "decodedBodySize": 16396
+    },
+    {
+      "name": "https://stcdn.leadconnectorhq.com/intl-tel-input/intlTelInput.min.js",
+      "initiatorType": "script",
+      "transferSize": 0,
+      "decodedBodySize": 0
+    },
+    {
+      "name": "https://stcdn.leadconnectorhq.com/libphonenumber/1.12.41/libphonenumber-js.min.js",
+      "initiatorType": "script",
+      "transferSize": 0,
+      "decodedBodySize": 0
+    },
+    {
+      "name": "https://services.leadconnectorhq.com/funnels/funnel/geo-location/",
+      "initiatorType": "fetch",
+      "transferSize": 383,
+      "decodedBodySize": 65
+    },
+    {
+      "name": "https://stcdn.leadconnectorhq.com/intl-tel-input/17.0.12/css/intlTelInput.min.css",
+      "initiatorType": "link",
+      "transferSize": 0,
+      "decodedBodySize": 0
+    },
+    {
+      "name": "https://widgets.leadconnectorhq.com/chat-widget/assets/i18n/en-us.json",
+      "initiatorType": "fetch",
+      "transferSize": 0,
+      "decodedBodySize": 0
+    },
+    {
+      "name": "https://services.leadconnectorhq.com/appengine/cors/js/user-session.js",
+      "initiatorType": "script",
+      "transferSize": 2959,
+      "decodedBodySize": 6969
+    },
+    {
+      "name": "https://widgets.leadconnectorhq.com/chat-widget/assets/defaultAvatar.png",
+      "initiatorType": "img",
+      "transferSize": 0,
+      "decodedBodySize": 0
+    },
+    {
+      "name": "https://browser.sentry-cdn.com/7.120.3/bundle.tracing.es5.min.js",
+      "initiatorType": "script",
+      "transferSize": 0,
+      "decodedBodySize": 0
+    },
+    {
+      "name": "https://panorama.wixapps.net/api/v1/bulklog",
+      "initiatorType": "beacon",
+      "transferSize": 0,
+      "decodedBodySize": 0
+    },
+    {
+      "name": "https://static.wixstatic.com/media/7fb596_0bb49fb5d83a476a9dcf3a9288158c27%7Emv2.jpg/v1/fill/w_32%2Ch_32%2Clg_1%2Cusm_0.66_1.00_0.01/7fb596_0bb49fb5d83a476a9dcf3a9288158c27%7Emv2.jpg",
+      "initiatorType": "other",
+      "transferSize": 1891,
+      "decodedBodySize": 1591
+    },
+    {
+      "name": "https://services.msgsndr.com/attribution_service/user_session_v3/create_session",
+      "initiatorType": "fetch",
+      "transferSize": 412,
+      "decodedBodySize": 105
+    },
+    {
+      "name": "https://panorama.wixapps.net/api/v1/bulklog",
+      "initiatorType": "beacon",
+      "transferSize": 0,
+      "decodedBodySize": 0
+    },
+    {
+      "name": "https://frog.wix.com/bolt-performance",
+      "initiatorType": "beacon",
+      "transferSize": 0,
+      "decodedBodySize": 0
+    },
+    {
+      "name": "https://panorama.wixapps.net/api/v1/bulklog",
+      "initiatorType": "beacon",
+      "transferSize": 0,
+      "decodedBodySize": 0
+    },
+    {
+      "name": "https://frog.wix.com/",
+      "initiatorType": "beacon",
+      "transferSize": 0,
+      "decodedBodySize": 0
+    },
+    {
+      "name": "https://frog.wix.com/bolt-performance",
+      "initiatorType": "beacon",
+      "transferSize": 0,
+      "decodedBodySize": 0
+    },
+    {
+      "name": "https://www.google.com/recaptcha/enterprise.js?hl=en&onload=grecaptcha_onload&render=explicit",
+      "initiatorType": "script",
+      "transferSize": 0,
+      "decodedBodySize": 0
+    },
+    {
+      "name": "https://www.gstatic.com/recaptcha/releases/kemdRjWFxNjgsGdhRslyEPwU/recaptcha__en.js",
+      "initiatorType": "script",
+      "transferSize": 354746,
+      "decodedBodySize": 848285
+    },
+    {
+      "name": "https://www.google.com/recaptcha/enterprise/anchor?ar=1&k=6Ld0J8IcAAAAANyrnxzrRlX1xrrdXsOmsepUYosy&co=aHR0cHM6Ly93d3cudmlzaW9uYnVpbGRhei5jb206NDQz&hl=en&v=kemdRjWFxNjgsGdhRslyEPwU&theme=light&size=normal&anchor-ms=20000&execute-ms=30000&cb=4wpubgkj1zmj",
+      "initiatorType": "iframe",
+      "transferSize": 0,
+      "decodedBodySize": 0
+    },
+    {
+      "name": "https://www.google.com/recaptcha/enterprise/bframe?hl=en&v=kemdRjWFxNjgsGdhRslyEPwU&k=6Ld0J8IcAAAAANyrnxzrRlX1xrrdXsOmsepUYosy&bft=0dAFcWeA7P2evPsPPpUloc2is6MGm4woIkTw6CxylJUGqr8L_qG0S3O7JATm1kBYDql16Xc0xhsUk5tcqrg0agHQtH7MUK3HFDFQ",
+      "initiatorType": "iframe",
+      "transferSize": 0,
+      "decodedBodySize": 0
+    }
+  ]
+}

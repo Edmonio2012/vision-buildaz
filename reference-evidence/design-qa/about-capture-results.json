@@ -1,0 +1,31 @@
+{
+  "capturedAt": "2026-09-26T12:12:09.389Z",
+  "results": [
+    {
+      "key": "desktop",
+      "width": 1440,
+      "height": 900,
+      "mobile": false,
+      "url": "http://127.0.0.1:4173/about",
+      "documentSize": {
+        "scrollWidth": 1440,
+        "scrollHeight": 3203
+      },
+      "top": "about-implementation-desktop-1440x900-viewport-top.png",
+      "full": "about-implementation-desktop-1440x900-full-page.png"
+    },
+    {
+      "key": "mobile",
+      "width": 390,
+      "height": 844,
+      "mobile": true,
+      "url": "http://127.0.0.1:4173/about",
+      "documentSize": {
+        "scrollWidth": 390,
+        "scrollHeight": 2760
+      },
+      "top": "about-implementation-mobile-390x844-viewport-top.png",
+      "full": "about-implementation-mobile-390x844-full-page.png"
+    }
+  ]
+}

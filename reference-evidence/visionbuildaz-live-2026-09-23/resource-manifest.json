@@ -1,0 +1,331 @@
+{
+  "capturedAt": "2026-09-23T14:25:06.423Z",
+  "targetUrl": "https://www.visionbuildaz.com/",
+  "screenshots": {
+    "desktopFullPage": "desktop-1440x900-full-page.png",
+    "desktopViewportTop": "desktop-1440x900-viewport-top.png",
+    "desktopHover": "desktop-nav-hover.png",
+    "mobileFullPage": "mobile-390x844-full-page.png",
+    "mobileViewportTop": "mobile-390x844-viewport-top.png",
+    "mobileMenuOpen": "mobile-menu-open.png"
+  },
+  "dimensions": {
+    "desktop": {
+      "width": 1440,
+      "height": 6768
+    },
+    "mobile": {
+      "width": 390,
+      "height": 7175
+    }
+  },
+  "interactions": {
+    "hover": {
+      "target": {
+        "x": 657.5,
+        "y": 261,
+        "text": "About",
+        "href": "https://www.visionbuildaz.com/about"
+      },
+      "state": {
+        "text": "About",
+        "color": "rgb(0, 0, 238)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "textDecoration": "none",
+        "borderColor": "rgb(0, 0, 238)"
+      }
+    },
+    "mobileMenu": {
+      "opened": true,
+      "target": {
+        "x": 284,
+        "y": 100,
+        "tag": "NAV",
+        "ariaLabel": "Site",
+        "text": ""
+      },
+      "urlAfterClick": "https://www.visionbuildaz.com/"
+    }
+  },
+  "downloadedImages": [
+    {
+      "url": "https://static.wixstatic.com/media/f93eb2_9aaaeb98a9414dfa9a5ba0610e5b8f1f~mv2.jpg/v1/fill/w_341,h_241,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/f93eb2_9aaaeb98a9414dfa9a5ba0610e5b8f1f~mv2.jpg",
+      "file": "assets/01-f93eb2_9aaaeb98a9414dfa9a5ba0610e5b8f1f-mv2-42bd63fc.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 15806
+    },
+    {
+      "url": "https://static.wixstatic.com/media/f93eb2_65c12556cd2f49faa0c10d4da7510143~mv2.jpg/v1/fill/w_734,h_68,al_c,lg_1,q_80,enc_avif,quality_auto/f93eb2_65c12556cd2f49faa0c10d4da7510143~mv2.jpg",
+      "file": "assets/02-f93eb2_65c12556cd2f49faa0c10d4da7510143-mv2-196f07b8.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 3022
+    },
+    {
+      "url": "https://static.wixstatic.com/media/813b164e6ecd49b0b09f5f9913d34577.jpg/v1/fill/w_1440,h_574,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/813b164e6ecd49b0b09f5f9913d34577.jpg",
+      "file": "assets/03-813b164e6ecd49b0b09f5f9913d34577-0b97ccd1.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 254277
+    },
+    {
+      "url": "https://static.wixstatic.com/media/f93eb2_65c12556cd2f49faa0c10d4da7510143~mv2.jpg/v1/fill/w_734,h_221,al_c,lg_1,q_80,enc_avif,quality_auto/f93eb2_65c12556cd2f49faa0c10d4da7510143~mv2.jpg",
+      "file": "assets/04-f93eb2_65c12556cd2f49faa0c10d4da7510143-mv2-5ac68389.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 7950
+    },
+    {
+      "url": "https://static.wixstatic.com/media/7fb596_978489cf5a2f46e0b29a91774fb25036~mv2.jpeg/v1/fill/w_285,h_445,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/7fb596_978489cf5a2f46e0b29a91774fb25036~mv2.jpeg",
+      "file": "assets/05-7fb596_978489cf5a2f46e0b29a91774fb25036-mv2-be867bbb.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 21152
+    },
+    {
+      "url": "https://static.wixstatic.com/media/f93eb2_65c12556cd2f49faa0c10d4da7510143~mv2.jpg/v1/fill/w_734,h_76,al_c,lg_1,q_80,enc_avif,quality_auto/f93eb2_65c12556cd2f49faa0c10d4da7510143~mv2.jpg",
+      "file": "assets/06-f93eb2_65c12556cd2f49faa0c10d4da7510143-mv2-bcc85f9f.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 3299
+    },
+    {
+      "url": "https://static.wixstatic.com/media/7fb596_7dd9869c06eb47d7a800434afea852a4~mv2.jpg/v1/fill/w_393,h_635,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/E-Book%20Cover%201600x2560px.jpg",
+      "file": "assets/07-E-Book-Cover-1600x2560px-b645405f.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 41874
+    },
+    {
+      "url": "https://static.wixstatic.com/media/f93eb2_65c12556cd2f49faa0c10d4da7510143~mv2.jpg/v1/fill/w_734,h_36,al_c,lg_1,q_80,enc_avif,quality_auto/f93eb2_65c12556cd2f49faa0c10d4da7510143~mv2.jpg",
+      "file": "assets/08-f93eb2_65c12556cd2f49faa0c10d4da7510143-mv2-872e5f4d.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 2047
+    },
+    {
+      "url": "https://static.wixstatic.com/media/7fb596_21c008e0f1ff46f48ea03be48a841205~mv2.jpg/v1/fill/w_393,h_635,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/E-Book%20Cover%201600x2560px.jpg",
+      "file": "assets/09-E-Book-Cover-1600x2560px-4f878134.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 43519
+    },
+    {
+      "url": "https://static.wixstatic.com/media/f93eb2_2e742f8a64d341d2b0beee19262223ed~mv2.jpg/v1/crop/x_104,y_0,w_266,h_266/fill/w_304,h_304,al_c,lg_1,q_80,enc_avif,quality_auto/099.jpg",
+      "file": "assets/10-099-9a6f5586.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 24150
+    },
+    {
+      "url": "https://static.wixstatic.com/media/11062b_7edd292d29b34c309100535a26dc5033~mv2.png/v1/fill/w_25,h_25,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/11062b_7edd292d29b34c309100535a26dc5033~mv2.png",
+      "file": "assets/11-11062b_7edd292d29b34c309100535a26dc5033-mv2-6f8c73b2.png",
+      "contentType": "image/png",
+      "bytes": 1216
+    },
+    {
+      "url": "https://static.wixstatic.com/media/11062b_603340b7bcb14e7785c7b65b233cd9f9~mv2.png/v1/fill/w_25,h_25,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/11062b_603340b7bcb14e7785c7b65b233cd9f9~mv2.png",
+      "file": "assets/12-11062b_603340b7bcb14e7785c7b65b233cd9f9-mv2-0cd7d033.png",
+      "contentType": "image/png",
+      "bytes": 1276
+    },
+    {
+      "url": "https://static.wixstatic.com/media/11062b_c67939a99eaf442d95d3f851857ceedf~mv2.png/v1/fill/w_25,h_25,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/11062b_c67939a99eaf442d95d3f851857ceedf~mv2.png",
+      "file": "assets/13-11062b_c67939a99eaf442d95d3f851857ceedf-mv2-e8297089.png",
+      "contentType": "image/png",
+      "bytes": 1189
+    },
+    {
+      "url": "https://static.wixstatic.com/media/11062b_f4e3e7f537ff4762a1914aa14e3e36b9~mv2.png/v1/fill/w_25,h_25,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/11062b_f4e3e7f537ff4762a1914aa14e3e36b9~mv2.png",
+      "file": "assets/14-11062b_f4e3e7f537ff4762a1914aa14e3e36b9-mv2-8a97aad0.png",
+      "contentType": "image/png",
+      "bytes": 1183
+    },
+    {
+      "url": "https://static.wixstatic.com/media/11062b_7dcffe5daf2944b7be0a46ac6d472634~mv2.png/v1/fill/w_25,h_25,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/11062b_7dcffe5daf2944b7be0a46ac6d472634~mv2.png",
+      "file": "assets/15-11062b_7dcffe5daf2944b7be0a46ac6d472634-mv2-58068f62.png",
+      "contentType": "image/png",
+      "bytes": 1204
+    },
+    {
+      "url": "https://static.wixstatic.com/media/f93eb2_9aaaeb98a9414dfa9a5ba0610e5b8f1f~mv2.jpg/v1/fill/w_186,h_131,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/f93eb2_9aaaeb98a9414dfa9a5ba0610e5b8f1f~mv2.jpg",
+      "file": "assets/16-f93eb2_9aaaeb98a9414dfa9a5ba0610e5b8f1f-mv2-c85381d1.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 7117
+    },
+    {
+      "url": "https://static.wixstatic.com/media/f93eb2_65c12556cd2f49faa0c10d4da7510143~mv2.jpg/v1/fill/w_320,h_28,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/f93eb2_65c12556cd2f49faa0c10d4da7510143~mv2.jpg",
+      "file": "assets/17-f93eb2_65c12556cd2f49faa0c10d4da7510143-mv2-8fef97e4.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 1399
+    },
+    {
+      "url": "https://static.wixstatic.com/media/813b164e6ecd49b0b09f5f9913d34577.jpg/v1/fill/w_320,h_420,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/813b164e6ecd49b0b09f5f9913d34577.jpg",
+      "file": "assets/18-813b164e6ecd49b0b09f5f9913d34577-db5de360.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 46405
+    },
+    {
+      "url": "https://static.wixstatic.com/media/f93eb2_65c12556cd2f49faa0c10d4da7510143~mv2.jpg/v1/fill/w_320,h_82,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/f93eb2_65c12556cd2f49faa0c10d4da7510143~mv2.jpg",
+      "file": "assets/19-f93eb2_65c12556cd2f49faa0c10d4da7510143-mv2-80a45d51.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 2613
+    },
+    {
+      "url": "https://static.wixstatic.com/media/7fb596_978489cf5a2f46e0b29a91774fb25036~mv2.jpeg/v1/fill/w_230,h_230,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/7fb596_978489cf5a2f46e0b29a91774fb25036~mv2.jpeg",
+      "file": "assets/20-7fb596_978489cf5a2f46e0b29a91774fb25036-mv2-dab29d47.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 11581
+    },
+    {
+      "url": "https://static.wixstatic.com/media/f93eb2_65c12556cd2f49faa0c10d4da7510143~mv2.jpg/v1/fill/w_320,h_119,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/f93eb2_65c12556cd2f49faa0c10d4da7510143~mv2.jpg",
+      "file": "assets/21-f93eb2_65c12556cd2f49faa0c10d4da7510143-mv2-91d5ebf3.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 3208
+    },
+    {
+      "url": "https://static.wixstatic.com/media/f93eb2_65c12556cd2f49faa0c10d4da7510143~mv2.jpg/v1/fill/w_320,h_206,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/f93eb2_65c12556cd2f49faa0c10d4da7510143~mv2.jpg",
+      "file": "assets/22-f93eb2_65c12556cd2f49faa0c10d4da7510143-mv2-52858581.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 4918
+    },
+    {
+      "url": "https://static.wixstatic.com/media/f93eb2_65c12556cd2f49faa0c10d4da7510143~mv2.jpg/v1/fill/w_325,h_29,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/f93eb2_65c12556cd2f49faa0c10d4da7510143~mv2.jpg",
+      "file": "assets/23-f93eb2_65c12556cd2f49faa0c10d4da7510143-mv2-71e62cc2.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 1429
+    },
+    {
+      "url": "https://static.wixstatic.com/media/7fb596_7dd9869c06eb47d7a800434afea852a4~mv2.jpg/v1/fill/w_270,h_438,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/E-Book%20Cover%201600x2560px.jpg",
+      "file": "assets/24-E-Book-Cover-1600x2560px-2f6d5275.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 25354
+    },
+    {
+      "url": "https://static.wixstatic.com/media/f93eb2_65c12556cd2f49faa0c10d4da7510143~mv2.jpg/v1/fill/w_320,h_21,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/f93eb2_65c12556cd2f49faa0c10d4da7510143~mv2.jpg",
+      "file": "assets/25-f93eb2_65c12556cd2f49faa0c10d4da7510143-mv2-5f3b1107.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 1219
+    },
+    {
+      "url": "https://static.wixstatic.com/media/7fb596_21c008e0f1ff46f48ea03be48a841205~mv2.jpg/v1/fill/w_270,h_438,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/E-Book%20Cover%201600x2560px.jpg",
+      "file": "assets/26-E-Book-Cover-1600x2560px-beb2ecee.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 26891
+    },
+    {
+      "url": "https://static.wixstatic.com/media/f93eb2_65c12556cd2f49faa0c10d4da7510143~mv2.jpg/v1/fill/w_320,h_29,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/f93eb2_65c12556cd2f49faa0c10d4da7510143~mv2.jpg",
+      "file": "assets/27-f93eb2_65c12556cd2f49faa0c10d4da7510143-mv2-bc0ad2e8.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 1403
+    },
+    {
+      "url": "https://static.wixstatic.com/media/f93eb2_2e742f8a64d341d2b0beee19262223ed~mv2.jpg/v1/crop/x_104,y_0,w_266,h_266/fill/w_210,h_210,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/099.jpg",
+      "file": "assets/28-099-5d4e6e1f.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 15600
+    }
+  ],
+  "downloadedStylesheets": [],
+  "downloadedFonts": [
+    {
+      "url": "https://static.parastorage.com/fonts/v2/c24fcada-6239-48bc-8b88-9288338191c9/v1/proxima-n-w01-reg.woff2",
+      "file": "assets/01-proxima-n-w01-reg-4a47741f.woff2",
+      "contentType": "font/woff2",
+      "bytes": 23088
+    },
+    {
+      "url": "https://static.parastorage.com/tag-bundler/api/v1/fonts-cache/googlefont/woff2/s/trirong/v6/7r3DqXNgp8wxdOdOlzANzalB58P9ito.woff2",
+      "file": "assets/02-7r3DqXNgp8wxdOdOlzANzalB58P9ito-899dfb4c.woff2",
+      "contentType": "font/woff2",
+      "bytes": 12280
+    },
+    {
+      "url": "https://static.parastorage.com/fonts/v2/dc8f9c70-edcd-4e03-b2e5-5fc23398a067/v1/avenida-w01.woff2",
+      "file": "assets/03-avenida-w01-7d986132.woff2",
+      "contentType": "font/woff2",
+      "bytes": 15164
+    },
+    {
+      "url": "https://static.parastorage.com/tag-bundler/api/v1/fonts-cache/googlefont/woff2/s/roboto/v18/97uahxiqZRoncBaCEI3aW1tXRa8TVwTICgirnJhmVJw.woff2",
+      "file": "assets/04-97uahxiqZRoncBaCEI3aW1tXRa8TVwTICgirnJhmVJw-fbdfffda.woff2",
+      "contentType": "font/woff2",
+      "bytes": 22116
+    },
+    {
+      "url": "https://static.parastorage.com/tag-bundler/api/v1/fonts-cache/googlefont/woff2/s/roboto/v18/e7MeVAyvogMqFwwl61PKhPesZW2xOQ-xsNqO47m55DA.woff2",
+      "file": "assets/05-e7MeVAyvogMqFwwl61PKhPesZW2xOQ-xsNqO47m55DA-68ce9f06.woff2",
+      "contentType": "font/woff2",
+      "bytes": 21788
+    },
+    {
+      "url": "https://static.parastorage.com/tag-bundler/api/v1/fonts-cache/googlefont/woff2/s/raleway/v26/1Ptug8zYS_SKggPNyC0IT4ttDfA.woff2",
+      "file": "assets/06-1Ptug8zYS_SKggPNyC0IT4ttDfA-a637e6d8.woff2",
+      "contentType": "font/woff2",
+      "bytes": 42336
+    },
+    {
+      "url": "https://static.parastorage.com/fonts/v2/af36905f-3c92-4ef9-b0c1-f91432f16ac1/v1/avenir-lt-w01_35-light1475496.woff2",
+      "file": "assets/07-avenir-lt-w01_35-light1475496-10cc9c0f.woff2",
+      "contentType": "font/woff2",
+      "bytes": 17216
+    },
+    {
+      "url": "https://static.parastorage.com/fonts/v2/74290729-59ae-4129-87d0-2eec3974dce1/v1/avenir-lt-w01_85-heavy1475544.woff2",
+      "file": "assets/08-avenir-lt-w01_85-heavy1475544-b05d4dbd.woff2",
+      "contentType": "font/woff2",
+      "bytes": 17176
+    },
+    {
+      "url": "https://static.parastorage.com/tag-bundler/api/v1/fonts-cache/googlefont/woff2/s/trirong/v6/7r3GqXNgp8wxdOdOn4so2IRj6uk.woff2",
+      "file": "assets/09-7r3GqXNgp8wxdOdOn4so2IRj6uk-3e231c15.woff2",
+      "contentType": "font/woff2",
+      "bytes": 12256
+    },
+    {
+      "url": "https://siteassets.parastorage.com/pages/pages/thunderbolt?appDefinitionIdToSiteRevision=%7B%221522827f-c56c-a5c9-2ac9-00f9e6ae12d3%22%3A%221903%22%2C%2213d21c63-b5ec-5912-8397-c3a5ddb27a97%22%3A%22440%22%2C%2214271d6f-ba62-d045-549b-ab972ae1f70e%22%3A%2225%22%7D&beckyExperiments=.DatePickerPortal%2C.DisableDocumentScrollWhenLightBoxOpen%2C.EnableCustomCSSVarsForLoginSocialBar%2C.FreemiumBannerOdeditor%2C.LoginBarEnableLoggingInStateInSSR%2C.TextInputAutoFillFix%2C.UseLoginSocialBarCustomMenu%2C.UseNestedLoginSocialBarMenuItems%2C.UseNewLoginBarDropdownMenuAlignment%2C.UseNewLoginSocialBarElementStructure%2C.UseNewLoginSocialBarMemberInitialsAvatar%2C.WixFreeSiteBannerDesktop%2C.WixFreeSiteBannerMobile%2C.a11yContrast%2C.addIdAsClassName%2C.allowWebpAvifTransforms%2C.builderBoxSizingBorderBox%2C.buttonUdp%2C.calculateCollapsibleTextLineHeightByFont%2C.dom_store%2C.dontApplyDacOverridesOnBoBApps%2C.dynamicPageLinkTarget%2C.dynamicSlots%2C.fiveGridLineStudioSkins%2C.fixDocumentLinkInPremiumPreview%2C.fixFirefoxLinkBarIntrinsicSizing%2C.fixRemappedFullNameCompType%2C.imageEncodingAVIF%2C.interactionsUseReactionEffectId%2C.isClassNameToRootEnabled%2C.logVsmFeaturesModuleDiff%2C.motionTimeAnimationsCSS%2C.resolveManifestInTB%2C.responsiveContainerRoleGroup%2C.sectionA11yProps%2C.shouldUseResponsiveImages%2C.splitSlotSelectors%2C.stopResolvingInnerSelectors_VAG%2C.svgResolver_2%2C.updateRichTextSemanticClassNamesOnCorvid%2C.useClassnameInResponsiveAppWidget%2C.useFragmentHrefForTopBottomAnchor%2C.useImageAvifFormatInNativeProGallery%2C.useResponsiveImgClassicFixed%2C.useSvgLoaderFeature%2C.useSvgLoaderFeatureOnBuilderComps%2C.useWowImageInFastGallery%2C.vsmFeaturesModule%2C.vsm_interactions_v1&blocksBuilderManifestGeneratorVersion=1.129.0&contentType=application%2Fjson&deviceType=Other&dfCk=6&dfVersion=1.5593.0&disableStaticPagesUrlHierarchy=false&editorName=Unknown&experiments=dm_masterPageVariablesQueryFixer%2Cdm_migrateOldHoverBoxToNewFixer&externalBaseUrl=https%3A%2F%2Fwww.visionbuildaz.com&fileId=973ee3de.bundle.min&formFactor=desktop&hasTPAWorkerOnSite=false&hasUserDomainMedia=false&isBuilderComponentModel=false&isHttps=true&isInSeo=false&isMultilingualEnabled=false&isPremiumDomain=true&isTrackClicksAnalyticsEnabled=false&isUrlMigrated=true&isWixCodeOnPage=false&isWixCodeOnSite=false&language=en&languageResolutionMethod=QueryParam&metaSiteId=1e66ef17-5555-4663-b0e9-d7d1ff444f3e&module=thunderbolt-features&originalLanguage=en&pageId=7fb596_83c0cbba492bc00c5cbaa518cf67598c_638.json&pilerExperiments=specs.piler.useEditorReactComponents&quickActionsMenuEnabled=false&registryLibrariesTopology=%5B%7B%22artifactId%22%3A%22editor-elements%22%2C%22namespace%22%3A%22wixui%22%2C%22url%22%3A%22https%3A%2F%2Fstatic.parastorage.com%2Fservices%2Feditor-elements%2F1.15516.0%22%7D%2C%7B%22artifactId%22%3A%22editor-elements%22%2C%22namespace%22%3A%22dsgnsys%22%2C%22url%22%3A%22https%3A%2F%2Fstatic.parastorage.com%2Fservices%2Feditor-elements%2F1.15516.0%22%7D%5D&remoteWidgetStructureBuilderVersion=1.251.0&siteId=56ca2c80-e5f6-46db-9147-ae1f05d50a13&siteRevision=638&staticHTMLComponentUrl=https%3A%2F%2Fwww-visionbuildaz-com.filesusr.com%2F&useSandboxInHTMLComp=false&viewMode=desktop",
+      "file": "assets/10-thunderbolt-1aab2829",
+      "contentType": "application/json",
+      "bytes": 206290
+    },
+    {
+      "url": "https://siteassets.parastorage.com/pages/pages/thunderbolt?appDefinitionIdToSiteRevision=%7B%221522827f-c56c-a5c9-2ac9-00f9e6ae12d3%22%3A%221903%22%2C%2213d21c63-b5ec-5912-8397-c3a5ddb27a97%22%3A%22440%22%2C%2214271d6f-ba62-d045-549b-ab972ae1f70e%22%3A%2225%22%7D&beckyExperiments=.DatePickerPortal%2C.DisableDocumentScrollWhenLightBoxOpen%2C.EnableCustomCSSVarsForLoginSocialBar%2C.FreemiumBannerOdeditor%2C.LoginBarEnableLoggingInStateInSSR%2C.TextInputAutoFillFix%2C.UseLoginSocialBarCustomMenu%2C.UseNestedLoginSocialBarMenuItems%2C.UseNewLoginBarDropdownMenuAlignment%2C.UseNewLoginSocialBarElementStructure%2C.UseNewLoginSocialBarMemberInitialsAvatar%2C.WixFreeSiteBannerDesktop%2C.WixFreeSiteBannerMobile%2C.a11yContrast%2C.addIdAsClassName%2C.allowWebpAvifTransforms%2C.builderBoxSizingBorderBox%2C.buttonUdp%2C.calculateCollapsibleTextLineHeightByFont%2C.dom_store%2C.dontApplyDacOverridesOnBoBApps%2C.dynamicPageLinkTarget%2C.dynamicSlots%2C.fiveGridLineStudioSkins%2C.fixDocumentLinkInPremiumPreview%2C.fixFirefoxLinkBarIntrinsicSizing%2C.fixRemappedFullNameCompType%2C.imageEncodingAVIF%2C.interactionsUseReactionEffectId%2C.isClassNameToRootEnabled%2C.logVsmFeaturesModuleDiff%2C.motionTimeAnimationsCSS%2C.resolveManifestInTB%2C.responsiveContainerRoleGroup%2C.sectionA11yProps%2C.shouldUseResponsiveImages%2C.splitSlotSelectors%2C.stopResolvingInnerSelectors_VAG%2C.svgResolver_2%2C.updateRichTextSemanticClassNamesOnCorvid%2C.useClassnameInResponsiveAppWidget%2C.useFragmentHrefForTopBottomAnchor%2C.useImageAvifFormatInNativeProGallery%2C.useResponsiveImgClassicFixed%2C.useSvgLoaderFeature%2C.useSvgLoaderFeatureOnBuilderComps%2C.useWowImageInFastGallery%2C.vsmFeaturesModule%2C.vsm_interactions_v1&blocksBuilderManifestGeneratorVersion=1.129.0&contentType=application%2Fjson&deviceType=Other&dfCk=6&dfVersion=1.5593.0&disableStaticPagesUrlHierarchy=false&editorName=Unknown&experiments=dm_masterPageVariablesQueryFixer%2Cdm_migrateOldHoverBoxToNewFixer&externalBaseUrl=https%3A%2F%2Fwww.visionbuildaz.com&fileId=973ee3de.bundle.min&formFactor=desktop&hasTPAWorkerOnSite=false&hasUserDomainMedia=false&isBuilderComponentModel=false&isHttps=true&isInSeo=false&isMultilingualEnabled=false&isPremiumDomain=true&isTrackClicksAnalyticsEnabled=false&isUrlMigrated=true&isWixCodeOnPage=false&isWixCodeOnSite=false&language=en&languageResolutionMethod=QueryParam&metaSiteId=1e66ef17-5555-4663-b0e9-d7d1ff444f3e&module=thunderbolt-features&originalLanguage=en&pageId=7fb596_45383c83b7353d046ce283bfe9107015_638.json&pilerExperiments=specs.piler.useEditorReactComponents&quickActionsMenuEnabled=false&registryLibrariesTopology=%5B%7B%22artifactId%22%3A%22editor-elements%22%2C%22namespace%22%3A%22wixui%22%2C%22url%22%3A%22https%3A%2F%2Fstatic.parastorage.com%2Fservices%2Feditor-elements%2F1.15516.0%22%7D%2C%7B%22artifactId%22%3A%22editor-elements%22%2C%22namespace%22%3A%22dsgnsys%22%2C%22url%22%3A%22https%3A%2F%2Fstatic.parastorage.com%2Fservices%2Feditor-elements%2F1.15516.0%22%7D%5D&remoteWidgetStructureBuilderVersion=1.251.0&siteId=56ca2c80-e5f6-46db-9147-ae1f05d50a13&siteRevision=638&staticHTMLComponentUrl=https%3A%2F%2Fwww-visionbuildaz-com.filesusr.com%2F&useSandboxInHTMLComp=false&viewMode=desktop",
+      "file": "assets/11-thunderbolt-e3ea0011",
+      "contentType": "application/json",
+      "bytes": 114806
+    },
+    {
+      "url": "https://siteassets.parastorage.com/pages/pages/thunderbolt?appDefinitionIdToSiteRevision=%7B%221522827f-c56c-a5c9-2ac9-00f9e6ae12d3%22%3A%221903%22%2C%2213d21c63-b5ec-5912-8397-c3a5ddb27a97%22%3A%22440%22%2C%2214271d6f-ba62-d045-549b-ab972ae1f70e%22%3A%2225%22%7D&beckyExperiments=.DatePickerPortal%2C.EnableCustomCSSVarsForLoginSocialBar%2C.FreemiumBannerOdeditor%2C.LoginBarEnableLoggingInStateInSSR%2C.TextInputAutoFillFix%2C.UseLoginSocialBarCustomMenu%2C.UseNestedLoginSocialBarMenuItems%2C.UseNewLoginBarDropdownMenuAlignment%2C.UseNewLoginSocialBarElementStructure%2C.UseNewLoginSocialBarMemberInitialsAvatar%2C.WixFreeSiteBannerDesktop%2C.WixFreeSiteBannerMobile%2C.addIdAsClassName%2C.buttonUdp%2C.calculateCollapsibleTextLineHeightByFont%2C.dynamicPageLinkTarget%2C.dynamicSlots%2C.fiveGridLineStudioSkins%2C.fixFirefoxLinkBarIntrinsicSizing%2C.isClassNameToRootEnabled%2C.logVsmPlatformDiff%2C.migrateSdkDataMappers%2C.resolveManifestInTB%2C.splitSlotSelectors%2C.stopResolvingInnerSelectors_VAG%2C.svgResolver_2%2C.updateRichTextSemanticClassNamesOnCorvid%2C.useClassnameInResponsiveAppWidget%2C.useImageAvifFormatInNativeProGallery%2C.useWowImageInFastGallery%2C.vsmPlatform&blocksBuilderManifestGeneratorVersion=1.129.0&contentType=application%2Fjson&dfCk=6&dfVersion=1.5593.0&editorName=Unknown&experiments=dm_masterPageVariablesQueryFixer%2Cdm_migrateOldHoverBoxToNewFixer&externalBaseUrl=https%3A%2F%2Fwww.visionbuildaz.com&fileId=13cc0853.bundle.min&formFactor=desktop&hasTPAWorkerOnSite=false&hasUserDomainMedia=false&isBuilderComponentModel=false&isHttps=true&isInSeo=false&isPremiumDomain=true&isUrlMigrated=true&isWixCodeOnPage=false&isWixCodeOnSite=false&language=en&metaSiteId=1e66ef17-5555-4663-b0e9-d7d1ff444f3e&module=thunderbolt-platform&originalLanguage=en&pageId=7fb596_83c0cbba492bc00c5cbaa518cf67598c_638.json&pilerExperiments=specs.piler.useEditorReactComponents&quickActionsMenuEnabled=false&registryLibrariesTopology=%5B%7B%22artifactId%22%3A%22editor-elements%22%2C%22namespace%22%3A%22wixui%22%2C%22url%22%3A%22https%3A%2F%2Fstatic.parastorage.com%2Fservices%2Feditor-elements%2F1.15516.0%22%7D%2C%7B%22artifactId%22%3A%22editor-elements%22%2C%22namespace%22%3A%22dsgnsys%22%2C%22url%22%3A%22https%3A%2F%2Fstatic.parastorage.com%2Fservices%2Feditor-elements%2F1.15516.0%22%7D%5D&remoteWidgetStructureBuilderVersion=1.251.0&siteId=56ca2c80-e5f6-46db-9147-ae1f05d50a13&siteRevision=638&staticHTMLComponentUrl=https%3A%2F%2Fwww-visionbuildaz-com.filesusr.com%2F&viewMode=desktop",
+      "file": "assets/12-thunderbolt-9a25e841",
+      "contentType": "application/json",
+      "bytes": 15851
+    },
+    {
+      "url": "https://siteassets.parastorage.com/pages/pages/thunderbolt?appDefinitionIdToSiteRevision=%7B%221522827f-c56c-a5c9-2ac9-00f9e6ae12d3%22%3A%221903%22%2C%2213d21c63-b5ec-5912-8397-c3a5ddb27a97%22%3A%22440%22%2C%2214271d6f-ba62-d045-549b-ab972ae1f70e%22%3A%2225%22%7D&beckyExperiments=.DatePickerPortal%2C.EnableCustomCSSVarsForLoginSocialBar%2C.FreemiumBannerOdeditor%2C.LoginBarEnableLoggingInStateInSSR%2C.TextInputAutoFillFix%2C.UseLoginSocialBarCustomMenu%2C.UseNestedLoginSocialBarMenuItems%2C.UseNewLoginBarDropdownMenuAlignment%2C.UseNewLoginSocialBarElementStructure%2C.UseNewLoginSocialBarMemberInitialsAvatar%2C.WixFreeSiteBannerDesktop%2C.WixFreeSiteBannerMobile%2C.addIdAsClassName%2C.buttonUdp%2C.calculateCollapsibleTextLineHeightByFont%2C.dynamicPageLinkTarget%2C.dynamicSlots%2C.fiveGridLineStudioSkins%2C.fixFirefoxLinkBarIntrinsicSizing%2C.isClassNameToRootEnabled%2C.logVsmPlatformDiff%2C.migrateSdkDataMappers%2C.resolveManifestInTB%2C.splitSlotSelectors%2C.stopResolvingInnerSelectors_VAG%2C.svgResolver_2%2C.updateRichTextSemanticClassNamesOnCorvid%2C.useClassnameInResponsiveAppWidget%2C.useImageAvifFormatInNativeProGallery%2C.useWowImageInFastGallery%2C.vsmPlatform&blocksBuilderManifestGeneratorVersion=1.129.0&contentType=application%2Fjson&dfCk=6&dfVersion=1.5593.0&editorName=Unknown&experiments=dm_masterPageVariablesQueryFixer%2Cdm_migrateOldHoverBoxToNewFixer&externalBaseUrl=https%3A%2F%2Fwww.visionbuildaz.com&fileId=13cc0853.bundle.min&formFactor=desktop&hasTPAWorkerOnSite=false&hasUserDomainMedia=false&isBuilderComponentModel=false&isHttps=true&isInSeo=false&isPremiumDomain=true&isUrlMigrated=true&isWixCodeOnPage=false&isWixCodeOnSite=false&language=en&metaSiteId=1e66ef17-5555-4663-b0e9-d7d1ff444f3e&module=thunderbolt-platform&originalLanguage=en&pageId=7fb596_45383c83b7353d046ce283bfe9107015_638.json&pilerExperiments=specs.piler.useEditorReactComponents&quickActionsMenuEnabled=false&registryLibrariesTopology=%5B%7B%22artifactId%22%3A%22editor-elements%22%2C%22namespace%22%3A%22wixui%22%2C%22url%22%3A%22https%3A%2F%2Fstatic.parastorage.com%2Fservices%2Feditor-elements%2F1.15516.0%22%7D%2C%7B%22artifactId%22%3A%22editor-elements%22%2C%22namespace%22%3A%22dsgnsys%22%2C%22url%22%3A%22https%3A%2F%2Fstatic.parastorage.com%2Fservices%2Feditor-elements%2F1.15516.0%22%7D%5D&remoteWidgetStructureBuilderVersion=1.251.0&siteId=56ca2c80-e5f6-46db-9147-ae1f05d50a13&siteRevision=638&staticHTMLComponentUrl=https%3A%2F%2Fwww-visionbuildaz-com.filesusr.com%2F&viewMode=desktop",
+      "file": "assets/13-thunderbolt-d1434666",
+      "contentType": "application/json",
+      "bytes": 29948
+    },
+    {
+      "url": "https://static.parastorage.com/tag-bundler/api/v1/fonts-cache/googlefont/woff2/s/roboto/v32/KFOmCnqEu92Fr1Mu4mxKKTU1Kg.woff2",
+      "file": "assets/14-KFOmCnqEu92Fr1Mu4mxKKTU1Kg-6f45ac9a.woff2",
+      "contentType": "font/woff2",
+      "bytes": 13388
+    },
+    {
+      "url": "https://siteassets.parastorage.com/pages/pages/thunderbolt?appDefinitionIdToSiteRevision=%7B%221522827f-c56c-a5c9-2ac9-00f9e6ae12d3%22%3A%221903%22%2C%2213d21c63-b5ec-5912-8397-c3a5ddb27a97%22%3A%22440%22%2C%2214271d6f-ba62-d045-549b-ab972ae1f70e%22%3A%2225%22%7D&beckyExperiments=.DatePickerPortal%2C.DisableDocumentScrollWhenLightBoxOpen%2C.EnableCustomCSSVarsForLoginSocialBar%2C.FreemiumBannerOdeditor%2C.LoginBarEnableLoggingInStateInSSR%2C.TextInputAutoFillFix%2C.UseLoginSocialBarCustomMenu%2C.UseNestedLoginSocialBarMenuItems%2C.UseNewLoginBarDropdownMenuAlignment%2C.UseNewLoginSocialBarElementStructure%2C.UseNewLoginSocialBarMemberInitialsAvatar%2C.WixFreeSiteBannerDesktop%2C.WixFreeSiteBannerMobile%2C.a11yContrast%2C.addIdAsClassName%2C.allowWebpAvifTransforms%2C.builderBoxSizingBorderBox%2C.buttonUdp%2C.calculateCollapsibleTextLineHeightByFont%2C.dom_store%2C.dontApplyDacOverridesOnBoBApps%2C.dynamicPageLinkTarget%2C.dynamicSlots%2C.fiveGridLineStudioSkins%2C.fixDocumentLinkInPremiumPreview%2C.fixFirefoxLinkBarIntrinsicSizing%2C.fixRemappedFullNameCompType%2C.imageEncodingAVIF%2C.interactionsUseReactionEffectId%2C.isClassNameToRootEnabled%2C.logVsmFeaturesModuleDiff%2C.motionTimeAnimationsCSS%2C.resolveManifestInTB%2C.responsiveContainerRoleGroup%2C.sectionA11yProps%2C.shouldUseResponsiveImages%2C.splitSlotSelectors%2C.stopResolvingInnerSelectors_VAG%2C.svgResolver_2%2C.updateRichTextSemanticClassNamesOnCorvid%2C.useClassnameInResponsiveAppWidget%2C.useFragmentHrefForTopBottomAnchor%2C.useImageAvifFormatInNativeProGallery%2C.useResponsiveImgClassicFixed%2C.useSvgLoaderFeature%2C.useSvgLoaderFeatureOnBuilderComps%2C.useWowImageInFastGallery%2C.vsmFeaturesModule%2C.vsm_interactions_v1&blocksBuilderManifestGeneratorVersion=1.129.0&contentType=application%2Fjson&deviceType=Smartphone&dfCk=6&dfVersion=1.5593.0&disableStaticPagesUrlHierarchy=false&editorName=Unknown&experiments=dm_masterPageVariablesQueryFixer%2Cdm_migrateOldHoverBoxToNewFixer&externalBaseUrl=https%3A%2F%2Fwww.visionbuildaz.com&fileId=030f66ad.bundle.min&formFactor=mobile&hasTPAWorkerOnSite=false&hasUserDomainMedia=false&isBuilderComponentModel=false&isHttps=true&isInSeo=false&isMultilingualEnabled=false&isPremiumDomain=true&isTrackClicksAnalyticsEnabled=false&isUrlMigrated=true&isWixCodeOnPage=false&isWixCodeOnSite=false&language=en&languageResolutionMethod=QueryParam&locale=en-us&metaSiteId=1e66ef17-5555-4663-b0e9-d7d1ff444f3e&module=thunderbolt-features&originalLanguage=en&pageId=7fb596_83c0cbba492bc00c5cbaa518cf67598c_638.json&pilerExperiments=specs.piler.useEditorReactComponents&quickActionsMenuEnabled=false&registryLibrariesTopology=%5B%7B%22artifactId%22%3A%22editor-elements%22%2C%22namespace%22%3A%22wixui%22%2C%22url%22%3A%22https%3A%2F%2Fstatic.parastorage.com%2Fservices%2Feditor-elements%2F1.15516.0%22%7D%2C%7B%22artifactId%22%3A%22editor-elements%22%2C%22namespace%22%3A%22dsgnsys%22%2C%22url%22%3A%22https%3A%2F%2Fstatic.parastorage.com%2Fservices%2Feditor-elements%2F1.15516.0%22%7D%5D&remoteWidgetStructureBuilderVersion=1.251.0&siteId=56ca2c80-e5f6-46db-9147-ae1f05d50a13&siteRevision=638&staticHTMLComponentUrl=https%3A%2F%2Fwww-visionbuildaz-com.filesusr.com%2F&useSandboxInHTMLComp=false&viewMode=mobile",
+      "file": "assets/15-thunderbolt-517d336c",
+      "contentType": "application/json",
+      "bytes": 206259
+    },
+    {
+      "url": "https://siteassets.parastorage.com/pages/pages/thunderbolt?appDefinitionIdToSiteRevision=%7B%221522827f-c56c-a5c9-2ac9-00f9e6ae12d3%22%3A%221903%22%2C%2213d21c63-b5ec-5912-8397-c3a5ddb27a97%22%3A%22440%22%2C%2214271d6f-ba62-d045-549b-ab972ae1f70e%22%3A%2225%22%7D&beckyExperiments=.DatePickerPortal%2C.DisableDocumentScrollWhenLightBoxOpen%2C.EnableCustomCSSVarsForLoginSocialBar%2C.FreemiumBannerOdeditor%2C.LoginBarEnableLoggingInStateInSSR%2C.TextInputAutoFillFix%2C.UseLoginSocialBarCustomMenu%2C.UseNestedLoginSocialBarMenuItems%2C.UseNewLoginBarDropdownMenuAlignment%2C.UseNewLoginSocialBarElementStructure%2C.UseNewLoginSocialBarMemberInitialsAvatar%2C.WixFreeSiteBannerDesktop%2C.WixFreeSiteBannerMobile%2C.a11yContrast%2C.addIdAsClassName%2C.allowWebpAvifTransforms%2C.builderBoxSizingBorderBox%2C.buttonUdp%2C.calculateCollapsibleTextLineHeightByFont%2C.dom_store%2C.dontApplyDacOverridesOnBoBApps%2C.dynamicPageLinkTarget%2C.dynamicSlots%2C.fiveGridLineStudioSkins%2C.fixDocumentLinkInPremiumPreview%2C.fixFirefoxLinkBarIntrinsicSizing%2C.fixRemappedFullNameCompType%2C.imageEncodingAVIF%2C.interactionsUseReactionEffectId%2C.isClassNameToRootEnabled%2C.logVsmFeaturesModuleDiff%2C.motionTimeAnimationsCSS%2C.resolveManifestInTB%2C.responsiveContainerRoleGroup%2C.sectionA11yProps%2C.shouldUseResponsiveImages%2C.splitSlotSelectors%2C.stopResolvingInnerSelectors_VAG%2C.svgResolver_2%2C.updateRichTextSemanticClassNamesOnCorvid%2C.useClassnameInResponsiveAppWidget%2C.useFragmentHrefForTopBottomAnchor%2C.useImageAvifFormatInNativeProGallery%2C.useResponsiveImgClassicFixed%2C.useSvgLoaderFeature%2C.useSvgLoaderFeatureOnBuilderComps%2C.useWowImageInFastGallery%2C.vsmFeaturesModule%2C.vsm_interactions_v1&blocksBuilderManifestGeneratorVersion=1.129.0&contentType=application%2Fjson&deviceType=Smartphone&dfCk=6&dfVersion=1.5593.0&disableStaticPagesUrlHierarchy=false&editorName=Unknown&experiments=dm_masterPageVariablesQueryFixer%2Cdm_migrateOldHoverBoxToNewFixer&externalBaseUrl=https%3A%2F%2Fwww.visionbuildaz.com&fileId=030f66ad.bundle.min&formFactor=mobile&hasTPAWorkerOnSite=false&hasUserDomainMedia=false&isBuilderComponentModel=false&isHttps=true&isInSeo=false&isMultilingualEnabled=false&isPremiumDomain=true&isTrackClicksAnalyticsEnabled=false&isUrlMigrated=true&isWixCodeOnPage=false&isWixCodeOnSite=false&language=en&languageResolutionMethod=QueryParam&locale=en-us&metaSiteId=1e66ef17-5555-4663-b0e9-d7d1ff444f3e&module=thunderbolt-features&originalLanguage=en&pageId=7fb596_45383c83b7353d046ce283bfe9107015_638.json&pilerExperiments=specs.piler.useEditorReactComponents&quickActionsMenuEnabled=false&registryLibrariesTopology=%5B%7B%22artifactId%22%3A%22editor-elements%22%2C%22namespace%22%3A%22wixui%22%2C%22url%22%3A%22https%3A%2F%2Fstatic.parastorage.com%2Fservices%2Feditor-elements%2F1.15516.0%22%7D%2C%7B%22artifactId%22%3A%22editor-elements%22%2C%22namespace%22%3A%22dsgnsys%22%2C%22url%22%3A%22https%3A%2F%2Fstatic.parastorage.com%2Fservices%2Feditor-elements%2F1.15516.0%22%7D%5D&remoteWidgetStructureBuilderVersion=1.251.0&siteId=56ca2c80-e5f6-46db-9147-ae1f05d50a13&siteRevision=638&staticHTMLComponentUrl=https%3A%2F%2Fwww-visionbuildaz-com.filesusr.com%2F&useSandboxInHTMLComp=false&viewMode=mobile",
+      "file": "assets/16-thunderbolt-d3021835",
+      "contentType": "application/json",
+      "bytes": 98336
+    },
+    {
+      "url": "https://siteassets.parastorage.com/pages/pages/thunderbolt?appDefinitionIdToSiteRevision=%7B%221522827f-c56c-a5c9-2ac9-00f9e6ae12d3%22%3A%221903%22%2C%2213d21c63-b5ec-5912-8397-c3a5ddb27a97%22%3A%22440%22%2C%2214271d6f-ba62-d045-549b-ab972ae1f70e%22%3A%2225%22%7D&beckyExperiments=.DatePickerPortal%2C.EnableCustomCSSVarsForLoginSocialBar%2C.FreemiumBannerOdeditor%2C.LoginBarEnableLoggingInStateInSSR%2C.TextInputAutoFillFix%2C.UseLoginSocialBarCustomMenu%2C.UseNestedLoginSocialBarMenuItems%2C.UseNewLoginBarDropdownMenuAlignment%2C.UseNewLoginSocialBarElementStructure%2C.UseNewLoginSocialBarMemberInitialsAvatar%2C.WixFreeSiteBannerDesktop%2C.WixFreeSiteBannerMobile%2C.addIdAsClassName%2C.buttonUdp%2C.calculateCollapsibleTextLineHeightByFont%2C.dynamicPageLinkTarget%2C.dynamicSlots%2C.fiveGridLineStudioSkins%2C.fixFirefoxLinkBarIntrinsicSizing%2C.isClassNameToRootEnabled%2C.logVsmPlatformDiff%2C.migrateSdkDataMappers%2C.resolveManifestInTB%2C.splitSlotSelectors%2C.stopResolvingInnerSelectors_VAG%2C.svgResolver_2%2C.updateRichTextSemanticClassNamesOnCorvid%2C.useClassnameInResponsiveAppWidget%2C.useImageAvifFormatInNativeProGallery%2C.useWowImageInFastGallery&blocksBuilderManifestGeneratorVersion=1.129.0&contentType=application%2Fjson&dfCk=6&dfVersion=1.5593.0&editorName=Unknown&experiments=dm_masterPageVariablesQueryFixer%2Cdm_migrateOldHoverBoxToNewFixer&externalBaseUrl=https%3A%2F%2Fwww.visionbuildaz.com&fileId=9f4d445d.bundle.min&formFactor=mobile&hasTPAWorkerOnSite=false&hasUserDomainMedia=false&isBuilderComponentModel=false&isHttps=true&isInSeo=false&isPremiumDomain=true&isUrlMigrated=true&isWixCodeOnPage=false&isWixCodeOnSite=false&language=en&locale=en-us&metaSiteId=1e66ef17-5555-4663-b0e9-d7d1ff444f3e&module=thunderbolt-platform&originalLanguage=en&pageId=7fb596_83c0cbba492bc00c5cbaa518cf67598c_638.json&pilerExperiments=specs.piler.useEditorReactComponents&quickActionsMenuEnabled=false&registryLibrariesTopology=%5B%7B%22artifactId%22%3A%22editor-elements%22%2C%22namespace%22%3A%22wixui%22%2C%22url%22%3A%22https%3A%2F%2Fstatic.parastorage.com%2Fservices%2Feditor-elements%2F1.15516.0%22%7D%2C%7B%22artifactId%22%3A%22editor-elements%22%2C%22namespace%22%3A%22dsgnsys%22%2C%22url%22%3A%22https%3A%2F%2Fstatic.parastorage.com%2Fservices%2Feditor-elements%2F1.15516.0%22%7D%5D&remoteWidgetStructureBuilderVersion=1.251.0&siteId=56ca2c80-e5f6-46db-9147-ae1f05d50a13&siteRevision=638&staticHTMLComponentUrl=https%3A%2F%2Fwww-visionbuildaz-com.filesusr.com%2F&viewMode=mobile",
+      "file": "assets/17-thunderbolt-b3e74908",
+      "contentType": "application/json",
+      "bytes": 14579
+    },
+    {
+      "url": "https://siteassets.parastorage.com/pages/pages/thunderbolt?appDefinitionIdToSiteRevision=%7B%221522827f-c56c-a5c9-2ac9-00f9e6ae12d3%22%3A%221903%22%2C%2213d21c63-b5ec-5912-8397-c3a5ddb27a97%22%3A%22440%22%2C%2214271d6f-ba62-d045-549b-ab972ae1f70e%22%3A%2225%22%7D&beckyExperiments=.DatePickerPortal%2C.EnableCustomCSSVarsForLoginSocialBar%2C.FreemiumBannerOdeditor%2C.LoginBarEnableLoggingInStateInSSR%2C.TextInputAutoFillFix%2C.UseLoginSocialBarCustomMenu%2C.UseNestedLoginSocialBarMenuItems%2C.UseNewLoginBarDropdownMenuAlignment%2C.UseNewLoginSocialBarElementStructure%2C.UseNewLoginSocialBarMemberInitialsAvatar%2C.WixFreeSiteBannerDesktop%2C.WixFreeSiteBannerMobile%2C.addIdAsClassName%2C.buttonUdp%2C.calculateCollapsibleTextLineHeightByFont%2C.dynamicPageLinkTarget%2C.dynamicSlots%2C.fiveGridLineStudioSkins%2C.fixFirefoxLinkBarIntrinsicSizing%2C.isClassNameToRootEnabled%2C.logVsmPlatformDiff%2C.migrateSdkDataMappers%2C.resolveManifestInTB%2C.splitSlotSelectors%2C.stopResolvingInnerSelectors_VAG%2C.svgResolver_2%2C.updateRichTextSemanticClassNamesOnCorvid%2C.useClassnameInResponsiveAppWidget%2C.useImageAvifFormatInNativeProGallery%2C.useWowImageInFastGallery&blocksBuilderManifestGeneratorVersion=1.129.0&contentType=application%2Fjson&dfCk=6&dfVersion=1.5593.0&editorName=Unknown&experiments=dm_masterPageVariablesQueryFixer%2Cdm_migrateOldHoverBoxToNewFixer&externalBaseUrl=https%3A%2F%2Fwww.visionbuildaz.com&fileId=9f4d445d.bundle.min&formFactor=mobile&hasTPAWorkerOnSite=false&hasUserDomainMedia=false&isBuilderComponentModel=false&isHttps=true&isInSeo=false&isPremiumDomain=true&isUrlMigrated=true&isWixCodeOnPage=false&isWixCodeOnSite=false&language=en&locale=en-us&metaSiteId=1e66ef17-5555-4663-b0e9-d7d1ff444f3e&module=thunderbolt-platform&originalLanguage=en&pageId=7fb596_45383c83b7353d046ce283bfe9107015_638.json&pilerExperiments=specs.piler.useEditorReactComponents&quickActionsMenuEnabled=false&registryLibrariesTopology=%5B%7B%22artifactId%22%3A%22editor-elements%22%2C%22namespace%22%3A%22wixui%22%2C%22url%22%3A%22https%3A%2F%2Fstatic.parastorage.com%2Fservices%2Feditor-elements%2F1.15516.0%22%7D%2C%7B%22artifactId%22%3A%22editor-elements%22%2C%22namespace%22%3A%22dsgnsys%22%2C%22url%22%3A%22https%3A%2F%2Fstatic.parastorage.com%2Fservices%2Feditor-elements%2F1.15516.0%22%7D%5D&remoteWidgetStructureBuilderVersion=1.251.0&siteId=56ca2c80-e5f6-46db-9147-ae1f05d50a13&siteRevision=638&staticHTMLComponentUrl=https%3A%2F%2Fwww-visionbuildaz-com.filesusr.com%2F&viewMode=mobile",
+      "file": "assets/18-thunderbolt-1c91145d",
+      "contentType": "application/json",
+      "bytes": 23102
+    }
+  ]
+}
