@@ -1,0 +1,294 @@
+@import url("https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Poppins:wght@400;500;600;700&display=swap");
+
+@font-face {
+  font-family: "proxima-n-w01-reg";
+  src: url("/fonts/proxima-nova-regular.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "dinneuzeitgroteskltw01-_812426";
+  src: url("/fonts/roboto-bold.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "avenida-w01";
+  src: url("/fonts/avenida-regular.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Trirong";
+  src: url("/fonts/trirong-regular.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Trirong";
+  src: url("/fonts/trirong-bold.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Avenir LT";
+  src: url("/fonts/avenir-light.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 300 500;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Avenir LT";
+  src: url("/fonts/avenir-heavy.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 700 900;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Roboto Local";
+  src: url("/fonts/roboto-regular.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Roboto Local";
+  src: url("/fonts/roboto-bold.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Playfair Display";
+  src: url("/fonts/playfair-display-bold.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Raleway Local";
+  src: url("/fonts/raleway-variable.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+}
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --color-dominant: #1b244f;
+    --color-accent: #f3c914;
+    --color-canvas: #ffffff;
+    --color-surface: #ffffff;
+    --color-heading: #292929;
+    --color-body: #414141;
+    --color-muted: #666666;
+    --color-night: #1b244f;
+    --color-cream: #f8f6ef;
+    --color-line: rgba(27, 36, 79, 0.2);
+    --radius: 0.5rem;
+    --radius-control: 0.35rem;
+    --radius-panel: 0.75rem;
+    --shadow-subtle: 0 8px 22px rgba(27, 36, 79, 0.08);
+    --shadow-medium: 0 16px 38px rgba(27, 36, 79, 0.13);
+    --shadow-strong: 0 24px 60px rgba(27, 36, 79, 0.2);
+    --ease-premium: cubic-bezier(0.22, 1, 0.36, 1);
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  html {
+    @apply bg-canvas;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply min-h-screen bg-canvas font-sans text-body antialiased;
+    font-family: "Avenir LT", Arial, Helvetica, sans-serif;
+    letter-spacing: 0;
+  }
+
+  ::selection {
+    @apply bg-accent text-night;
+  }
+}
+
+@layer components {
+  .vb-gold-strip {
+    background-image: url("/images/assets/subheader-bg.jpg");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+  }
+
+  .vb-architectural-surface {
+    background-color: #1b244f;
+    background-image:
+      linear-gradient(rgba(27, 36, 79, 0.88), rgba(27, 36, 79, 0.88)),
+      url("/images/assets/books-promo-bg.jpg");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+  }
+
+  .vb-display {
+    font-family: "avenida-w01", "Arial Narrow", sans-serif;
+  }
+  .vb-serif {
+    font-family: "Trirong", Georgia, serif;
+  }
+  .vb-body-copy {
+    color: #414141;
+    font-family: Arial, Helvetica, sans-serif;
+  }
+
+  .vb-gold-button {
+    align-items: center;
+    background: #ffd45a;
+    border: 1px solid #ffd45a;
+    border-radius: 7px;
+    color: #353131;
+    display: inline-flex;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 0.9rem;
+    font-style: italic;
+    justify-content: center;
+    min-height: 54px;
+    padding: 0.75rem 1.5rem;
+    transition:
+      filter 180ms ease,
+      transform 180ms ease;
+  }
+
+  .vb-gold-button:hover {
+    filter: brightness(1.04);
+    transform: translateY(-2px);
+  }
+
+  .vb-dark-button {
+    align-items: center;
+    background: #050505;
+    border: 1px solid #050505;
+    border-radius: 2px;
+    color: #ffffff;
+    display: inline-flex;
+    font-family: "Avenir LT", Arial, sans-serif;
+    font-weight: 700;
+    justify-content: center;
+    min-height: 52px;
+    padding: 0.75rem 1.5rem;
+    transition:
+      background-color 180ms ease,
+      transform 180ms ease;
+  }
+
+  .vb-dark-button:hover {
+    background: #1b244f;
+    transform: translateY(-2px);
+  }
+}
+
+@media (max-width: 1023px) {
+  .coaching-copy-section {
+    height: auto !important;
+    padding: 2.5rem 1.5rem !important;
+  }
+
+  .coaching-copy,
+  .book-series-intro,
+  .book-feature-copy,
+  .workbook-feature-copy {
+    letter-spacing: 0 !important;
+    margin-left: 0 !important;
+    max-width: none !important;
+    width: auto !important;
+  }
+
+  .coaching-copy {
+    font-size: clamp(1.125rem, 5vw, 1.5rem) !important;
+    line-height: 1.45 !important;
+  }
+
+  .coaching-copy br,
+  .book-feature-copy br,
+  .workbook-feature-copy br {
+    display: none;
+  }
+
+  .coaching-copy-paragraphs {
+    gap: 1.5rem !important;
+  }
+
+  .coaching-cta,
+  .book-order-cta,
+  .workbook-order-cta {
+    margin-left: 0 !important;
+    margin-top: 2rem !important;
+    max-width: 100% !important;
+  }
+
+  .book-series-banner {
+    height: auto !important;
+    min-height: 10.5rem;
+    padding: 1.5rem !important;
+  }
+
+  .book-series-banner-content {
+    flex-direction: column !important;
+    gap: 1rem !important;
+    justify-content: center !important;
+  }
+
+  .book-series-banner-content h2 {
+    font-size: clamp(1.75rem, 8vw, 2.4rem) !important;
+  }
+
+  .book-series-intro {
+    font-size: clamp(1.125rem, 5vw, 1.5rem) !important;
+    line-height: 1.45 !important;
+  }
+
+  .book-feature-grid,
+  .workbook-feature-grid {
+    column-gap: 0 !important;
+    gap: 2rem !important;
+    grid-template-columns: minmax(0, 1fr) !important;
+    margin-top: 3rem !important;
+    max-width: 100% !important;
+    width: 100% !important;
+  }
+
+  .book-feature-copy,
+  .workbook-feature-copy {
+    font-size: clamp(1.125rem, 5vw, 1.5rem) !important;
+    line-height: 1.45 !important;
+    padding-top: 0 !important;
+  }
+
+  .book-cover {
+    height: auto !important;
+    margin-inline: auto;
+    max-width: 404px !important;
+    width: 100% !important;
+  }
+}
