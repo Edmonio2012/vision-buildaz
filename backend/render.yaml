@@ -1,0 +1,26 @@
+# Render Blueprint for the NestJS API inside the Vision Buildaz monorepo.
+# Secret/project-specific values use sync: false so Render prompts for them
+# during Blueprint creation instead of committing them to Git.
+services:
+  - type: web
+    name: vision-buildaz-api
+    runtime: node
+    rootDir: backend
+    region: oregon
+    plan: free
+    buildCommand: npm ci --include=dev && npm run build
+    startCommand: npm run start:prod
+    healthCheckPath: /api/health/ready
+    autoDeployTrigger: commit
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: CORS_ORIGINS
+        sync: false
+      - key: SUPABASE_URL
+        sync: false
+      - key: SUPABASE_SECRET_KEY
+        sync: false
+      # Add GEMINI_API_KEY in the Render dashboard to enable the optional AI.
+      - key: GEMINI_MODEL
+        value: gemini-2.5-flash

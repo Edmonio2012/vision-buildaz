@@ -3,8 +3,11 @@ import { motion } from "framer-motion";
 import { useEffect } from "react";
 import { Route, Routes, useLocation } from "react-router-dom";
 
+import { VisualSiteEditor } from "@/components/editor/VisualSiteEditor";
 import { AnnouncementBanner } from "@/components/ui/AnnouncementBanner";
 import { Admin } from "@/pages/Admin";
+import { AdminStudio } from "@/pages/AdminStudio";
+import { VISUAL_EDITOR_MODE_KEY, getAdminAccessToken } from "@/lib/siteEditor";
 import { About } from "@/pages/About";
 import { BookOnline } from "@/pages/BookOnline";
 import { BookingCalendar } from "@/pages/BookingCalendar";
@@ -33,37 +36,44 @@ export default function App(): JSX.Element {
   const { pathname } = useLocation();
   const isAdminRoute = pathname === "/admin" || pathname.startsWith("/admin/");
   const normalizedPathname = pathname.length > 1 ? pathname.replace(/\/+$/, "") : pathname;
-  const showAnnouncement = normalizedPathname !== "/wdbrown" && !isAdminRoute;
+  const editingWebsite =
+    sessionStorage.getItem(VISUAL_EDITOR_MODE_KEY) === "true" && Boolean(getAdminAccessToken());
+  const showAnnouncement = normalizedPathname !== "/wdbrown" && !isAdminRoute && !editingWebsite;
 
   return (
-    <motion.div
-      animate={{ opacity: 1, y: 0 }}
-      initial={{ opacity: 0, y: 18 }}
-      transition={{ duration: 0.75, ease: [0.22, 1, 0.36, 1] }}
-    >
-      {showAnnouncement ? <AnnouncementBanner /> : null}
-      <ScrollToTopOnRouteChange />
-      <Routes>
-        <Route element={<NewHome />} path="/" />
-        <Route element={<Home />} path="/recenthome" />
-        <Route element={<About />} path="/about" />
-        <Route element={<BookOnline />} path="/book-online" />
-        <Route element={<BookingCalendar />} path="/booking-calendar" />
-        <Route element={<BookingCalendar />} path="/booking-calendar/:serviceSlug" />
-        <Route element={<ProjectsPage />} path="/projects" />
-        <Route element={<Contact />} path="/contact" />
-        <Route element={<WDBrown />} path="/wdbrown" />
-        <Route element={<YouReadyLetsGrowDigital />} path="/youreadyletsgrowdigital" />
-        <Route element={<DigitalClassroom />} path="/digital-classroom" />
-        <Route element={<YouReadyLetsGrowDigitalCourse />} path="/digital-classroom/:courseId" />
-        <Route
-          element={<YouReadyLetsGrowDigitalCourse />}
-          path="/youreadyletsgrowdigital/:courseId"
-        />
-        <Route element={<Mindset />} path="/mindset" />
-        <Route element={<Admin />} path="/admin" />
-        <Route element={<NotFound />} path="*" />
-      </Routes>
-    </motion.div>
+    <>
+      <VisualSiteEditor />
+      <motion.div
+        animate={{ opacity: 1, y: 0 }}
+        data-editor-root
+        initial={{ opacity: 0, y: 18 }}
+        transition={{ duration: 0.75, ease: [0.22, 1, 0.36, 1] }}
+      >
+        {showAnnouncement ? <AnnouncementBanner /> : null}
+        <ScrollToTopOnRouteChange />
+        <Routes>
+          <Route element={<NewHome />} path="/" />
+          <Route element={<Home />} path="/recenthome" />
+          <Route element={<About />} path="/about" />
+          <Route element={<BookOnline />} path="/book-online" />
+          <Route element={<BookingCalendar />} path="/booking-calendar" />
+          <Route element={<BookingCalendar />} path="/booking-calendar/:serviceSlug" />
+          <Route element={<ProjectsPage />} path="/projects" />
+          <Route element={<Contact />} path="/contact" />
+          <Route element={<WDBrown />} path="/wdbrown" />
+          <Route element={<YouReadyLetsGrowDigital />} path="/youreadyletsgrowdigital" />
+          <Route element={<DigitalClassroom />} path="/digital-classroom" />
+          <Route element={<YouReadyLetsGrowDigitalCourse />} path="/digital-classroom/:courseId" />
+          <Route
+            element={<YouReadyLetsGrowDigitalCourse />}
+            path="/youreadyletsgrowdigital/:courseId"
+          />
+          <Route element={<Mindset />} path="/mindset" />
+          <Route element={<AdminStudio />} path="/admin" />
+          <Route element={<Admin />} path="/admin/advanced" />
+          <Route element={<NotFound />} path="*" />
+        </Routes>
+      </motion.div>
+    </>
   );
 }

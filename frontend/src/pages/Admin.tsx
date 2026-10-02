@@ -74,6 +74,12 @@ import {
   type SocialLinkData,
   writeJson
 } from "@/lib/adminData";
+import {
+  clearAdminAccessToken,
+  hasSupabaseAdminAuth,
+  signInAdminWithSupabase,
+  VISUAL_EDITOR_MODE_KEY
+} from "@/lib/siteEditor";
 
 type SectionId =
   | "dashboard"
@@ -630,31 +636,49 @@ export function Admin(): JSX.Element {
     window.open(`/youreadyletsgrowdigital/${course.id}`, "_blank", "noopener,noreferrer");
   }
 
-  function handleLogin(event: FormEvent<HTMLFormElement>): void {
+  async function handleLogin(event: FormEvent<HTMLFormElement>): Promise<void> {
     event.preventDefault();
-    const adminUsername = import.meta.env.VITE_ADMIN_USERNAME;
-    const adminPassword = import.meta.env.VITE_ADMIN_PASSWORD;
+    if (lockoutRemaining > 0 || isLoading) return;
 
-    if (lockoutRemaining > 0) return;
-    if (username === adminUsername && password === adminPassword) {
+    setIsLoading(true);
+    setLoginError("");
+
+    try {
+      if (hasSupabaseAdminAuth()) {
+        await signInAdminWithSupabase(username.trim(), password);
+      } else {
+        const adminUsername = import.meta.env.VITE_ADMIN_USERNAME;
+        const adminPassword = import.meta.env.VITE_ADMIN_PASSWORD;
+        if (username !== adminUsername || password !== adminPassword) {
+          throw new Error("Invalid credentials.");
+        }
+      }
+
       sessionStorage.removeItem(STORAGE_KEYS.failedAttempts);
       sessionStorage.removeItem(STORAGE_KEYS.lockoutUntil);
       saveAuth();
       setIsAuthed(true);
-      setLoginError("");
-      return;
+    } catch (error) {
+      const failedAttempts = Number(sessionStorage.getItem(STORAGE_KEYS.failedAttempts) ?? "0") + 1;
+      const lockoutUntil = Date.now() + LOCKOUT_MS;
+      sessionStorage.setItem(STORAGE_KEYS.failedAttempts, String(failedAttempts));
+      sessionStorage.setItem(STORAGE_KEYS.lockoutUntil, String(lockoutUntil));
+      setLockoutRemaining(60);
+      setLoginError(error instanceof Error ? error.message : "Invalid credentials.");
+    } finally {
+      setIsLoading(false);
     }
+  }
 
-    const failedAttempts = Number(sessionStorage.getItem(STORAGE_KEYS.failedAttempts) ?? "0") + 1;
-    const lockoutUntil = Date.now() + LOCKOUT_MS;
-    sessionStorage.setItem(STORAGE_KEYS.failedAttempts, String(failedAttempts));
-    sessionStorage.setItem(STORAGE_KEYS.lockoutUntil, String(lockoutUntil));
-    setLockoutRemaining(60);
-    setLoginError("Invalid credentials.");
+  function openVisualEditor(): void {
+    sessionStorage.setItem(VISUAL_EDITOR_MODE_KEY, "true");
+    window.location.assign("/?visual-editor=1");
   }
 
   function logout(): void {
     sessionStorage.removeItem(STORAGE_KEYS.adminAuth);
+    sessionStorage.removeItem(VISUAL_EDITOR_MODE_KEY);
+    clearAdminAccessToken();
     setIsAuthed(false);
     setUsername("");
     setPassword("");
@@ -1012,7 +1036,7 @@ export function Admin(): JSX.Element {
           ) : null}
 
           <label className="flex flex-col gap-2 text-[14px] font-semibold text-[#f8f1dc]">
-            Username
+            {hasSupabaseAdminAuth() ? "Email" : "Username"}
             <input
               className="h-12 border border-white/15 bg-white/10 px-3 text-white outline-none focus:border-[#d8b168]"
               disabled={locked}
@@ -1032,10 +1056,10 @@ export function Admin(): JSX.Element {
           </label>
           <button
             className="flex h-12 items-center justify-center bg-[#a4890b] px-4 font-bold uppercase tracking-[0.08em] text-white transition hover:bg-[#927904] disabled:cursor-not-allowed disabled:opacity-50"
-            disabled={locked || !username || !password}
+            disabled={locked || isLoading || !username || !password}
             type="submit"
           >
-            Sign In
+            {isLoading ? "Signing In…" : "Sign In"}
           </button>
         </form>
       </main>
@@ -1105,14 +1129,24 @@ export function Admin(): JSX.Element {
                 Website Admin Panel
               </h2>
             </div>
-            <button
-              className="inline-flex min-h-10 items-center gap-2 border border-white/15 px-3 text-[13px] font-semibold text-[#f8f1dc] transition hover:border-[#d8b168]"
-              onClick={logout}
-              type="button"
-            >
-              <LogOut className="h-4 w-4" aria-hidden="true" />
-              Logout
-            </button>
+            <div className="flex items-center gap-2">
+              <button
+                className="inline-flex min-h-10 items-center gap-2 bg-[#a4890b] px-3 text-[13px] font-bold text-white transition hover:bg-[#927904]"
+                onClick={openVisualEditor}
+                type="button"
+              >
+                <Eye className="h-4 w-4" aria-hidden="true" />
+                <span className="hidden sm:inline">Edit Website</span>
+              </button>
+              <button
+                className="inline-flex min-h-10 items-center gap-2 border border-white/15 px-3 text-[13px] font-semibold text-[#f8f1dc] transition hover:border-[#d8b168]"
+                onClick={logout}
+                type="button"
+              >
+                <LogOut className="h-4 w-4" aria-hidden="true" />
+                <span className="hidden sm:inline">Logout</span>
+              </button>
+            </div>
           </header>
 
           {mobileNavOpen ? (

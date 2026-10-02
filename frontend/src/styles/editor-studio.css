@@ -1,0 +1,39 @@
+[data-visual-editor-ui].bg-\[\#0b1026\] {
+  background: #1e3029;
+}
+[data-visual-editor-ui].studio-editor-panel {
+  background: #20332b;
+  border-color: #ffffff20;
+  border-radius: 16px;
+}
+[data-visual-editor-ui] .bg-amber-400 {
+  background: #d2edcc;
+  color: #20362a;
+}
+[data-visual-editor-ui] .text-amber-400,
+[data-visual-editor-ui] .text-amber-300 {
+  color: #c5e8bd;
+}
+[data-visual-editor-ui] .bg-\[\#0b1026\] {
+  background: #1e3029;
+}
+[data-visual-editor-ui] button:focus-visible,
+[data-visual-editor-ui] input:focus-visible,
+[data-visual-editor-ui] select:focus-visible,
+[data-visual-editor-ui] textarea:focus-visible {
+  outline: 2px solid #c5e8bd;
+  outline-offset: 3px;
+}
+@media (max-width: 640px) {
+  .studio-editor-panel {
+    top: auto;
+    bottom: 12px;
+    right: 12px;
+    width: calc(100vw - 24px);
+    max-height: 56vh;
+  }
+  .studio-editor-panel > div:nth-child(2) {
+    padding-top: 8px;
+    padding-bottom: 8px;
+  }
+}
