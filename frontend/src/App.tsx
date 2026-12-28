@@ -4,6 +4,7 @@ import { useEffect } from "react";
 import { Route, Routes, useLocation } from "react-router-dom";
 
 import { VisualSiteEditor } from "@/components/editor/VisualSiteEditor";
+import { SiteExtrasView } from "@/components/SiteExtras";
 import { AnnouncementBanner } from "@/components/ui/AnnouncementBanner";
 import { Admin } from "@/pages/Admin";
 import { AdminStudio } from "@/pages/AdminStudio";
@@ -73,6 +74,7 @@ export default function App(): JSX.Element {
           <Route element={<Admin />} path="/admin/advanced" />
           <Route element={<NotFound />} path="*" />
         </Routes>
+        <SiteExtrasView />
       </motion.div>
     </>
   );

@@ -1,0 +1,13 @@
+.vb-extra { background: #f8f5ed; border-top: 1px solid #e7dfcb; padding: clamp(3rem, 6vw, 6rem) 1.5rem; }
+.vb-extra:nth-of-type(even) { background: #fff; }
+.vb-extra__inner { align-items: center; display: grid; gap: 2rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); margin: auto; max-width: 1180px; }
+.vb-extra h2 { color: #172644; font-size: clamp(2rem, 4vw, 3.5rem); line-height: 1.1; margin: 0 0 1rem; }
+.vb-extra p { color: #34435c; font-size: 1.1rem; line-height: 1.7; white-space: pre-line; }
+.vb-extra img, .vb-extra iframe { border: 0; border-radius: 12px; max-width: 100%; width: 100%; }
+.vb-extra iframe { aspect-ratio: 16 / 9; }
+.vb-popup-backdrop { align-items: center; background: #071323b8; display: flex; inset: 0; justify-content: center; padding: 1rem; position: fixed; z-index: 2147483640; }
+.vb-popup { background: #fffaf0; border: 3px solid #d7ad38; border-radius: 16px; box-shadow: 0 20px 70px #0006; color: #17263c; max-height: 90vh; max-width: 520px; overflow: auto; padding: clamp(1.5rem, 5vw, 3rem); position: relative; width: 100%; }
+.vb-popup h2 { font-size: clamp(1.7rem, 4vw, 2.5rem); line-height: 1.15; margin: 0 2rem 1rem 0; }
+.vb-popup p { line-height: 1.65; white-space: pre-line; }
+.vb-popup a { background: #d7ad38; border-radius: 8px; color: #17263c; display: inline-block; font-weight: 700; margin-top: 1rem; padding: .8rem 1.2rem; }
+.vb-popup__close { background: transparent; border: 0; color: inherit; cursor: pointer; font-size: 2rem; line-height: 1; position: absolute; right: 1rem; top: 1rem; }

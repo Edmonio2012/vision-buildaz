@@ -39,11 +39,13 @@ import {
   type StudioRevision
 } from "@/lib/studio";
 import "@/styles/studio.css";
+import { SiteExtrasManager } from "@/components/SiteExtrasManager";
 
-type Tab = "Overview" | "Pages" | "Images" | "History" | "Settings";
+type Tab = "Overview" | "Pages" | "Sections" | "Images" | "History" | "Settings";
 const tabs = [
   { name: "Overview", icon: LayoutDashboard },
   { name: "Pages", icon: FileText },
+  { name: "Sections", icon: FileText },
   { name: "Images", icon: Image },
   { name: "History", icon: History },
   { name: "Settings", icon: Settings2 }
@@ -345,7 +347,7 @@ export function AdminStudio(): JSX.Element {
                       ? "Room to try. Freedom to go back."
                       : tab === "Images"
                         ? "Your image library."
-                        : "Every page, in one place."}
+                        : tab === "Sections" ? "Build out your pages." : "Every page, in one place."}
               </h1>
               <p>
                 {tab === "Overview"
@@ -356,7 +358,7 @@ export function AdminStudio(): JSX.Element {
                       ? "Upload once. Use your images across the website."
                       : tab === "Pages"
                         ? "Choose a page, click an element, and make it yours."
-                        : "Check your website services and publishing setup."}
+                        : tab === "Sections" ? "Add sections, videos, and a pop-up, then publish." : "Check your website services and publishing setup."}
               </p>
             </div>
             <button className="studio-button primary" onClick={() => edit()}>
@@ -383,6 +385,7 @@ export function AdminStudio(): JSX.Element {
               Loading your workspace…
             </p>
           )}
+          {tab === "Sections" && <SiteExtrasManager />}
           {tab === "Overview" && (
             <>
               <div className="studio-hero-grid">
