@@ -1,6 +1,7 @@
 import { useEffect, useState } from "react";
 import { useLocation } from "react-router-dom";
 import { EMPTY_EXTRAS, isSiteExtras, safeUrl, youtubeId, type SiteExtras } from "@/lib/siteExtras";
+import { VISUAL_EDITOR_MODE_KEY } from "@/lib/siteEditor";
 import "@/styles/site-extras.css";
 
 export function SiteExtrasView(): JSX.Element | null {
@@ -19,13 +20,20 @@ export function SiteExtrasView(): JSX.Element | null {
   }, []);
 
   useEffect(() => {
-    if (!extras.popup.enabled || pathname.startsWith("/admin") || sessionStorage.getItem("vision-popup-seen")) return;
+    if (!extras.popup.enabled || pathname.startsWith("/admin") || sessionStorage.getItem(VISUAL_EDITOR_MODE_KEY) === "true" || sessionStorage.getItem("vision-popup-seen")) return;
     const timer = window.setTimeout(() => {
       sessionStorage.setItem("vision-popup-seen", "true");
       setPopupOpen(true);
     }, 1800);
     return () => window.clearTimeout(timer);
   }, [extras.popup.enabled, pathname]);
+
+  useEffect(() => {
+    if (!popupOpen) return;
+    const close = (event: KeyboardEvent): void => { if (event.key === "Escape") setPopupOpen(false); };
+    window.addEventListener("keydown", close);
+    return () => window.removeEventListener("keydown", close);
+  }, [popupOpen]);
 
   if (pathname.startsWith("/admin")) return null;
   const sections = extras.sections.filter((item) => item.visible && item.page === pathname);
