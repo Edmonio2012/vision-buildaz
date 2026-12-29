@@ -385,7 +385,7 @@ export function AdminStudio(): JSX.Element {
               Loading your workspace…
             </p>
           )}
-          {tab === "Sections" && <SiteExtrasManager />}
+          {tab === "Sections" && <SiteExtrasManager assets={assets} />}
           {tab === "Overview" && (
             <>
               <div className="studio-hero-grid">

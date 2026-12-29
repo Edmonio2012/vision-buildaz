@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import { SITE_PAGES, StudioError, studioRequest } from "@/lib/studio";
+import { SITE_PAGES, StudioError, studioRequest, type StudioAsset } from "@/lib/studio";
 import { EMPTY_EXTRAS, isSiteExtras, safeUrl, youtubeId, type ExtraSection, type SiteExtras } from "@/lib/siteExtras";
 import "@/styles/site-extras-manager.css";
 
@@ -7,7 +7,7 @@ interface RecordResponse {
   document: { draft: unknown; draft_version: number; published_version: number | null };
 }
 
-export function SiteExtrasManager(): JSX.Element {
+export function SiteExtrasManager({ assets }: { assets: StudioAsset[] }): JSX.Element {
   const [draft, setDraft] = useState<SiteExtras>(EMPTY_EXTRAS);
   const [version, setVersion] = useState(0);
   const [publishedVersion, setPublishedVersion] = useState<number | null>(null);
@@ -86,9 +86,10 @@ export function SiteExtrasManager(): JSX.Element {
         <label>Type<select onChange={(event) => section(item.id, { kind: event.target.value as ExtraSection["kind"], mediaUrl: "" })} value={item.kind}><option value="text">Text</option><option value="image">Image</option><option value="video">YouTube video</option></select></label>
         <label>Heading<input maxLength={160} onChange={(event) => section(item.id, { title: event.target.value })} value={item.title} /></label>
         <label>Text<textarea maxLength={2000} onChange={(event) => section(item.id, { body: event.target.value })} rows={3} value={item.body} /></label>
-        {item.kind !== "text" ? <label>{item.kind === "video" ? "YouTube link or ID" : "Image URL from your library"}<input maxLength={2048} onChange={(event) => section(item.id, { mediaUrl: event.target.value })} value={item.mediaUrl} /></label> : null}
+        {item.kind !== "text" ? <label>{item.kind === "video" ? "YouTube link or ID" : "Image URL"}<input maxLength={2048} onChange={(event) => section(item.id, { mediaUrl: event.target.value })} value={item.mediaUrl} /></label> : null}
+        {item.kind === "image" ? <label>Choose from image library<select onChange={(event) => section(item.id, { mediaUrl: event.target.value })} value=""><option value="">Choose an image</option>{assets.map((asset) => <option key={asset.id} value={asset.url}>{asset.alt_text || asset.path}</option>)}</select></label> : null}
       </div>
-      <div className="vb-extras-manager__actions"><button disabled={index === 0} onClick={() => move(index, -1)} type="button">↑ Move up</button><button disabled={index === draft.sections.length - 1} onClick={() => move(index, 1)} type="button">↓ Move down</button><button onClick={() => change({ ...draft, sections: draft.sections.filter((section) => section.id !== item.id) })} type="button">Remove</button></div>
+      <div className="vb-extras-manager__actions"><button disabled={index === 0} onClick={() => move(index, -1)} type="button">↑ Move up</button><button disabled={index === draft.sections.length - 1} onClick={() => move(index, 1)} type="button">↓ Move down</button><button disabled={draft.sections.length >= 30} onClick={() => change({ ...draft, sections: [...draft.sections.slice(0, index + 1), { ...item, id: crypto.randomUUID(), title: `${item.title} copy` }, ...draft.sections.slice(index + 1)] })} type="button">Duplicate</button><button onClick={() => change({ ...draft, sections: draft.sections.filter((section) => section.id !== item.id) })} type="button">Remove</button></div>
     </article>)}</div>
     <button disabled={draft.sections.length >= 30} onClick={() => change({ ...draft, sections: [...draft.sections, { id: crypto.randomUUID(), page: "/", kind: "text", title: "", body: "", mediaUrl: "", visible: true }] })} type="button">+ Add section</button>
     <div className="vb-extras-manager__popup"><h3>Pop-up</h3><p>Shows once per visitor session. Visitors can close it.</p>

@@ -11,6 +11,7 @@ import {
 } from "lucide-react";
 import { Sparkles, Undo2, Redo2, RotateCcw } from "lucide-react";
 import { AiAssistant } from "./AiAssistant";
+import { studioRequest, type StudioAsset } from "@/lib/studio";
 import "@/styles/editor-studio.css";
 import { ChangeEvent, useEffect, useMemo, useRef, useState } from "react";
 import { useLocation } from "react-router-dom";
@@ -220,9 +221,17 @@ export function VisualSiteEditor(): JSX.Element | null {
   const [ready, setReady] = useState(false);
   const [panelOpen, setPanelOpen] = useState(true);
   const [selectionRect, setSelectionRect] = useState<DOMRect | null>(null);
+  const [libraryImages, setLibraryImages] = useState<StudioAsset[]>([]);
   const documentRef = useRef(documentValue);
   const editorLoaded = useRef(false);
   const active = editorEnabled && !pathname.startsWith("/admin");
+
+  useEffect(() => {
+    if (!active) return;
+    void studioRequest<{ assets: StudioAsset[] }>("/admin/assets")
+      .then((result) => setLibraryImages(result.assets))
+      .catch(() => {});
+  }, [active]);
 
   documentRef.current = documentValue;
 
@@ -709,6 +718,15 @@ export function VisualSiteEditor(): JSX.Element | null {
                 disabled={working || !ready || !remote}
                 className="grid gap-5 disabled:opacity-50"
               >
+                {selected.parentElement?.closest("[data-editor-root]") && !selected.parentElement.hasAttribute("data-editor-root") ? <button className="rounded-md border border-amber-400/50 px-3 py-2 text-left text-xs font-bold text-amber-200" onClick={() => {
+                  const parent = selected.parentElement;
+                  if (!parent) return;
+                  const nextSelector = getElementSelector(parent);
+                  setSelected(parent);
+                  setSelector(nextSelector);
+                  setForm(createForm(parent, pageOverrides[nextSelector]));
+                  setSelectionRect(parent.getBoundingClientRect());
+                }} type="button">Select parent container (for backgrounds)</button> : null}
                 {textEditable ? (
                   <label className="grid gap-1.5 text-[12px] font-semibold text-slate-200">
                     Text
@@ -738,6 +756,9 @@ export function VisualSiteEditor(): JSX.Element | null {
                       onChange={(value) => updateAttribute("alt", value)}
                       value={form.alt}
                     />
+                    <label className="grid gap-1.5 text-[12px] font-semibold text-slate-200">Choose from image library
+                      <select className="h-10 rounded-md border border-white/15 bg-[#0b1026] px-3 text-[13px]" onChange={(event) => { if (event.target.value) updateAttribute("src", event.target.value); event.target.value = ""; }} value=""><option value="">Choose an uploaded image</option>{libraryImages.map((asset) => <option key={asset.id} value={asset.url}>{asset.alt_text || asset.path}</option>)}</select>
+                    </label>
                     <label className="inline-flex h-10 cursor-pointer items-center justify-center gap-2 rounded-md bg-amber-400 px-3 text-[12px] font-black text-[#111832]">
                       <Upload className="h-4 w-4" />
                       Replace image
@@ -875,6 +896,9 @@ export function VisualSiteEditor(): JSX.Element | null {
                         </button>
                       </div>
                     ) : null}
+                    {!selectedIsImage ? <label className="grid gap-1.5 text-[12px] font-semibold text-slate-200">Background from image library
+                      <select className="h-10 rounded-md border border-white/15 bg-[#0b1026] px-3 text-[13px]" onChange={(event) => { if (event.target.value) updateStyle("backgroundImage", `url("${event.target.value}")`); event.target.value = ""; }} value=""><option value="">Choose an uploaded image</option>{libraryImages.map((asset) => <option key={asset.id} value={asset.url}>{asset.alt_text || asset.path}</option>)}</select>
+                    </label> : null}
                     <div className="grid grid-cols-2 gap-3">
                       <Field
                         label="Background"

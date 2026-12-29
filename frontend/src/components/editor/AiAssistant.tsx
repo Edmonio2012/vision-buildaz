@@ -57,7 +57,7 @@ export function AiAssistant({
   onApply: (value: VisualEditorDocument) => void;
 }): JSX.Element {
   const [prompt, setPrompt] = useState("");
-  const [scope, setScope] = useState<"selected" | "page">("selected");
+  const [scope, setScope] = useState<"selected" | "block" | "page">("selected");
   const [consent, setConsent] = useState(false);
   const [busy, setBusy] = useState(false);
   const [status, setStatus] = useState<{ configured: boolean; model: string } | null>(null);
@@ -95,14 +95,24 @@ export function AiAssistant({
 
   function collect(): ContextElement[] {
     const root = document.querySelector("[data-editor-root]");
-    const elements =
-      scope === "selected"
-        ? selected
-          ? [selected]
-          : []
-        : Array.from(root?.querySelectorAll<HTMLElement>("h1,h2,h3,p,a,button,img") ?? [])
-            .filter((element) => element.getBoundingClientRect().width > 0)
-            .slice(0, 40);
+    const visible = (element: HTMLElement): boolean =>
+      element.getBoundingClientRect().width > 0 && !element.closest("[data-visual-editor-ui],form");
+    const textSelector = "h1,h2,h3,h4,p,li,a,button";
+    const spread = (items: HTMLElement[], limit: number): HTMLElement[] =>
+      items.length <= limit ? items : Array.from({ length: limit }, (_, index) =>
+        items[Math.floor(index * (items.length - 1) / (limit - 1))]);
+    let elements: HTMLElement[] = [];
+    if (scope === "selected") elements = selected ? [selected] : [];
+    if (scope === "block" && selected && root?.contains(selected)) {
+      const block = selected.closest<HTMLElement>("article,section,[data-editor-block]") || selected.parentElement || selected;
+      elements = [block, ...spread(Array.from(block.querySelectorAll<HTMLElement>(textSelector)).filter(visible), 39)];
+    }
+    if (scope === "page") {
+      const blocks = spread(Array.from(root?.querySelectorAll<HTMLElement>("main,section,article") ?? []).filter(visible), 12);
+      const leaves = spread(Array.from(root?.querySelectorAll<HTMLElement>(textSelector) ?? []).filter(visible), 28);
+      elements = [...blocks, ...leaves];
+    }
+    elements = Array.from(new Set(elements)).slice(0, 40);
     targets.current.clear();
     return elements
       .filter(
@@ -225,6 +235,7 @@ export function AiAssistant({
           onChange={(e) => setScope(e.target.value as typeof scope)}
         >
           <option value="selected">Selected element</option>
+          <option value="block">This section or block</option>
           <option value="page">This page (up to 40 elements)</option>
         </select>
       </label>
@@ -253,7 +264,7 @@ export function AiAssistant({
       </label>
       <button
         className="my-3 w-full rounded-lg border border-white/20 p-3 text-xs disabled:opacity-40"
-        disabled={disabled || busy || (scope === "selected" && !selected)}
+        disabled={disabled || busy || (scope !== "page" && !selected)}
         onClick={prepare}
       >
         Review content to share
